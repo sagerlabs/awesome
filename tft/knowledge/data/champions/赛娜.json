@@ -1,0 +1,68 @@
+{
+  "name": "赛娜",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6251
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "tier": "C",
+      "avg_placement": 5.0631
+    },
+    {
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+      "tier": "D",
+      "avg_placement": 5.2583
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "tier": "D",
+      "avg_placement": 5.5874
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "tier": "D",
+      "avg_placement": 5.5874
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.5391,
+      "count": 729,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "items": [
+        "死亡之刃",
+        "无尽之刃",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.9472,
+      "count": 303,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "朔极之矛": 72
+      }
+    }
+  ]
+}

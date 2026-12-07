@@ -1,0 +1,457 @@
+{
+  "cluster_id": "430033",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿萝拉",
+    "伊芙琳",
+    "格雷福斯",
+    "派克",
+    "莎弥拉",
+    "塔里克",
+    "蔚",
+    "约里克",
+    "扎克"
+  ],
+  "traits": [
+    "主宰 (2)",
+    "海之歌 (1)",
+    "非主流 (4)"
+  ],
+  "stars": [
+    "奇亚娜",
+    "古拉加斯",
+    "阿木木"
+  ],
+  "name_string": "DA_Renegade19, DA_Graves19",
+  "display_names": [
+    {
+      "name": "非主流",
+      "type": "trait",
+      "score": 3.2589788732394367
+    },
+    {
+      "name": "格雷福斯",
+      "type": "unit",
+      "score": 4.015272887323944
+    }
+  ],
+  "count": 11496,
+  "avg_placement": 4.7585,
+  "top4_rate": 0.4551,
+  "win_rate": 0.1028,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "正义之手",
+        "斯特拉克的挑战护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.2776,
+      "count": 335,
+      "score": 0.4547,
+      "place_change": -0.487,
+      "priority_scores": {
+        "正义之手": 100,
+        "斯特拉克的挑战护手": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "阿萝拉",
+      "items": [
+        "蓝霸符",
+        "灭世者的死亡之帽",
+        "红霸符"
+      ],
+      "avg_placement": 3.5,
+      "count": 48,
+      "score": 0.3268,
+      "place_change": -1.264,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "灭世者的死亡之帽": 85,
+        "红霸符": 72
+      }
+    },
+    {
+      "unit": "扎克",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.3429,
+      "count": 35,
+      "score": 0.2713,
+      "place_change": -1.421,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "派克",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "正义之手"
+      ],
+      "avg_placement": 3.3636,
+      "count": 33,
+      "score": 0.1795,
+      "place_change": -1.401,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 72
+      }
+    }
+  ],
+  "build_items": {
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 8985,
+      "avg": 4.3314,
+      "pcnt": 0.79093
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 6178,
+      "avg": 4.2661,
+      "pcnt": 0.54384
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 5591,
+      "avg": 4.4493,
+      "pcnt": 0.49217
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 4269,
+      "avg": 4.2532,
+      "pcnt": 0.37579
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 3871,
+      "avg": 4.5327,
+      "pcnt": 0.34076
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 3479,
+      "avg": 4.4455,
+      "pcnt": 0.30625
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 3024,
+      "avg": 4.2083,
+      "pcnt": 0.2662
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 2791,
+      "avg": 4.3003,
+      "pcnt": 0.24569
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 2698,
+      "avg": 4.4018,
+      "pcnt": 0.2375
+    },
+    "蓝霸符": {
+      "itemNames": "DA_BlueBuff",
+      "count": 1754,
+      "avg": 4.2298,
+      "pcnt": 0.1544
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 61,
+      "avg": 4.7049,
+      "pick_rate": 0.007337
+    },
+    {
+      "day": "2026-12-03",
+      "count": 650,
+      "avg": 4.6462,
+      "pick_rate": 0.007066
+    },
+    {
+      "day": "2026-12-04",
+      "count": 2027,
+      "avg": 4.7815,
+      "pick_rate": 0.006764
+    },
+    {
+      "day": "2026-12-05",
+      "count": 3494,
+      "avg": 4.6969,
+      "pick_rate": 0.006436
+    },
+    {
+      "day": "2026-12-06",
+      "count": 5279,
+      "avg": 4.8149,
+      "pick_rate": 0.006478
+    },
+    {
+      "day": "2026-12-07",
+      "count": 767,
+      "avg": 4.6806,
+      "pick_rate": 0.005909
+    }
+  ],
+  "levelling": "Standard",
+  "difficulty": -0.007,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong"
+  ],
+  "plan": {
+    "cluster_id": "430033",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "蓝霸符",
+            "灭世者的死亡之帽",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "斯特拉克的挑战护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "正义之手"
+          ]
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蔚",
+          "champion_id": "DA_Vi19",
+          "cost": 5,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "塔里克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "塔里克 收到后排，紧贴 格雷福斯 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "蓝霸符",
+            "灭世者的死亡之帽",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "斯特拉克的挑战护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -1,0 +1,260 @@
+{
+  "name": "扎克",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
+    },
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "tier": "A",
+      "avg_placement": 4.3068
+    },
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "tier": "B",
+      "avg_placement": 4.5692
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "tier": "B",
+      "avg_placement": 4.7138
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "tier": "C",
+      "avg_placement": 4.8386
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "tier": "C",
+      "avg_placement": 4.9817
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "tier": "D",
+      "avg_placement": 5.2989
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "tier": "D",
+      "avg_placement": 5.8957
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.5235,
+      "count": 510,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.973,
+      "count": 7156,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.9413,
+      "count": 2147,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "items": [
+        "薄暮法袍",
+        "振奋盔甲",
+        "日炎斗篷"
+      ],
+      "avg_placement": 3,
+      "count": 15,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "振奋盔甲": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.1086,
+      "count": 2081,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "items": [
+        "薄暮法袍",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.5,
+      "count": 68,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.3429,
+      "count": 35,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.9121,
+      "count": 91,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "items": [
+        "主唱纹章",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 2.7059,
+      "count": 17,
+      "priority_scores": {
+        "主唱纹章": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "items": [
+        "薄暮法袍",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.4,
+      "count": 15,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.6364,
+      "count": 11,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

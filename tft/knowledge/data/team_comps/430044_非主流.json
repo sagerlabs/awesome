@@ -1,0 +1,427 @@
+{
+  "cluster_id": "430044",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿利斯塔",
+    "阿萝拉",
+    "巴德",
+    "加里奥",
+    "洛克",
+    "梅尔",
+    "派克",
+    "斯维因"
+  ],
+  "traits": [
+    "乡村音乐 (1)",
+    "法师 (1)",
+    "摇滚恶魔 (1)",
+    "主唱 (1)",
+    "爵士乐 (1)",
+    "非主流 (1)",
+    "R&B (1)",
+    "迅击鼓手 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_DemonVision19, DA_Aurora19",
+  "display_names": [
+    {
+      "name": "非主流",
+      "type": "trait",
+      "score": 1.2069923593424403
+    },
+    {
+      "name": "阿萝拉",
+      "type": "unit",
+      "score": 4.085537740217642
+    }
+  ],
+  "count": 35247,
+  "avg_placement": 4.4413,
+  "top4_rate": 0.5282,
+  "win_rate": 0.1067,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "阿利斯塔",
+      "items": [
+        "圣盾使的誓约",
+        "圣盾使的誓约",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.5791,
+      "count": 4502,
+      "score": 0.778,
+      "place_change": -0.864,
+      "priority_scores": {
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "unit": "阿萝拉",
+      "items": [
+        "红霸符",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.5969,
+      "count": 511,
+      "score": 0.5194,
+      "place_change": -0.846,
+      "priority_scores": {
+        "红霸符": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "洛克",
+      "items": [
+        "夜之锋刃",
+        "离子火花",
+        "珠光护手"
+      ],
+      "avg_placement": 3.55,
+      "count": 260,
+      "score": 0.2168,
+      "place_change": -0.893,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "离子火花": 85,
+        "珠光护手": 72
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.4692,
+      "count": 861,
+      "score": 0.2139,
+      "place_change": -0.974,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    }
+  ],
+  "build_items": {
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 43024,
+      "avg": 4.0284,
+      "pcnt": 1.2452
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 29426,
+      "avg": 4.2835,
+      "pcnt": 0.85164
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 24738,
+      "avg": 4.2269,
+      "pcnt": 0.71596
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 19053,
+      "avg": 4.1572,
+      "pcnt": 0.55143
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 16610,
+      "avg": 4.0326,
+      "pcnt": 0.48072
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 16588,
+      "avg": 4.1365,
+      "pcnt": 0.48009
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 9299,
+      "avg": 4.126,
+      "pcnt": 0.26913
+    },
+    "离子火花": {
+      "itemNames": "DA_IonicSpark",
+      "count": 6425,
+      "avg": 3.9415,
+      "pcnt": 0.18595
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 210,
+      "avg": 4.6667,
+      "pick_rate": 0.025259
+    },
+    {
+      "day": "2026-12-03",
+      "count": 2227,
+      "avg": 4.5873,
+      "pick_rate": 0.024209
+    },
+    {
+      "day": "2026-12-04",
+      "count": 5700,
+      "avg": 4.4244,
+      "pick_rate": 0.019021
+    },
+    {
+      "day": "2026-12-05",
+      "count": 9619,
+      "avg": 4.4181,
+      "pick_rate": 0.017717
+    },
+    {
+      "day": "2026-12-06",
+      "count": 16790,
+      "avg": 4.4566,
+      "pick_rate": 0.020602
+    },
+    {
+      "day": "2026-12-07",
+      "count": 3078,
+      "avg": 4.462,
+      "pick_rate": 0.023713
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": 0.146,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430044",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿利斯塔",
+          "champion_id": "DA_Alistar19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "圣盾使的誓约",
+            "圣盾使的誓约",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "红霸符",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "离子火花",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿利斯塔",
+          "champion_id": "DA_Alistar19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "圣盾使的誓约",
+            "圣盾使的誓约",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "红霸符",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "离子火花",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

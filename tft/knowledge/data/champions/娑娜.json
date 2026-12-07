@@ -1,0 +1,28 @@
+{
+  "name": "娑娜",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "items": [
+        "蓝霸符",
+        "蓝霸符",
+        "珠光护手"
+      ],
+      "avg_placement": 2.3333,
+      "count": 27,
+      "priority_scores": {
+        "蓝霸符": 85,
+        "珠光护手": 72
+      }
+    }
+  ]
+}

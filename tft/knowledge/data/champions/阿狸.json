@@ -2,130 +2,71 @@
   "name": "阿狸",
   "appear_in_comps": [
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
       "tier": "A",
-      "avg_placement": 4.3346
+      "avg_placement": 4.2605
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
       "tier": "A",
-      "avg_placement": 4.3357
+      "avg_placement": 4.4949
     },
     {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
-      "tier": "B",
-      "avg_placement": 4.5472
-    },
-    {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "tier": "B",
-      "avg_placement": 4.7055
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
       "tier": "C",
-      "avg_placement": 4.9679
+      "avg_placement": 4.8
     }
   ],
   "builds": [
     {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
       "items": [
         "珠光护手",
-        "纳什之牙",
-        "纳什之牙"
+        "朔极之矛",
+        "强袭者的链枷"
       ],
-      "avg_placement": 3.8571,
-      "count": 56,
+      "avg_placement": 3.8823,
+      "count": 22405,
       "priority_scores": {
         "珠光护手": 100,
-        "纳什之牙": 72
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
       }
     },
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
       "items": [
-        "神谕纹章",
         "珠光护手",
-        "灭世者的死亡之帽"
-      ],
-      "avg_placement": 3.9066,
-      "count": 4541,
-      "priority_scores": {
-        "神谕纹章": 100,
-        "珠光护手": 85,
-        "灭世者的死亡之帽": 72
-      }
-    },
-    {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
-      "items": [
-        "裁决使纹章",
-        "灭世者的死亡之帽",
+        "舞者纹章",
         "朔极之矛"
       ],
-      "avg_placement": 4.0623,
-      "count": 883,
+      "avg_placement": 3.1375,
+      "count": 240,
       "priority_scores": {
-        "裁决使纹章": 100,
-        "灭世者的死亡之帽": 85,
+        "珠光护手": 100,
+        "舞者纹章": 85,
         "朔极之矛": 72
       }
     },
     {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
       "items": [
-        "珠光护手",
-        "朔极之矛",
-        "强袭者的链枷"
-      ],
-      "avg_placement": 4.3304,
-      "count": 2467,
-      "priority_scores": {
-        "珠光护手": 100,
-        "朔极之矛": 85,
-        "强袭者的链枷": 72
-      }
-    },
-    {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "items": [
-        "珠光护手",
-        "朔极之矛",
-        "强袭者的链枷"
-      ],
-      "avg_placement": 4.2817,
-      "count": 1594,
-      "priority_scores": {
-        "珠光护手": 100,
-        "朔极之矛": 85,
-        "强袭者的链枷": 72
-      }
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "items": [
+        "巨人杀手",
         "灭世者的死亡之帽",
-        "朔极之矛",
-        "强袭者的链枷"
+        "朔极之矛"
       ],
-      "avg_placement": 3.4,
-      "count": 20,
+      "avg_placement": 3.5882,
+      "count": 34,
       "priority_scores": {
-        "灭世者的死亡之帽": 100,
-        "朔极之矛": 85,
-        "强袭者的链枷": 72
+        "巨人杀手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
       }
     }
   ]

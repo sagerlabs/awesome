@@ -1,0 +1,1251 @@
+{
+  "meta": {
+    "tft_set": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "total": 25
+  },
+  "comps": [
+    {
+      "cluster_id": "qq14458",
+      "name": "DA_Jax19, DA_Galio19, DA_Nunu19, DA_Leona19, DA_Vi19, DA_DrMundo19, DA_Bard19, DA_Smeech19, DA_Zeri19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Jax19",
+        "DA_Galio19",
+        "DA_Nunu19",
+        "DA_Leona19",
+        "DA_Vi19",
+        "DA_DrMundo19",
+        "DA_Bard19",
+        "DA_Smeech19",
+        "DA_Zeri19"
+      ],
+      "traits": [
+        "DA_DrMundo19_UniqueTrait_1",
+        "DA_Zeri19_UniqueTrait_1",
+        "DA_Nunu19_UniqueTrait_1",
+        "DA_EDM19_2",
+        "DA_Swiftstriker19_3",
+        "DA_Jazz19_3",
+        "DA_Bodyguard19_2",
+        "DA_Frontman19_2",
+        "DA_Manager19_2"
+      ],
+      "stars": [
+        "DA_Zeri19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Nunu19",
+        "items": [
+          "DA_Morellonomicon",
+          "DA_IonicSpark",
+          "DA_Bloodthirster"
+        ],
+        "priority_scores": {
+          "DA_Morellonomicon": 100,
+          "DA_IonicSpark": 90,
+          "DA_Bloodthirster": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14459",
+      "name": "DA_Kobuko19, DA_Nunu19, DA_Vladimir19, DA_Garen19, DA_Ziggs19, DA_Lulu19, DA_Teemo19, DA_Tristana19, DA_Seraphine19_Indie",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Kobuko19",
+        "DA_Nunu19",
+        "DA_Vladimir19",
+        "DA_Garen19",
+        "DA_Ziggs19",
+        "DA_Lulu19",
+        "DA_Teemo19",
+        "DA_Tristana19",
+        "DA_Seraphine19_Indie"
+      ],
+      "traits": [
+        "DA_Nunu19_UniqueTrait_1",
+        "DA_Garen19_UniqueTrait_1",
+        "DA_Teemo19_UniqueTrait_1",
+        "DA_Seraphine19_IndieTrait_1",
+        "DA_GlitterBomb19_5",
+        "DA_Frontman19_2",
+        "DA_Arcanist19_2",
+        "DA_Choreographer19_2"
+      ],
+      "stars": [
+        "DA_Kobuko19",
+        "DA_Ziggs19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Kobuko19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_SpiritVisage": 90,
+          "DA_WarmogsArmor": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14471",
+      "name": "DA_Gragas19, DA_Lillia19, DA_Ekko19, DA_Leona19, DA_Garen19, DA_AkaliKDA19, DA_Neeko19, DA_19_Ahri, DA_Seraphine19_Indie",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Gragas19",
+        "DA_Lillia19",
+        "DA_Ekko19",
+        "DA_Leona19",
+        "DA_Garen19",
+        "DA_AkaliKDA19",
+        "DA_Neeko19",
+        "DA_19_Ahri",
+        "DA_Seraphine19_Indie"
+      ],
+      "traits": [
+        "DA_Garen19_UniqueTrait_1",
+        "DA_Seraphine19_IndieTrait_1",
+        "DA_KDA19_5",
+        "DA_Juggernaut19_2",
+        "DA_Bodyguard19_2",
+        "DA_Prodigy19_2",
+        "DA_Choreographer19_2"
+      ],
+      "stars": [
+        "DA_Gragas19",
+        "DA_Neeko19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Gragas19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_GargoyleStoneplate": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14463",
+      "name": "DA_Amumu19, DA_Garen19, DA_Viego19, DA_Briar19, DA_Yone19, DA_Kayn19, DA_Katarina19, DA_Camille19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Amumu19",
+        "DA_Garen19",
+        "DA_Viego19",
+        "DA_Briar19",
+        "DA_Yone19",
+        "DA_Kayn19",
+        "DA_Katarina19",
+        "DA_Camille19"
+      ],
+      "traits": [
+        "DA_Amumu19_UniqueTrait_1",
+        "DA_Garen19_UniqueTrait_1",
+        "DA_Mosher19_6",
+        "DA_Choreographer19_2",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_Amumu19",
+        "DA_Viego19",
+        "DA_Briar19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Amumu19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14476",
+      "name": "DA_Braum19, DA_Ekko19, DA_BaronNashor19, DA_Neeko19, DA_Lux19, DA_Yuumi19, DA_Alune19, DA_Malzahar19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Braum19",
+        "DA_Ekko19",
+        "DA_BaronNashor19",
+        "DA_Neeko19",
+        "DA_Lux19",
+        "DA_Yuumi19",
+        "DA_Alune19",
+        "DA_Malzahar19"
+      ],
+      "traits": [
+        "DA_Malzahar19_UniqueTrait_1",
+        "DA_BaronNashor19_UniqueTrait_1",
+        "DA_Prodigy19_5",
+        "DA_Encore19_2",
+        "DA_Juggernaut19_2",
+        "DA_Illbeats19_2",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_Braum19",
+        "DA_Ekko19",
+        "DA_Malzahar19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Braum19",
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_Crownguard": 100,
+          "DA_GargoyleStoneplate": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14462",
+      "name": "DA_Galio19, DA_Braum19, DA_Annie19, DA_Shyvana19, DA_Smeech19, DA_Mel19, DA_Lucian19, DA_Yuumi19, DA_Jinx19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Galio19",
+        "DA_Braum19",
+        "DA_Annie19",
+        "DA_Shyvana19",
+        "DA_Smeech19",
+        "DA_Mel19",
+        "DA_Lucian19",
+        "DA_Yuumi19",
+        "DA_Jinx19"
+      ],
+      "traits": [
+        "DA_Jazz19_3",
+        "DA_IonicSpark19_3",
+        "DA_Arcanist19_2",
+        "DA_Juggernaut19_2",
+        "DA_Illbeats19_2",
+        "DA_Frontman19_2",
+        "DA_Hitmaker19_2",
+        "DA_Encore19_2",
+        "DA_RnB19_1"
+      ],
+      "stars": [
+        "DA_Shyvana19",
+        "DA_Jinx19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Shyvana19",
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_Crownguard": 100,
+          "DA_GargoyleStoneplate": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14461",
+      "name": "DA_Thresh19, DA_KSante19, DA_Vladimir19, DA_Nasus19, DA_Galio19, DA_Smeech19, DA_Jhin19, DA_Mel19, DA_Lucian19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Thresh19",
+        "DA_KSante19",
+        "DA_Vladimir19",
+        "DA_Nasus19",
+        "DA_Galio19",
+        "DA_Smeech19",
+        "DA_Jhin19",
+        "DA_Mel19",
+        "DA_Lucian19"
+      ],
+      "traits": [
+        "DA_Virtuosos19_4",
+        "DA_Jazz19_3",
+        "DA_Encore19_2",
+        "DA_Bodyguard19_2",
+        "DA_Arcanist19_2",
+        "DA_Frontman19_2",
+        "DA_Heartsteel19_1",
+        "DA_RnB19_1"
+      ],
+      "stars": [
+        "DA_Thresh19",
+        "DA_Jhin19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Thresh19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Crownguard",
+          "DA_ProtectorsVow"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_Crownguard": 90,
+          "DA_ProtectorsVow": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14455",
+      "name": "DA_Galio19, DA_Swain19, DA_Locke19, DA_Alistar19, DA_Bard19, DA_Mel19, DA_Pyke19, DA_Aurora19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Galio19",
+        "DA_Swain19",
+        "DA_Locke19",
+        "DA_Alistar19",
+        "DA_Bard19",
+        "DA_Mel19",
+        "DA_Pyke19",
+        "DA_Aurora19"
+      ],
+      "traits": [
+        "DA_Alistar19_UniqueTrait_1",
+        "DA_DemonVision19_3",
+        "DA_Jazz19_2",
+        "DA_Frontman19_2",
+        "DA_Arcanist19_2",
+        "DA_Swiftstriker19_2",
+        "DA_Renegade19_2",
+        "DA_RnB19_1"
+      ],
+      "stars": [
+        "DA_Aurora19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Locke19",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "priority_scores": {
+          "DA_ThiefsGloves": 100
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14457",
+      "name": "DA_Braum19, DA_Lillia19, DA_Gragas19, DA_Leona19, DA_Samira19, DA_Kaisa19, DA_Draven19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Braum19",
+        "DA_Lillia19",
+        "DA_Gragas19",
+        "DA_Leona19",
+        "DA_Samira19",
+        "DA_Kaisa19",
+        "DA_Draven19"
+      ],
+      "traits": [
+        "DA_Trickshot19_3",
+        "DA_KDA19_3",
+        "DA_Juggernaut19_2",
+        "DA_Bodyguard19_2",
+        "DA_Illbeats19_2"
+      ],
+      "stars": [],
+      "levelling": "lvl 7",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Braum19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_Crownguard": 90,
+          "DA_GargoyleStoneplate": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14486",
+      "name": "DA_KSante19, DA_Garen19, DA_Galio19, DA_Swain19, DA_Viego19, DA_Leona19, DA_Smeech19, DA_Mel19, DA_19_Ahri",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_KSante19",
+        "DA_Garen19",
+        "DA_Galio19",
+        "DA_Swain19",
+        "DA_Viego19",
+        "DA_Leona19",
+        "DA_Smeech19",
+        "DA_Mel19",
+        "DA_19_Ahri"
+      ],
+      "traits": [
+        "DA_Garen19_UniqueTrait_1",
+        "DA_Choreographer19_3",
+        "DA_Bodyguard19_2",
+        "DA_Arcanist19_2",
+        "DA_Jazz19_2",
+        "DA_Frontman19_2",
+        "DA_Mosher19_2",
+        "DA_RnB19_1",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_19_Ahri"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Garen19",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "priority_scores": {
+          "DA_ThiefsGloves": 100
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14452",
+      "name": "DA_Olaf19, DA_Braum19, DA_Yorick19, DA_Zac19, DA_Gnar19, DA_Pyke19, DA_Draven19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Olaf19",
+        "DA_Braum19",
+        "DA_Yorick19",
+        "DA_Zac19",
+        "DA_Gnar19",
+        "DA_Pyke19",
+        "DA_Draven19",
+        "DA_Vayne19",
+        "DA_TwistedFate19"
+      ],
+      "traits": [
+        "DA_TwistedFate19_UniqueTrait_1",
+        "DA_Trickshot19_4",
+        "DA_Juggernaut19_4",
+        "DA_Pentakill19_3",
+        "DA_DemonVision19_3",
+        "DA_Illbeats19_2"
+      ],
+      "stars": [
+        "DA_Vayne19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Zac19",
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ],
+        "priority_scores": {
+          "DA_WarmogsArmor": 100,
+          "DA_SpiritVisage": 90,
+          "DA_Crownguard": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14451",
+      "name": "DA_Zac19, DA_Taric19, DA_Graves19, DA_Pyke19, DA_Renekton19, DA_Illaoi19, DA_Taliyah19, DA_Yuumi19, DA_Syndra19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Zac19",
+        "DA_Taric19",
+        "DA_Graves19",
+        "DA_Pyke19",
+        "DA_Renekton19",
+        "DA_Illaoi19",
+        "DA_Taliyah19",
+        "DA_Yuumi19",
+        "DA_Syndra19"
+      ],
+      "traits": [
+        "DA_OceanSong19_7",
+        "DA_Juggernaut19_2",
+        "DA_Renegade19_2",
+        "DA_Frontman19_2",
+        "DA_Illbeats19_2",
+        "DA_Encore19_2"
+      ],
+      "stars": [
+        "DA_Zac19",
+        "DA_Graves19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Zac19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14454",
+      "name": "DA_Wukong19, DA_DrMundo19, DA_KSante19, DA_Leona19, DA_LeeSin19, DA_Rell19, DA_MissFortune19, DA_Alune19, DA_Janna19, DA_Xayah19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Wukong19",
+        "DA_DrMundo19",
+        "DA_KSante19",
+        "DA_Leona19",
+        "DA_LeeSin19",
+        "DA_Rell19",
+        "DA_MissFortune19",
+        "DA_Alune19",
+        "DA_Janna19",
+        "DA_Xayah19"
+      ],
+      "traits": [
+        "DA_Janna19_UniqueTrait_1",
+        "DA_MissFortune19_UniqueTrait_1",
+        "DA_DrMundo19_UniqueTrait_1",
+        "DA_Rell19_UniqueTrait_1",
+        "DA_Heavenscale19_4",
+        "DA_Manager19_3",
+        "DA_Prodigy19_2",
+        "DA_Hitmaker19_2",
+        "DA_Heartsteel19_1",
+        "DA_Bodyguard19_2",
+        "DA_RnB19_1"
+      ],
+      "stars": [
+        "DA_Wukong19",
+        "DA_Xayah19"
+      ],
+      "levelling": "lvl 10",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Wukong19",
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_WarmogsArmor": 100,
+          "DA_GargoyleStoneplate": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14465",
+      "name": "DA_Yorick19, DA_Locke19, DA_Viego19, DA_Swain19, DA_Olaf19, DA_Mordekaiser19, DA_Kayle19, DA_Karthus19, DA_Gnar19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Yorick19",
+        "DA_Locke19",
+        "DA_Viego19",
+        "DA_Swain19",
+        "DA_Olaf19",
+        "DA_Mordekaiser19",
+        "DA_Kayle19",
+        "DA_Karthus19",
+        "DA_Gnar19"
+      ],
+      "traits": [
+        "DA_Pentakill19_7",
+        "DA_DemonVision19_3",
+        "DA_Juggernaut19_2",
+        "DA_Arcanist19_2",
+        "DA_Swiftstriker19_2"
+      ],
+      "stars": [
+        "DA_Kayle19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Yorick19",
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate"
+        ],
+        "priority_scores": {
+          "DA_WarmogsArmor": 100,
+          "DA_SpiritVisage": 90,
+          "DA_GargoyleStoneplate": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14472",
+      "name": "DA_Leona19, DA_Ekko19, DA_Kennen19, DA_Yone19, DA_Yasuo19, DA_DrMundo19, DA_Akali_TrueDamage19, DA_Senna19, DA_MissFortune19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Leona19",
+        "DA_Ekko19",
+        "DA_Kennen19",
+        "DA_Yone19",
+        "DA_Yasuo19",
+        "DA_DrMundo19",
+        "DA_Akali_TrueDamage19",
+        "DA_Senna19",
+        "DA_MissFortune19"
+      ],
+      "traits": [
+        "DA_Akali_TrueDamage19_UniqueTrait_1",
+        "DA_MissFortune19_UniqueTrait_1",
+        "DA_DrMundo19_UniqueTrait_1",
+        "DA_TrueDamage19_5",
+        "DA_Hitmaker19_2",
+        "DA_Bodyguard19_2",
+        "DA_Manager19_2",
+        "DA_Mosher19_2",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_Yasuo19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Yasuo19",
+        "items": [
+          "DA_EdgeOfNight",
+          "DA_HandOfJustice",
+          "DA_InfinityEdge"
+        ],
+        "priority_scores": {
+          "DA_EdgeOfNight": 100,
+          "DA_HandOfJustice": 90,
+          "DA_InfinityEdge": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14466",
+      "name": "DA_Kayn19, DA_KSante19, DA_Sett19, DA_Leona19, DA_DrMundo19, DA_Ezreal19, DA_Yone19, DA_Alune19, DA_Aphelios19",
+      "tier": "S",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Kayn19",
+        "DA_KSante19",
+        "DA_Sett19",
+        "DA_Leona19",
+        "DA_DrMundo19",
+        "DA_Ezreal19",
+        "DA_Yone19",
+        "DA_Alune19",
+        "DA_Aphelios19"
+      ],
+      "traits": [
+        "DA_DrMundo19_UniqueTrait_1",
+        "DA_Heartsteel19_7",
+        "DA_Manager19_3",
+        "DA_Mosher19_2",
+        "DA_Bodyguard19_2"
+      ],
+      "stars": [
+        "DA_Alune19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_DrMundo19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_GargoyleStoneplate": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14453",
+      "name": "DA_Nasus19, DA_KSante19, DA_Lillia19, DA_Tibbers19, DA_Leona19, DA_Garen19, DA_Jax19, DA_RenataGlasc19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Nasus19",
+        "DA_KSante19",
+        "DA_Lillia19",
+        "DA_Tibbers19",
+        "DA_Leona19",
+        "DA_Garen19",
+        "DA_Jax19",
+        "DA_RenataGlasc19"
+      ],
+      "traits": [
+        "DA_Garen19_UniqueTrait_1",
+        "DA_Bodyguard19_6",
+        "DA_Virtuosos19_2",
+        "DA_Choreographer19_2",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_Nasus19",
+        "DA_Jax19",
+        "DA_RenataGlasc19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Nasus19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_SunfireCape",
+          "DA_IonicSpark"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_SunfireCape": 90,
+          "DA_IonicSpark": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14477",
+      "name": "DA_Nasus19, DA_Galio19, DA_KSante19, DA_Ezreal19, DA_Lucian19, DA_Sett19, DA_Jhin19, DA_Yuumi19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Nasus19",
+        "DA_Galio19",
+        "DA_KSante19",
+        "DA_Ezreal19",
+        "DA_Lucian19",
+        "DA_Sett19",
+        "DA_Jhin19",
+        "DA_Yuumi19"
+      ],
+      "traits": [
+        "DA_Encore19_4",
+        "DA_Heartsteel19_3",
+        "DA_Jazz19_2",
+        "DA_Frontman19_2",
+        "DA_Bodyguard19_2",
+        "DA_Virtuosos19_2"
+      ],
+      "stars": [
+        "DA_Nasus19",
+        "DA_Ezreal19",
+        "DA_Lucian19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Nasus19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Evenshroud",
+          "DA_Crownguard"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_Evenshroud": 90,
+          "DA_Crownguard": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14467",
+      "name": "DA_Annie19, DA_Yorick19, DA_Zac19, DA_Vi19, DA_Graves19, DA_Taric19, DA_Olaf19, DA_Karthus19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Annie19",
+        "DA_Yorick19",
+        "DA_Zac19",
+        "DA_Vi19",
+        "DA_Graves19",
+        "DA_Taric19",
+        "DA_Olaf19",
+        "DA_Karthus19"
+      ],
+      "traits": [
+        "DA_Juggernaut19_6",
+        "DA_Pentakill19_3",
+        "DA_OceanSong19_3",
+        "DA_Arcanist19_2"
+      ],
+      "stars": [
+        "DA_Annie19",
+        "DA_Olaf19",
+        "DA_Karthus19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Annie19",
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Crownguard",
+          "DA_SpiritVisage"
+        ],
+        "priority_scores": {
+          "DA_GargoyleStoneplate": 100,
+          "DA_Crownguard": 90,
+          "DA_SpiritVisage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14468",
+      "name": "DA_Annie19, DA_Swain19, DA_Nunu19, DA_Tibbers19, DA_Shyvana19, DA_Gwen19, DA_Elise19, DA_Aurora19, DA_Jinx19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Annie19",
+        "DA_Swain19",
+        "DA_Nunu19",
+        "DA_Tibbers19",
+        "DA_Shyvana19",
+        "DA_Gwen19",
+        "DA_Elise19",
+        "DA_Aurora19",
+        "DA_Jinx19"
+      ],
+      "traits": [
+        "DA_Nunu19_UniqueTrait_1",
+        "DA_Gwen19_UniqueTrait_1",
+        "DA_IonicSpark19_7",
+        "DA_Frontman19_4",
+        "DA_Arcanist19_2"
+      ],
+      "stars": [
+        "DA_Elise19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Shyvana19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor",
+          "DA_Crownguard"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_Crownguard": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14480",
+      "name": "DA_Sett19, DA_Thresh19, DA_Swain19, DA_KSante19, DA_Nasus19, DA_Shyvana19, DA_Vladimir19, DA_Jhin19, DA_Ezreal19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Sett19",
+        "DA_Thresh19",
+        "DA_Swain19",
+        "DA_KSante19",
+        "DA_Nasus19",
+        "DA_Shyvana19",
+        "DA_Vladimir19",
+        "DA_Jhin19",
+        "DA_Ezreal19"
+      ],
+      "traits": [
+        "DA_Frontman19_4",
+        "DA_Virtuosos19_4",
+        "DA_Heartsteel19_3",
+        "DA_Arcanist19_2",
+        "DA_Bodyguard19_2",
+        "DA_Encore19_2"
+      ],
+      "stars": [
+        "DA_Sett19",
+        "DA_KSante19",
+        "DA_Jhin19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Sett19",
+        "items": [
+          "DA_HandOfJustice",
+          "DA_InfinityEdge",
+          "DA_SteraksGage"
+        ],
+        "priority_scores": {
+          "DA_HandOfJustice": 100,
+          "DA_InfinityEdge": 90,
+          "DA_SteraksGage": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14478",
+      "name": "DA_Kennen19, DA_Nasus19, DA_Vi19, DA_Lillia19, DA_KSante19, DA_Ekko19, DA_Leona19, DA_Jax19, DA_Senna19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Kennen19",
+        "DA_Nasus19",
+        "DA_Vi19",
+        "DA_Lillia19",
+        "DA_KSante19",
+        "DA_Ekko19",
+        "DA_Leona19",
+        "DA_Jax19",
+        "DA_Senna19"
+      ],
+      "traits": [
+        "DA_Bodyguard19_6",
+        "DA_EDM19_2",
+        "DA_TrueDamage19_3",
+        "DA_Juggernaut19_2",
+        "DA_Heartsteel19_1"
+      ],
+      "stars": [
+        "DA_Kennen19",
+        "DA_Nasus19",
+        "DA_Jax19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Kennen19",
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_HandOfJustice",
+          "DA_EdgeOfNight"
+        ],
+        "priority_scores": {
+          "DA_JeweledGauntlet": 100,
+          "DA_HandOfJustice": 90,
+          "DA_EdgeOfNight": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14474",
+      "name": "DA_Shyvana19, DA_Tibbers19, DA_Elise19, DA_Gwen19, DA_KSante19, DA_Annie19, DA_Aurora19, DA_Mel19, DA_Jinx19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Shyvana19",
+        "DA_Tibbers19",
+        "DA_Elise19",
+        "DA_Gwen19",
+        "DA_KSante19",
+        "DA_Annie19",
+        "DA_Aurora19",
+        "DA_Mel19",
+        "DA_Jinx19"
+      ],
+      "traits": [
+        "DA_Gwen19_UniqueTrait_1",
+        "DA_IonicSpark19_7",
+        "DA_Arcanist19_2",
+        "DA_Bodyguard19_2",
+        "DA_Frontman19_2",
+        "DA_Heartsteel19_1",
+        "DA_RnB19_1"
+      ],
+      "stars": [
+        "DA_Tibbers19",
+        "DA_Annie19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Tibbers19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_GargoyleStoneplate": 90,
+          "DA_WarmogsArmor": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14473",
+      "name": "DA_Zac19, DA_Illaoi19, DA_Graves19, DA_Renekton19, DA_Syndra19, DA_Taric19, DA_Ashe19, DA_Taliyah19, DA_Yuumi19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Zac19",
+        "DA_Illaoi19",
+        "DA_Graves19",
+        "DA_Renekton19",
+        "DA_Syndra19",
+        "DA_Taric19",
+        "DA_Ashe19",
+        "DA_Taliyah19",
+        "DA_Yuumi19"
+      ],
+      "traits": [
+        "DA_OceanSong19_7",
+        "DA_Juggernaut19_2",
+        "DA_Illbeats19_2",
+        "DA_Frontman19_2",
+        "DA_Encore19_2"
+      ],
+      "stars": [
+        "DA_Illaoi19",
+        "DA_Renekton19",
+        "DA_Ashe19"
+      ],
+      "levelling": "lvl 9",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_Zac19",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate"
+        ],
+        "priority_scores": {
+          "DA_SpiritVisage": 100,
+          "DA_WarmogsArmor": 90,
+          "DA_GargoyleStoneplate": 80
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    },
+    {
+      "cluster_id": "qq14469",
+      "name": "DA_Leona19, DA_Ekko19, DA_AkaliKDA19, DA_Gragas19, DA_19_Ahri, DA_Seraphine19_Indie, DA_Lillia19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 0.0,
+      "top4_rate": 0.0,
+      "win_rate": 0.0,
+      "count": 0,
+      "units": [
+        "DA_Leona19",
+        "DA_Ekko19",
+        "DA_AkaliKDA19",
+        "DA_Gragas19",
+        "DA_19_Ahri",
+        "DA_Seraphine19_Indie",
+        "DA_Lillia19",
+        "DA_Neeko19"
+      ],
+      "traits": [
+        "DA_Seraphine19_IndieTrait_1",
+        "DA_KDA19_5",
+        "DA_Bodyguard19_2",
+        "DA_Juggernaut19_2",
+        "DA_Prodigy19_2"
+      ],
+      "stars": [
+        "DA_Gragas19",
+        "DA_Lillia19"
+      ],
+      "levelling": "lvl 8",
+      "difficulty": 0.0,
+      "best_build": {
+        "carry": "DA_AkaliKDA19",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "priority_scores": {
+          "DA_ThiefsGloves": 100
+        },
+        "avg_placement": 0.0,
+        "place_change": 0.0
+      },
+      "all_builds": []
+    }
+  ]
+}

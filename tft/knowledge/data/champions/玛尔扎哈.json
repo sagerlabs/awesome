@@ -1,0 +1,79 @@
+{
+  "name": "玛尔扎哈",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "tier": "A",
+      "avg_placement": 4.2605
+    },
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "tier": "A",
+      "avg_placement": 4.5004
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "tier": "D",
+      "avg_placement": 5.4824
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.0478,
+      "count": 3659,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "items": [
+        "巨人杀手",
+        "珠光护手",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 3.5862,
+      "count": 29,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "珠光护手": 85,
+        "灭世者的死亡之帽": 72
+      }
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "items": [
+        "大天使之杖",
+        "海克斯科技枪刃",
+        "珠光护手"
+      ],
+      "avg_placement": 3.4,
+      "count": 5,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "海克斯科技枪刃": 85,
+        "珠光护手": 72
+      }
+    }
+  ]
+}

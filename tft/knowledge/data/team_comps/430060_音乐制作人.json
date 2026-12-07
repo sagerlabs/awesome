@@ -1,0 +1,578 @@
+{
+  "cluster_id": "430060",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿木木",
+    "阿木木",
+    "金克丝",
+    "卢锡安",
+    "赛娜",
+    "赛娜",
+    "霞",
+    "奎桑提",
+    "加里奥"
+  ],
+  "traits": [
+    "EMO (1)",
+    "音乐制作人 (2)"
+  ],
+  "stars": [
+    "赛娜",
+    "艾克",
+    "奎桑提",
+    "布隆",
+    "阿木木",
+    "提伯斯",
+    "伊芙琳"
+  ],
+  "name_string": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+  "display_names": [
+    {
+      "name": "音乐制作人",
+      "type": "trait",
+      "score": 1.1272961650016113
+    },
+    {
+      "name": "赛娜",
+      "type": "unit",
+      "score": 4.143248469223332
+    }
+  ],
+  "count": 3124,
+  "avg_placement": 5.5874,
+  "top4_rate": 0.2974,
+  "win_rate": 0.0538,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "赛娜",
+      "items": [
+        "死亡之刃",
+        "无尽之刃",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.9472,
+      "count": 303,
+      "score": 0.6978,
+      "place_change": -0.636,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "奎桑提",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 4.3333,
+      "count": 15,
+      "score": 0.2057,
+      "place_change": -1.249,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "unit": "卢锡安",
+      "items": [
+        "无尽之刃",
+        "红霸符",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.4444,
+      "count": 9,
+      "score": 0.1787,
+      "place_change": -2.138,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "红霸符": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "加里奥",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4,
+      "count": 13,
+      "score": 0.1442,
+      "place_change": -1.583,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 2909,
+      "avg": 5.3572,
+      "pcnt": 0.93748
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 2909,
+      "avg": 5.3496,
+      "pcnt": 0.93748
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 2528,
+      "avg": 5.3845,
+      "pcnt": 0.8147
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 1657,
+      "avg": 5.236,
+      "pcnt": 0.534
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1366,
+      "avg": 5.2094,
+      "pcnt": 0.44022
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 1104,
+      "avg": 5.0806,
+      "pcnt": 0.35578
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 985,
+      "avg": 5.1239,
+      "pcnt": 0.31743
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 540,
+      "avg": 4.9704,
+      "pcnt": 0.17403
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 22,
+      "avg": 5.5,
+      "pick_rate": 0.002646
+    },
+    {
+      "day": "2026-12-03",
+      "count": 165,
+      "avg": 5.4909,
+      "pick_rate": 0.001794
+    },
+    {
+      "day": "2026-12-04",
+      "count": 481,
+      "avg": 5.5489,
+      "pick_rate": 0.001605
+    },
+    {
+      "day": "2026-12-05",
+      "count": 957,
+      "avg": 5.5747,
+      "pick_rate": 0.001763
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1519,
+      "avg": 5.5556,
+      "pick_rate": 0.001864
+    },
+    {
+      "day": "2026-12-07",
+      "count": 198,
+      "avg": 5.8636,
+      "pick_rate": 0.001525
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": -0.027,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430060",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "红霸符",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 1,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "红霸符",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 1,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "红霸符",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 1,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

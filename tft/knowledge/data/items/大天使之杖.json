@@ -2,60 +2,28 @@
   "name": "大天使之杖",
   "priority_list": [
     {
-      "cluster_id": "426000",
-      "comp_name": "DA_18_Defender, DA_18_Rengar",
-      "comp_tier": "S",
-      "comp_avg": 4.0991,
-      "carry": "卡西奥佩娅",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "comp_tier": "A",
+      "comp_avg": 4.3068,
+      "carry": "璐璐",
       "priority_score": 100
     },
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "拉露恩",
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "comp_tier": "A",
+      "comp_avg": 4.3446,
+      "carry": "崔斯特",
       "priority_score": 100
     },
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.2845,
-      "carry": "乐芙兰",
+      "comp_avg": 4.3481,
+      "carry": "莉莉娅",
       "priority_score": 100
-    },
-    {
-      "cluster_id": "426000",
-      "comp_name": "DA_18_Defender, DA_18_Rengar",
-      "comp_tier": "S",
-      "comp_avg": 4.0991,
-      "carry": "费德提克",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426009",
-      "comp_name": "DA_18_Invoker, DA_18_Morgana",
-      "comp_tier": "A",
-      "comp_avg": 4.4227,
-      "carry": "拉露恩",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
-      "comp_tier": "A",
-      "comp_avg": 4.5055,
-      "carry": "索拉卡",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426018",
-      "comp_name": "DA_18_Defender, DA_18_Cassiopeia",
-      "comp_tier": "A",
-      "comp_avg": 4.5077,
-      "carry": "卡西奥佩娅",
-      "priority_score": 85
     }
   ]
 }

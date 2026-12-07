@@ -1,0 +1,507 @@
+{
+  "cluster_id": "430045",
+  "tft_set": "TFTSet19",
+  "units": [
+    "艾希",
+    "格雷福斯",
+    "雷克顿",
+    "斯维因",
+    "辛德拉",
+    "塔里克",
+    "扎克",
+    "佐伊",
+    "塔莉垭"
+  ],
+  "traits": [
+    "法师 (1)",
+    "主唱 (1)",
+    "主宰 (1)",
+    "海之歌 (3)"
+  ],
+  "stars": [
+    "佐伊",
+    "巴德",
+    "萨勒芬妮",
+    "阿木木"
+  ],
+  "name_string": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+  "display_names": [
+    {
+      "name": "海之歌",
+      "type": "trait",
+      "score": 2.370355885803676
+    },
+    {
+      "name": "扎克",
+      "type": "unit",
+      "score": 2.348259679311693
+    },
+    {
+      "name": "辛德拉",
+      "type": "unit",
+      "score": 1.8807195932733671
+    }
+  ],
+  "count": 2599,
+  "avg_placement": 5.8957,
+  "top4_rate": 0.2628,
+  "win_rate": 0.0235,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.6364,
+      "count": 11,
+      "score": 0.4559,
+      "place_change": -2.261,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "塔莉垭",
+      "items": [
+        "巨人杀手",
+        "珠光护手",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.9091,
+      "count": 11,
+      "score": 0.2565,
+      "place_change": -1.988,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "珠光护手": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "辛德拉",
+      "items": [
+        "大天使之杖",
+        "珠光护手",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.4545,
+      "count": 11,
+      "score": 0.2486,
+      "place_change": -1.443,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "珠光护手": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "佐伊",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "朔极之矛"
+      ],
+      "avg_placement": 5.25,
+      "count": 36,
+      "score": 0.1154,
+      "place_change": -0.647,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 2215,
+      "avg": 5.6488,
+      "pcnt": 0.86625
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 1721,
+      "avg": 5.5038,
+      "pcnt": 0.67305
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 1294,
+      "avg": 5.6399,
+      "pcnt": 0.50606
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 911,
+      "avg": 5.3063,
+      "pcnt": 0.35628
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 595,
+      "avg": 5.3966,
+      "pcnt": 0.23269
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 530,
+      "avg": 5.1679,
+      "pcnt": 0.20727
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 436,
+      "avg": 5.2638,
+      "pcnt": 0.17051
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-03",
+      "count": 111,
+      "avg": 5.8559,
+      "pick_rate": 0.001207
+    },
+    {
+      "day": "2026-12-04",
+      "count": 410,
+      "avg": 5.961,
+      "pick_rate": 0.001368
+    },
+    {
+      "day": "2026-12-05",
+      "count": 744,
+      "avg": 5.9758,
+      "pick_rate": 0.00137
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1265,
+      "avg": 5.8443,
+      "pick_rate": 0.001552
+    },
+    {
+      "day": "2026-12-07",
+      "count": 185,
+      "avg": 5.7622,
+      "pick_rate": 0.001425
+    }
+  ],
+  "levelling": "Standard",
+  "difficulty": -0.294,
+  "tags": [
+    "hybrid_items"
+  ],
+  "plan": {
+    "cluster_id": "430045",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "辛德拉",
+          "champion_id": "DA_Syndra19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "塔里克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "塔里克 收到后排，紧贴 佐伊 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "辛德拉",
+          "champion_id": "DA_Syndra19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

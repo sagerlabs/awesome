@@ -1,0 +1,535 @@
+{
+  "cluster_id": "430037",
+  "tft_set": "TFTSet19",
+  "units": [
+    "艾克",
+    "伊芙琳",
+    "古拉加斯",
+    "格雷福斯",
+    "奎桑提",
+    "凯南",
+    "奇亚娜"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "心之钢 (1)",
+    "主宰 (1)",
+    "K/DA (2)",
+    "非主流 (2)",
+    "真实伤害 (1)"
+  ],
+  "stars": [
+    "奇亚娜",
+    "伊芙琳",
+    "艾克",
+    "古拉加斯",
+    "莎弥拉",
+    "内瑟斯",
+    "俄洛伊",
+    "拉克丝",
+    "伊泽瑞尔",
+    "伊莉丝",
+    "萨勒芬妮",
+    "阿木木",
+    "卡尔萨斯"
+  ],
+  "name_string": "DA_Renegade19, DA_Qiyana19",
+  "display_names": [
+    {
+      "name": "非主流",
+      "type": "trait",
+      "score": 2.506862363077456
+    },
+    {
+      "name": "奇亚娜",
+      "type": "unit",
+      "score": 4.396447590596181
+    }
+  ],
+  "count": 47408,
+  "avg_placement": 4.4085,
+  "top4_rate": 0.5226,
+  "win_rate": 0.1138,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "伊芙琳",
+      "items": [
+        "纳什之牙",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.346,
+      "count": 945,
+      "score": 0.4727,
+      "place_change": -1.066,
+      "priority_scores": {
+        "纳什之牙": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "奇亚娜",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "正义之手"
+      ],
+      "avg_placement": 4.1011,
+      "count": 3056,
+      "score": 0.4284,
+      "place_change": -0.311,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 72
+      }
+    },
+    {
+      "unit": "古拉加斯",
+      "items": [
+        "薄暮法袍",
+        "离子火花",
+        "日炎斗篷"
+      ],
+      "avg_placement": 3.1609,
+      "count": 230,
+      "score": 0.2423,
+      "place_change": -1.252,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "离子火花": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "unit": "艾克",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "日炎斗篷"
+      ],
+      "avg_placement": 3.0397,
+      "count": 579,
+      "score": 0.198,
+      "place_change": -1.373,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "日炎斗篷": 72
+      }
+    }
+  ],
+  "build_items": {
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 62684,
+      "avg": 4.1717,
+      "pcnt": 1.35697
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 43630,
+      "avg": 4.2137,
+      "pcnt": 0.94449
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 21250,
+      "avg": 4.0792,
+      "pcnt": 0.46002
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 19482,
+      "avg": 3.8482,
+      "pcnt": 0.42174
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 17703,
+      "avg": 3.8203,
+      "pcnt": 0.38323
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 15805,
+      "avg": 4.1113,
+      "pcnt": 0.34214
+    },
+    "日炎斗篷": {
+      "itemNames": "DA_SunfireCape",
+      "count": 13300,
+      "avg": 3.783,
+      "pcnt": 0.28792
+    },
+    "纳什之牙": {
+      "itemNames": "DA_NashorsTooth",
+      "count": 10924,
+      "avg": 3.7475,
+      "pcnt": 0.23648
+    },
+    "离子火花": {
+      "itemNames": "DA_IonicSpark",
+      "count": 7686,
+      "avg": 3.765,
+      "pcnt": 0.16639
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 25,
+      "avg": 4.44,
+      "pick_rate": 0.003007
+    },
+    {
+      "day": "2026-12-03",
+      "count": 423,
+      "avg": 4.6217,
+      "pick_rate": 0.004598
+    },
+    {
+      "day": "2026-12-04",
+      "count": 2842,
+      "avg": 4.6158,
+      "pick_rate": 0.009484
+    },
+    {
+      "day": "2026-12-05",
+      "count": 13552,
+      "avg": 4.4501,
+      "pick_rate": 0.024961
+    },
+    {
+      "day": "2026-12-06",
+      "count": 25700,
+      "avg": 4.3749,
+      "pick_rate": 0.031536
+    },
+    {
+      "day": "2026-12-07",
+      "count": 4312,
+      "avg": 4.3829,
+      "pick_rate": 0.03322
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": 0.049,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430037",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "纳什之牙",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "离子火花",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奇亚娜",
+          "champion_id": "DA_Qiyana19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "正义之手"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 奇亚娜 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "纳什之牙",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "离子火花",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奇亚娜",
+          "champion_id": "DA_Qiyana19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "正义之手"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "纳什之牙",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "离子火花",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奇亚娜",
+          "champion_id": "DA_Qiyana19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "正义之手"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

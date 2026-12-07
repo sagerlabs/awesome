@@ -1,0 +1,51 @@
+{
+  "name": "莫德凯撒",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "tier": "B",
+      "avg_placement": 4.6262
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "tier": "C",
+      "avg_placement": 5.0869
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "items": [
+        "饮血剑",
+        "夜之锋刃",
+        "鬼索的狂暴之刃"
+      ],
+      "avg_placement": 4.0981,
+      "count": 3272,
+      "priority_scores": {
+        "饮血剑": 100,
+        "夜之锋刃": 85,
+        "鬼索的狂暴之刃": 72
+      }
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "items": [
+        "夜之锋刃",
+        "鬼索的狂暴之刃",
+        "珠光护手"
+      ],
+      "avg_placement": 2.4,
+      "count": 5,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "鬼索的狂暴之刃": 85,
+        "珠光护手": 72
+      }
+    }
+  ]
+}

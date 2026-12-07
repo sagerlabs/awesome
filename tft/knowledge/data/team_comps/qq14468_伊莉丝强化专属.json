@@ -1,0 +1,508 @@
+{
+  "cluster_id": "qq14468",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号北派解说",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14468/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "安妮",
+    "斯维因",
+    "努努和威朗普",
+    "提伯斯",
+    "希瓦娜",
+    "格温",
+    "伊莉丝",
+    "阿萝拉",
+    "金克丝"
+  ],
+  "traits": [
+    "迪斯科 (1)",
+    "灵罗吉他 (1)",
+    "离子火花 (7)",
+    "主唱 (4)",
+    "法师 (2)"
+  ],
+  "stars": [
+    "伊莉丝"
+  ],
+  "name_string": "DA_Annie19, DA_Swain19, DA_Nunu19, DA_Tibbers19, DA_Shyvana19, DA_Gwen19, DA_Elise19, DA_Aurora19, DA_Jinx19",
+  "display_names": [
+    {
+      "name": "伊莉丝强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "振奋盔甲",
+        "狂徒铠甲",
+        "冕卫"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "狂徒铠甲": 90,
+        "冕卫": 80
+      }
+    },
+    {
+      "unit": "格温",
+      "items": [
+        "虚空之杖",
+        "莫雷洛秘典",
+        "珠光护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "虚空之杖": 100,
+        "莫雷洛秘典": 90,
+        "珠光护手": 80
+      }
+    },
+    {
+      "unit": "伊莉丝",
+      "items": [
+        "珠光护手",
+        "正义之手",
+        "巨人杀手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "珠光护手": 100,
+        "正义之手": 90,
+        "巨人杀手": 80
+      }
+    },
+    {
+      "unit": "金克丝",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 90,
+        "最后的轻语": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14468",
+    "name": "伊莉丝强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "努努和威朗普",
+          "champion_id": "DA_Nunu19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "冕卫"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "虚空之杖",
+            "莫雷洛秘典",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 1,
+          "col": 5,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "巨人杀手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ],
+          "is_core": true,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "迪斯科",
+          "count": 1,
+          "id": "DA_Nunu19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "灵罗吉他",
+          "count": 1,
+          "id": "DA_Gwen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "离子火花",
+          "count": 7,
+          "id": "DA_IonicSpark19",
+          "tier": "silver"
+        },
+        {
+          "name": "主唱",
+          "count": 4,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "蜘蛛对位找脆皮一侧减员再次释放技能，格温同侧集火。前排尽量贴格温站吃减伤光环。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "4",
+      "units": [
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 1,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "巨人杀手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "芸阿娜",
+          "champion_id": "DA_Yunara19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "离子火花",
+          "count": 3,
+          "id": "DA_IonicSpark19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期用3离子+瑟提开2主唱1心之钢，在蜘蛛三星后补充到5离子+乌鸦/任意护卫，能开7离子优先开7离子。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "冕卫"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "虚空之杖",
+            "莫雷洛秘典",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 1,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "巨人杀手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "灵罗吉他",
+          "count": 1,
+          "id": "DA_Gwen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "离子火花",
+          "count": 7,
+          "id": "DA_IonicSpark19",
+          "tier": "silver"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "开局不升人口划水，3-1卡四人口最后一波all in出蜘蛛的三星。随后补充离子单位不D牌，升到八人口后D牌找体系内四费卡的二星。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "安妮",
+        "row": 3,
+        "col": 4,
+        "from_row": 0,
+        "from_col": 1,
+        "note": "安妮 收到后排，紧贴 伊莉丝 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期用3离子+瑟提开2主唱1心之钢，在蜘蛛三星后补充到5离子+乌鸦/任意护卫，能开7离子优先开7离子。\n【D牌节奏】开局不升人口划水，3-1卡四人口最后一波all in出蜘蛛的三星。随后补充离子单位不D牌，升到八人口后D牌找体系内四费卡的二星。\n【装备思路】主C蜘蛛核心装备法爆，其次正义/夜刃二选一，第三件补输出装巨杀/帽子/破防。\n主T龙女选择常规前排装即可，副C格温/阿萝拉带功能装。金克丝消化阵容物理装备。\n【站位思路】蜘蛛对位找脆皮一侧减员再次释放技能，格温同侧集火。前排尽量贴格温站吃减伤光环。\n【强化符文】刚需符文[齿痕]，之后优先找装备类符文，其次选择战力符文，尽量不拿经济类。\n【克制关系】蜘蛛后期很难杀起来，需要补充整体质量和其他C位的装备。"
+}

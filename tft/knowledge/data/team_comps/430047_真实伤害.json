@@ -1,0 +1,488 @@
+{
+  "cluster_id": "430047",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿卡丽",
+    "蒙多医生",
+    "艾克",
+    "凯南",
+    "蕾欧娜",
+    "厄运小姐",
+    "赛娜",
+    "亚索",
+    "永恩",
+    "约里克"
+  ],
+  "traits": [
+    "说唱女王 (1)",
+    "护卫 (1)",
+    "唱片大亨 (1)",
+    "心之钢 (1)",
+    "音乐制作人 (1)",
+    "经纪人 (1)",
+    "8比特音乐 (1)",
+    "舞者 (1)",
+    "真实伤害 (2)"
+  ],
+  "stars": [
+    "阿木木",
+    "伊芙琳"
+  ],
+  "name_string": "DA_TrueDamage19, DA_Yasuo19",
+  "display_names": [
+    {
+      "name": "真实伤害",
+      "type": "trait",
+      "score": 2.2153411764705884
+    },
+    {
+      "name": "亚索",
+      "type": "unit",
+      "score": 3.8802352941176466
+    }
+  ],
+  "count": 10789,
+  "avg_placement": 5.0631,
+  "top4_rate": 0.3873,
+  "win_rate": 0.1076,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "亚索",
+      "items": [
+        "巨人杀手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.8636,
+      "count": 22,
+      "score": 0.4638,
+      "place_change": -1.204,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "夜之锋刃",
+        "珠光护手",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.8696,
+      "count": 23,
+      "score": 0.3178,
+      "place_change": -1.198,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "珠光护手": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "unit": "永恩",
+      "items": [
+        "饮血剑",
+        "泰坦的坚决",
+        "真实伤害纹章"
+      ],
+      "avg_placement": 4.4681,
+      "count": 47,
+      "score": 0.1108,
+      "place_change": -0.6,
+      "priority_scores": {
+        "饮血剑": 100,
+        "泰坦的坚决": 85,
+        "真实伤害纹章": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 4.3333,
+      "count": 27,
+      "score": 0.0693,
+      "place_change": -0.734,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "石像鬼石板甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 6640,
+      "avg": 4.8125,
+      "pcnt": 0.62494
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 6445,
+      "avg": 4.6877,
+      "pcnt": 0.60659
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 6247,
+      "avg": 4.8502,
+      "pcnt": 0.58795
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 6102,
+      "avg": 4.9066,
+      "pcnt": 0.57431
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 5187,
+      "avg": 4.717,
+      "pcnt": 0.48819
+    },
+    "真实伤害纹章": {
+      "itemNames": "DA_TrueDamage19_Emblem",
+      "count": 4408,
+      "avg": 4.9973,
+      "pcnt": 0.41487
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 4290,
+      "avg": 4.8163,
+      "pcnt": 0.40376
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 3965,
+      "avg": 4.8061,
+      "pcnt": 0.37318
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 3546,
+      "avg": 4.7324,
+      "pcnt": 0.33374
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 3252,
+      "avg": 4.54,
+      "pcnt": 0.30607
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 2495,
+      "avg": 4.424,
+      "pcnt": 0.23482
+    },
+    "舞者纹章": {
+      "itemNames": "DA_Mosher19_Emblem",
+      "count": 1090,
+      "avg": 4.6156,
+      "pcnt": 0.10259
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 74,
+      "avg": 5.6081,
+      "pick_rate": 0.008901
+    },
+    {
+      "day": "2026-12-03",
+      "count": 652,
+      "avg": 4.9233,
+      "pick_rate": 0.007088
+    },
+    {
+      "day": "2026-12-04",
+      "count": 2039,
+      "avg": 4.9711,
+      "pick_rate": 0.006804
+    },
+    {
+      "day": "2026-12-05",
+      "count": 3228,
+      "avg": 5.1103,
+      "pick_rate": 0.005946
+    },
+    {
+      "day": "2026-12-06",
+      "count": 4846,
+      "avg": 5.0941,
+      "pick_rate": 0.005946
+    },
+    {
+      "day": "2026-12-07",
+      "count": 717,
+      "avg": 4.8173,
+      "pick_rate": 0.005524
+    }
+  ],
+  "levelling": "Fast 9",
+  "difficulty": -0.066,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "430047",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "珠光护手",
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "厄运小姐",
+          "champion_id": "DA_MissFortune19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "真实伤害纹章"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "石像鬼石板甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "艾克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "艾克 收到后排，紧贴 永恩 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "真实伤害纹章"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "石像鬼石板甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

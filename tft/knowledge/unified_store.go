@@ -261,6 +261,10 @@ func enrichCompSummaryWithMeta(summary contracts.CompSummary, metaComp *models.M
 		summary.AllBuilds = metaBuildsToBuildInfos(metaComp.Builds)
 	}
 	summary.Plan = compPlanFromMetaComp(metaComp)
+	summary.Author = metaComp.Author
+	summary.SourceURL = metaComp.SourceURL
+	summary.DifficultyLabel = metaComp.DifficultyLabel
+	summary.Notes = metaComp.Description
 
 	return summary
 }

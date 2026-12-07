@@ -1,0 +1,53 @@
+{
+  "name": "史密奇",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "tier": "S",
+      "avg_placement": 4.24
+    },
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.274
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.4351
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "tier": "A",
+      "avg_placement": 4.4949
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "items": [
+        "饮血剑",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 2.692,
+      "count": 250,
+      "priority_scores": {
+        "饮血剑": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ]
+}

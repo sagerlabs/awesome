@@ -2,147 +2,131 @@
   "name": "朔极之矛",
   "priority_list": [
     {
-      "cluster_id": "426023",
-      "comp_name": "DA_18_Slayer, DA_18_Warwick",
-      "comp_tier": "A",
-      "comp_avg": 4.399,
-      "carry": "沃里克",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426003",
-      "comp_name": "DA_18_Sprykin, DA_18_Azir",
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
       "comp_tier": "S",
-      "comp_avg": 4.1276,
-      "carry": "婕拉",
+      "comp_avg": 4.24,
+      "carry": "梅尔",
       "priority_score": 85
     },
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "comp_tier": "S",
-      "comp_avg": 4.1832,
-      "carry": "奈德丽",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "comp_tier": "A",
+      "comp_avg": 4.2605,
+      "carry": "阿狸",
       "priority_score": 85
     },
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "comp_tier": "A",
-      "comp_avg": 4.2845,
+      "comp_avg": 4.274,
+      "carry": "梅尔",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "comp_tier": "A",
+      "comp_avg": 4.2882,
+      "carry": "萨勒芬妮",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "comp_tier": "A",
+      "comp_avg": 4.2882,
       "carry": "提莫",
       "priority_score": 85
     },
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.3911,
-      "carry": "伊泽瑞尔",
+      "comp_avg": 4.3481,
+      "carry": "萨勒芬妮",
       "priority_score": 85
     },
     {
-      "cluster_id": "426016",
-      "comp_name": "DA_18_Hunter, DA_18_Malphite",
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
       "comp_tier": "A",
-      "comp_avg": 4.4727,
-      "carry": "奈德丽",
+      "comp_avg": 4.3533,
+      "carry": "萨勒芬妮",
       "priority_score": 85
     },
     {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
       "comp_tier": "A",
-      "comp_avg": 4.4939,
-      "carry": "奈德丽",
+      "comp_avg": 4.3533,
+      "carry": "妮蔻",
       "priority_score": 85
     },
     {
-      "cluster_id": "426002",
-      "comp_name": "DA_18_Elderwood, DA_18_Aphelios",
-      "comp_tier": "S",
-      "comp_avg": 4.1877,
-      "carry": "伊泽瑞尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "拉露恩",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
       "comp_tier": "A",
-      "comp_avg": 4.2727,
-      "carry": "拉露恩",
+      "comp_avg": 4.3533,
+      "carry": "伊芙琳",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "comp_tier": "A",
+      "comp_avg": 4.4351,
+      "carry": "悠米",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "comp_tier": "A",
+      "comp_avg": 4.4351,
+      "carry": "梅尔",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "comp_tier": "A",
+      "comp_avg": 4.4413,
+      "carry": "阿萝拉",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "comp_tier": "A",
+      "comp_avg": 4.4413,
+      "carry": "梅尔",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "comp_tier": "A",
+      "comp_avg": 4.3068,
+      "carry": "璐璐",
       "priority_score": 72
     },
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.2845,
-      "carry": "乐芙兰",
+      "comp_avg": 4.3481,
+      "carry": "妮蔻",
       "priority_score": 72
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
       "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "伊泽瑞尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
-      "comp_tier": "A",
-      "comp_avg": 4.3357,
+      "comp_avg": 4.4949,
       "carry": "阿狸",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
-      "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "索拉卡",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426012",
-      "comp_name": "DA_18_Elderwood, DA_18_KhaZix",
-      "comp_tier": "A",
-      "comp_avg": 4.3675,
-      "carry": "伊泽瑞尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
-      "comp_tier": "A",
-      "comp_avg": 4.5055,
-      "carry": "伊泽瑞尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
-      "comp_tier": "A",
-      "comp_avg": 4.5055,
-      "carry": "索拉卡",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
-      "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "克格莫",
       "priority_score": 72
     }
   ]

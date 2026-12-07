@@ -127,6 +127,7 @@ compose-up: ## docker compose 启动（读取 .env）
 data: ## 拉取最新中文数据并拆分到 knowledge（可传 PATCH_NOTE_URL=官方公告链接）
 	@echo "📦 开始更新 TFT knowledge 数据..."
 	$(PYTHON) $(UPDATE_SCRIPT) $(if $(PATCH_NOTE_URL),--patch-note-url "$(PATCH_NOTE_URL)")
+	@$(PYTHON) scripts/fetch_qq_comps.py
 	@echo "✅ knowledge 数据更新完成"
 
 .PHONY: data-local
@@ -136,6 +137,9 @@ data-local: ## 使用本地 metadata JSON 重新生成 knowledge（不访问网�
 	@echo "✅ knowledge 数据生成完成"
 
 .PHONY: data-enrich
+data-qq: ## 接入国服官网阵容（真实站位 / 运营文案 / 作者署名；需联网，写入 team_comps/qq*.json）
+	@$(PYTHON) scripts/fetch_qq_comps.py
+
 data-enrich: ## 为已有 team_comps 补全分阶段棋盘/站位/防刺客/标签（不联网、不重拉数据）
 	@$(PYTHON) scripts/enrich_comp_stages.py --knowledge-dir $(KNOWLEDGE_DIR)
 

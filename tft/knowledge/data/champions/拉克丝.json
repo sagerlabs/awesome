@@ -1,37 +1,46 @@
 {
   "name": "拉克丝",
-  "appear_in_comps": [],
-  "builds": [
+  "appear_in_comps": [
     {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "items": [
-        "珠光护手",
-        "朔极之矛",
-        "强袭者的链枷"
-      ],
-      "avg_placement": 3.0909,
-      "count": 99,
-      "priority_scores": {
-        "珠光护手": 100,
-        "朔极之矛": 85,
-        "强袭者的链枷": 72
-      }
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "tier": "A",
+      "avg_placement": 4.5004
     },
     {
-      "cluster_id": "426056",
-      "comp_name": "DA_18_Blackthorn, DA_18_Azir",
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "tier": "D",
+      "avg_placement": 5.4824
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
       "items": [
-        "红霸符",
-        "朔极之矛",
-        "虚空之杖"
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
       ],
-      "avg_placement": 2.9231,
-      "count": 13,
+      "avg_placement": 3.9419,
+      "count": 86,
       "priority_scores": {
-        "红霸符": 100,
-        "朔极之矛": 85,
-        "虚空之杖": 72
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
       }
     }
   ]

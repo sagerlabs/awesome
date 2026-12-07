@@ -1,0 +1,101 @@
+{
+  "name": "弗拉基米尔",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "tier": "S",
+      "avg_placement": 4.24
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "tier": "D",
+      "avg_placement": 5.815
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "tier": "D",
+      "avg_placement": 5.8249
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "items": [
+        "蓝霸符",
+        "莫雷洛秘典",
+        "舞者纹章"
+      ],
+      "avg_placement": 2.6015,
+      "count": 1960,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "莫雷洛秘典": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "items": [
+        "适应性头盔",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.4023,
+      "count": 87,
+      "priority_scores": {
+        "适应性头盔": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "items": [
+        "蓝霸符",
+        "珠光护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.6087,
+      "count": 23,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "珠光护手": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "items": [
+        "珠光护手",
+        "莫雷洛秘典",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.0952,
+      "count": 21,
+      "priority_scores": {
+        "珠光护手": 100,
+        "莫雷洛秘典": 85,
+        "朔极之矛": 72
+      }
+    }
+  ]
+}

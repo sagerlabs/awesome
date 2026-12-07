@@ -1,0 +1,13 @@
+{
+  "name": "天才纹章",
+  "priority_list": [
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "comp_tier": "A",
+      "comp_avg": 4.5004,
+      "carry": "阿木木",
+      "priority_score": 72
+    }
+  ]
+}

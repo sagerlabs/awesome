@@ -1,0 +1,102 @@
+{
+  "name": "蒙多医生",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "tier": "C",
+      "avg_placement": 5.0631
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "items": [
+        "石像鬼石板甲",
+        "主宰纹章",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 2.405,
+      "count": 358,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "主宰纹章": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.4677,
+      "count": 124,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 2.5,
+      "count": 12,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 72
+      }
+    }
+  ]
+}

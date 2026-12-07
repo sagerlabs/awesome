@@ -1,0 +1,81 @@
+{
+  "name": "佛耶戈",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "tier": "A",
+      "avg_placement": 4.2605
+    },
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "tier": "A",
+      "avg_placement": 4.4059
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "tier": "A",
+      "avg_placement": 4.4949
+    },
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "tier": "B",
+      "avg_placement": 4.6262
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.7712
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "tier": "C",
+      "avg_placement": 5.0869
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.9346,
+      "count": 1972,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.62,
+      "count": 100,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    }
+  ]
+}

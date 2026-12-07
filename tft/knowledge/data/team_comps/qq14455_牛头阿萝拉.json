@@ -1,0 +1,531 @@
+{
+  "cluster_id": "qq14455",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号云顶小猪",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14455/detail",
+  "difficulty_label": "高手进阶",
+  "units": [
+    "加里奥",
+    "斯维因",
+    "洛克",
+    "阿利斯塔",
+    "巴德",
+    "梅尔",
+    "派克",
+    "阿萝拉"
+  ],
+  "traits": [
+    "乡村音乐 (1)",
+    "摇滚恶魔 (3)",
+    "爵士乐 (2)",
+    "主唱 (2)",
+    "法师 (2)",
+    "迅击鼓手 (2)",
+    "非主流 (2)",
+    "R&B (1)"
+  ],
+  "stars": [
+    "阿萝拉"
+  ],
+  "name_string": "DA_Galio19, DA_Swain19, DA_Locke19, DA_Alistar19, DA_Bard19, DA_Mel19, DA_Pyke19, DA_Aurora19",
+  "display_names": [
+    {
+      "name": "牛头阿萝拉",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "洛克",
+      "items": [
+        "窃贼手套"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "窃贼手套": 100
+      }
+    },
+    {
+      "unit": "阿利斯塔",
+      "items": [
+        "石像鬼石板甲",
+        "狂徒铠甲",
+        "冕卫"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "狂徒铠甲": 90,
+        "冕卫": 80
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "莫雷洛秘典",
+        "蓝霸符",
+        "虚空之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "蓝霸符": 90,
+        "虚空之杖": 80
+      }
+    },
+    {
+      "unit": "派克",
+      "items": [
+        "夜之锋刃",
+        "斯特拉克的挑战护手",
+        "正义之手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "斯特拉克的挑战护手": 90,
+        "正义之手": 80
+      }
+    },
+    {
+      "unit": "阿萝拉",
+      "items": [
+        "朔极之矛",
+        "灭世者的死亡之帽",
+        "珠光护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "朔极之矛": 100,
+        "灭世者的死亡之帽": 90,
+        "珠光护手": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 8",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14455",
+    "name": "牛头阿萝拉",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "qq",
+      "units": [
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "窃贼手套"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "阿利斯塔",
+          "champion_id": "DA_Alistar19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "石像鬼石板甲",
+            "狂徒铠甲",
+            "冕卫"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "莫雷洛秘典",
+            "蓝霸符",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "夜之锋刃",
+            "斯特拉克的挑战护手",
+            "正义之手"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "朔极之矛",
+            "灭世者的死亡之帽",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "乡村音乐",
+          "count": 1,
+          "id": "DA_Alistar19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "摇滚恶魔",
+          "count": 3,
+          "id": "DA_DemonVision19",
+          "tier": "bronze"
+        },
+        {
+          "name": "爵士乐",
+          "count": 2,
+          "id": "DA_Jazz19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "迅击鼓手",
+          "count": 2,
+          "id": "DA_Swiftstriker19",
+          "tier": "bronze"
+        },
+        {
+          "name": "非主流",
+          "count": 2,
+          "id": "DA_Renegade19",
+          "tier": "bronze"
+        },
+        {
+          "name": "R&B",
+          "count": 1,
+          "id": "DA_RnB19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "洛克固定中间，牛头一般左三右三换位对位对面C位同侧即可，阿萝拉和派克一般跟牛头同侧，大后期明确知道打谁可以牛头针对性站位，牛头的控制AOE范围很大，能否控到对面C位很关键。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "离子火花",
+          "count": 3,
+          "id": "DA_IonicSpark19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期可以法系FLEX为主，能用带乌鸦开法师的恶魔体系过渡最佳，二星炸弹人和佐伊或者妮寇都可以，中期不抽牌，早点上人口，不能纯连败过渡，非常压力会非常大。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "7",
+      "units": [
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "韦鲁斯",
+          "champion_id": "DA_Varus19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "摇滚恶魔",
+          "count": 3,
+          "id": "DA_DemonVision19",
+          "tier": "bronze"
+        },
+        {
+          "name": "离子火花",
+          "count": 3,
+          "id": "DA_IonicSpark19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "安可",
+          "count": 2,
+          "id": "DA_Encore19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期完全不抽牌，需要在七人口存够85解锁派克，3-7野怪阶段，拆前排带锁子甲的装备给任意买一个挂件后排棋子解锁牛头再卖掉，一般解锁派克后拉八开始抽牌，大概分2-3波抽成型，牛和阿萝拉二星，三费前排二星就可以上人口找二星派克再挂一张强力五费，可以挂芮尔或者缺资源血量优势大挂卡牌贪上限更加，如果有一套后排AD装备挂泽丽也可以，主要看哪张五费能二星以及是否有它对于的前排-后排-偷偷等装备。"
+    },
+    "anti_assassin_board": []
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期可以法系FLEX为主，能用带乌鸦开法师的恶魔体系过渡最佳，二星炸弹人和佐伊或者妮寇都可以，中期不抽牌，早点上人口，不能纯连败过渡，非常压力会非常大。\n【D牌节奏】前期完全不抽牌，需要在七人口存够85解锁派克，3-7野怪阶段，拆前排带锁子甲的装备给任意买一个挂件后排棋子解锁牛头再卖掉，一般解锁派克后拉八开始抽牌，大概分2-3波抽成型，牛和阿萝拉二星，三费前排二星就可以上人口找二星派克再挂一张强力五费，可以挂芮尔或者缺资源血量优势大挂卡牌贪上限更加，如果有一套后排AD装备挂泽丽也可以，主要看哪张五费能二星以及是否有它对于的前排-后排-偷偷等装备。\n【装备思路】阿萝拉和派克的非主流羁绊虽然自带技能暴击，但是暴击概率经过反复实战其实是不够的，所以至少补一件暴击概率装备才稳定和厉害，优先级是阿萝拉和派克优先，其次是牛头的肉装备，洛克和梅尔随缘，有多的偷偷和功能装备就给。\n【站位思路】洛克固定中间，牛头一般左三右三换位对位对面C位同侧即可，阿萝拉和派克一般跟牛头同侧，大后期明确知道打谁可以牛头针对性站位，牛头的控制AOE范围很大，能否控到对面C位很关键。\n【强化符文】拿装备和经济海克斯即可，只要装备多和阵容质量二星棋子多，基本上就够了，阵容很贵，至少一个经济海克斯，资源型城邦可以拿两个经济优先保证成型和主C坦克装备就行。\n【克制关系】比较克制版本强势毒瘤阵容古典八四和爵士金克斯这种标准前后排阵容，阿萝拉和派克可以越过超肉前排直接秒杀后排，牛头和阿萝拉属于版本冷门卡，容易二星。"
+}

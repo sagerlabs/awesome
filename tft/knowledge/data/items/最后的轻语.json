@@ -2,43 +2,35 @@
   "name": "最后的轻语",
   "priority_list": [
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
-      "comp_tier": "A",
-      "comp_avg": 4.3911,
-      "carry": "伊泽瑞尔",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
       "comp_tier": "S",
-      "comp_avg": 4.1565,
-      "carry": "远古巨龙",
+      "comp_avg": 4.24,
+      "carry": "烬",
       "priority_score": 85
     },
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.3168,
+      "comp_avg": 4.3688,
       "carry": "厄斐琉斯",
       "priority_score": 85
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
       "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "伊泽瑞尔",
-      "priority_score": 85
+      "comp_avg": 4.3068,
+      "carry": "艾希",
+      "priority_score": 72
     },
     {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
-      "comp_tier": "S",
-      "comp_avg": 4.1565,
-      "carry": "绯红树怪",
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "comp_tier": "A",
+      "comp_avg": 4.3217,
+      "carry": "薇恩",
       "priority_score": 72
     }
   ]

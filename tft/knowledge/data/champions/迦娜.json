@@ -1,0 +1,51 @@
+{
+  "name": "迦娜",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "tier": "C",
+      "avg_placement": 4.96
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "items": [
+        "蓝霸符",
+        "天祈绘卷",
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 3.187,
+      "count": 123,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "天祈绘卷": 85,
+        "莫雷洛秘典": 72
+      }
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "items": [
+        "天祈绘卷",
+        "莫雷洛秘典",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.4545,
+      "count": 33,
+      "priority_scores": {
+        "天祈绘卷": 100,
+        "莫雷洛秘典": 85,
+        "朔极之矛": 72
+      }
+    }
+  ]
+}

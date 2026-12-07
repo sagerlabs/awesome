@@ -1,0 +1,563 @@
+{
+  "cluster_id": "430032",
+  "tft_set": "TFTSet19",
+  "units": [
+    "布隆",
+    "德莱文",
+    "俄洛伊",
+    "卡莎",
+    "奥拉夫",
+    "斯维因",
+    "薇恩",
+    "悠米"
+  ],
+  "traits": [
+    "摇滚恶魔 (1)",
+    "主唱 (1)",
+    "大触打击乐 (3)",
+    "主宰 (1)",
+    "K/DA (1)",
+    "花式射手 (2)"
+  ],
+  "stars": [
+    "德莱文",
+    "布隆",
+    "卡莎",
+    "斯维因",
+    "艾克",
+    "阿木木",
+    "奇亚娜",
+    "赛娜"
+  ],
+  "name_string": "DA_Illbeats19, DA_Draven19",
+  "display_names": [
+    {
+      "name": "大触打击乐",
+      "type": "trait",
+      "score": 2.4702476284341506
+    },
+    {
+      "name": "德莱文",
+      "type": "unit",
+      "score": 4.1860293211777755
+    }
+  ],
+  "count": 8264,
+  "avg_placement": 4.6277,
+  "top4_rate": 0.4754,
+  "win_rate": 0.1321,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "德莱文",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.9225,
+      "count": 619,
+      "score": 0.731,
+      "place_change": -0.705,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "布隆",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.5844,
+      "count": 385,
+      "score": 0.6428,
+      "place_change": -1.043,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "卡莎",
+      "items": [
+        "鬼索的狂暴之刃",
+        "大触打击乐纹章",
+        "最后的轻语"
+      ],
+      "avg_placement": 2.9474,
+      "count": 190,
+      "score": 0.4076,
+      "place_change": -1.68,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "大触打击乐纹章": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "unit": "薇恩",
+      "items": [
+        "巨人杀手",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 2.7368,
+      "count": 38,
+      "score": 0.2654,
+      "place_change": -1.891,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 8139,
+      "avg": 4.3937,
+      "pcnt": 1.00271
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 7637,
+      "avg": 4.3635,
+      "pcnt": 0.94086
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 6790,
+      "avg": 4.2362,
+      "pcnt": 0.83652
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 4762,
+      "avg": 4.2323,
+      "pcnt": 0.58667
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 4580,
+      "avg": 4.4404,
+      "pcnt": 0.56425
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 4009,
+      "avg": 4.2208,
+      "pcnt": 0.4939
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 3155,
+      "avg": 4.1626,
+      "pcnt": 0.38869
+    },
+    "大触打击乐纹章": {
+      "itemNames": "DA_IllBeats19_Emblem",
+      "count": 2427,
+      "avg": 3.9081,
+      "pcnt": 0.299
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 2336,
+      "avg": 4.018,
+      "pcnt": 0.28779
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 2074,
+      "avg": 3.9267,
+      "pcnt": 0.25551
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 2052,
+      "avg": 3.8752,
+      "pcnt": 0.2528
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 17,
+      "avg": 4.1176,
+      "pick_rate": 0.002045
+    },
+    {
+      "day": "2026-12-03",
+      "count": 297,
+      "avg": 4.6364,
+      "pick_rate": 0.003229
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1155,
+      "avg": 4.7013,
+      "pick_rate": 0.003854
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2486,
+      "avg": 4.6191,
+      "pick_rate": 0.004579
+    },
+    {
+      "day": "2026-12-06",
+      "count": 3957,
+      "avg": 4.6083,
+      "pick_rate": 0.004856
+    },
+    {
+      "day": "2026-12-07",
+      "count": 643,
+      "avg": 4.7418,
+      "pick_rate": 0.004954
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": -0.193,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430032",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "大触打击乐纹章",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 德莱文 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "大触打击乐纹章",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "大触打击乐纹章",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -1,0 +1,91 @@
+{
+  "name": "雷克顿",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "tier": "C",
+      "avg_placement": 4.8386
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "tier": "C",
+      "avg_placement": 4.9817
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "tier": "D",
+      "avg_placement": 5.8957
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 4.1952,
+      "count": 5430,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "items": [
+        "石像鬼石板甲",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3,
+      "count": 11,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.5385,
+      "count": 13,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

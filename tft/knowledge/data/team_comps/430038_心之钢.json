@@ -1,0 +1,531 @@
+{
+  "cluster_id": "430038",
+  "tft_set": "TFTSet19",
+  "units": [
+    "伊莉丝",
+    "奎桑提",
+    "卡特琳娜",
+    "凯隐",
+    "内瑟斯",
+    "瑟提",
+    "亚索",
+    "永恩"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "主唱 (1)",
+    "心之钢 (2)",
+    "舞者 (2)",
+    "古典乐 (1)"
+  ],
+  "stars": [
+    "凯隐",
+    "卡特琳娜",
+    "瑟提",
+    "伊莉丝",
+    "萨勒芬妮",
+    "俄洛伊",
+    "韦鲁斯"
+  ],
+  "name_string": "DA_Mosher19, DA_Kayn19",
+  "display_names": [
+    {
+      "name": "心之钢",
+      "type": "trait",
+      "score": 2.0363820111167255
+    },
+    {
+      "name": "凯隐",
+      "type": "unit",
+      "score": 3.6760990399191513
+    }
+  ],
+  "count": 2005,
+  "avg_placement": 5.3656,
+  "top4_rate": 0.3501,
+  "win_rate": 0.0209,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "凯隐",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 4.8101,
+      "count": 416,
+      "score": 0.568,
+      "place_change": -0.554,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "卡特琳娜",
+      "items": [
+        "夜之锋刃",
+        "珠光护手",
+        "纳什之牙"
+      ],
+      "avg_placement": 3.9,
+      "count": 20,
+      "score": 0.4883,
+      "place_change": -1.464,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "珠光护手": 85,
+        "纳什之牙": 72
+      }
+    },
+    {
+      "unit": "瑟提",
+      "items": [
+        "薄暮法袍",
+        "石像鬼石板甲",
+        "日炎斗篷"
+      ],
+      "avg_placement": 4.3456,
+      "count": 136,
+      "score": 0.4191,
+      "place_change": -1.018,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "石像鬼石板甲": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "unit": "伊莉丝",
+      "items": [
+        "舞者纹章"
+      ],
+      "avg_placement": 4.3,
+      "count": 10,
+      "score": 0.0068,
+      "place_change": -1.064,
+      "priority_scores": {
+        "舞者纹章": 100
+      }
+    }
+  ],
+  "build_items": {
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 1864,
+      "avg": 4.8578,
+      "pcnt": 0.94189
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 1398,
+      "avg": 4.9821,
+      "pcnt": 0.70642
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 1179,
+      "avg": 5.2053,
+      "pcnt": 0.59576
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 1125,
+      "avg": 4.8773,
+      "pcnt": 0.56847
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 1088,
+      "avg": 4.8971,
+      "pcnt": 0.54977
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 1036,
+      "avg": 4.8359,
+      "pcnt": 0.5235
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 895,
+      "avg": 4.7464,
+      "pcnt": 0.45225
+    },
+    "日炎斗篷": {
+      "itemNames": "DA_SunfireCape",
+      "count": 702,
+      "avg": 4.7066,
+      "pcnt": 0.35472
+    },
+    "舞者纹章": {
+      "itemNames": "DA_Mosher19_Emblem",
+      "count": 176,
+      "avg": 5.267,
+      "pcnt": 0.08893
+    },
+    "纳什之牙": {
+      "itemNames": "DA_NashorsTooth",
+      "count": 136,
+      "avg": 4.7574,
+      "pcnt": 0.06872
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-03",
+      "count": 109,
+      "avg": 5.2661,
+      "pick_rate": 0.001185
+    },
+    {
+      "day": "2026-12-04",
+      "count": 331,
+      "avg": 5.284,
+      "pick_rate": 0.001105
+    },
+    {
+      "day": "2026-12-05",
+      "count": 624,
+      "avg": 5.3926,
+      "pick_rate": 0.001149
+    },
+    {
+      "day": "2026-12-06",
+      "count": 891,
+      "avg": 5.3906,
+      "pick_rate": 0.001093
+    },
+    {
+      "day": "2026-12-07",
+      "count": 171,
+      "avg": 5.3509,
+      "pick_rate": 0.001317
+    }
+  ],
+  "levelling": "lvl 5",
+  "difficulty": -0.071,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430038",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "珠光护手",
+            "纳什之牙"
+          ]
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 凯隐 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "3",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "珠光护手",
+            "纳什之牙"
+          ]
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "日炎斗篷"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "珠光护手",
+            "纳什之牙"
+          ]
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

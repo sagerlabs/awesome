@@ -2,28 +2,32 @@ package contracts
 
 // MetaComp 是 knowledge 对外暴露的版本阵容协议。
 type MetaComp struct {
-	ClusterID    string                 `json:"cluster_id" yaml:"cluster_id"`
-	TFTSet       string                 `json:"tft_set" yaml:"tft_set"`
-	Metadata     *KnowledgeMetadata     `json:"metadata,omitempty" yaml:"metadata,omitempty"`
-	Units        []string               `json:"units" yaml:"units"`
-	Traits       []string               `json:"traits" yaml:"traits"`
-	Stars        []string               `json:"stars" yaml:"stars"`
-	NameString   string                 `json:"name_string" yaml:"name_string"`
-	DisplayNames []DisplayName          `json:"display_names" yaml:"display_names"`
-	Count        int                    `json:"count" yaml:"count"`
-	AvgPlacement float64                `json:"avg_placement" yaml:"avg_placement"`
-	Top4Rate     float64                `json:"top4_rate" yaml:"top4_rate"`
-	WinRate      float64                `json:"win_rate" yaml:"win_rate"`
-	Tier         string                 `json:"tier" yaml:"tier"`
-	Builds       []CompBuild            `json:"builds" yaml:"builds"`
-	BuildItems   map[string]BuildItem   `json:"build_items" yaml:"build_items"`
-	Trends       []Trend                `json:"trends" yaml:"trends"`
-	Levelling    string                 `json:"levelling" yaml:"levelling"`
-	Difficulty   float64                `json:"difficulty" yaml:"difficulty"`
-	Plan         *CompPlan              `json:"plan,omitempty" yaml:"plan,omitempty"`
-	Tags         []string               `json:"tags,omitempty" yaml:"tags,omitempty"`
-	Description  string                 `json:"description,omitempty" yaml:"description,omitempty"`
-	Limit        map[string]interface{} `json:"limit,omitempty" yaml:"limit,omitempty"`
+	ClusterID    string               `json:"cluster_id" yaml:"cluster_id"`
+	TFTSet       string               `json:"tft_set" yaml:"tft_set"`
+	Metadata     *KnowledgeMetadata   `json:"metadata,omitempty" yaml:"metadata,omitempty"`
+	Units        []string             `json:"units" yaml:"units"`
+	Traits       []string             `json:"traits" yaml:"traits"`
+	Stars        []string             `json:"stars" yaml:"stars"`
+	NameString   string               `json:"name_string" yaml:"name_string"`
+	DisplayNames []DisplayName        `json:"display_names" yaml:"display_names"`
+	Count        int                  `json:"count" yaml:"count"`
+	AvgPlacement float64              `json:"avg_placement" yaml:"avg_placement"`
+	Top4Rate     float64              `json:"top4_rate" yaml:"top4_rate"`
+	WinRate      float64              `json:"win_rate" yaml:"win_rate"`
+	Tier         string               `json:"tier" yaml:"tier"`
+	Builds       []CompBuild          `json:"builds" yaml:"builds"`
+	BuildItems   map[string]BuildItem `json:"build_items" yaml:"build_items"`
+	Trends       []Trend              `json:"trends" yaml:"trends"`
+	Levelling    string               `json:"levelling" yaml:"levelling"`
+	Difficulty   float64              `json:"difficulty" yaml:"difficulty"`
+	Plan         *CompPlan            `json:"plan,omitempty" yaml:"plan,omitempty"`
+	Tags         []string             `json:"tags,omitempty" yaml:"tags,omitempty"`
+	// 国服官网数据源的署名 / 出处 / 难度标签（新手推荐、高手进阶…）。Count=0 表示没有胜率统计。
+	Author          string                 `json:"author,omitempty" yaml:"author,omitempty"`
+	SourceURL       string                 `json:"source_url,omitempty" yaml:"source_url,omitempty"`
+	DifficultyLabel string                 `json:"difficulty_label,omitempty" yaml:"difficulty_label,omitempty"`
+	Description     string                 `json:"description,omitempty" yaml:"description,omitempty"`
+	Limit           map[string]interface{} `json:"limit,omitempty" yaml:"limit,omitempty"`
 }
 
 // KnowledgeMetadata describes where and when a knowledge result was generated.

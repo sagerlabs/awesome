@@ -1,0 +1,459 @@
+{
+  "cluster_id": "430002",
+  "tft_set": "TFTSet19",
+  "units": [
+    "纳尔",
+    "格雷福斯",
+    "奥拉夫",
+    "派克",
+    "塔里克",
+    "崔斯特",
+    "薇恩",
+    "约里克",
+    "扎克"
+  ],
+  "traits": [
+    "摇滚恶魔 (1)",
+    "主宰 (2)",
+    "海之歌 (1)",
+    "五杀乐队 (1)",
+    "非主流 (1)",
+    "花式射手 (2)",
+    "探戈 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+  "display_names": [
+    {
+      "name": "主宰",
+      "type": "trait",
+      "score": 1.9921809016047298
+    },
+    {
+      "name": "薇恩",
+      "type": "unit",
+      "score": 4.291942699535473
+    }
+  ],
+  "count": 154004,
+  "avg_placement": 4.3217,
+  "top4_rate": 0.5527,
+  "win_rate": 0.0906,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "薇恩",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.1239,
+      "count": 28428,
+      "score": 0.4502,
+      "place_change": -0.198,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "正义之手",
+        "斯特拉克的挑战护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.8377,
+      "count": 7947,
+      "score": 0.4,
+      "place_change": -0.484,
+      "priority_scores": {
+        "正义之手": 100,
+        "斯特拉克的挑战护手": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "扎克",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.973,
+      "count": 7156,
+      "score": 0.3664,
+      "place_change": -0.349,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "派克",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.2895,
+      "count": 1088,
+      "score": 0.1124,
+      "place_change": -1.032,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    }
+  ],
+  "build_items": {
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 163303,
+      "avg": 4.2068,
+      "pcnt": 1.07754
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 118436,
+      "avg": 4.2181,
+      "pcnt": 0.78149
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 96313,
+      "avg": 4.1306,
+      "pcnt": 0.63551
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 90746,
+      "avg": 4.204,
+      "pcnt": 0.59878
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 90592,
+      "avg": 4.0514,
+      "pcnt": 0.59776
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 90186,
+      "avg": 4.0489,
+      "pcnt": 0.59508
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 87478,
+      "avg": 4.1623,
+      "pcnt": 0.57721
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 57482,
+      "avg": 4.0186,
+      "pcnt": 0.37929
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 52598,
+      "avg": 3.938,
+      "pcnt": 0.34706
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 40038,
+      "avg": 3.7984,
+      "pcnt": 0.26419
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 88,
+      "avg": 3.9432,
+      "pick_rate": 0.010585
+    },
+    {
+      "day": "2026-12-03",
+      "count": 3246,
+      "avg": 4.3262,
+      "pick_rate": 0.035286
+    },
+    {
+      "day": "2026-12-04",
+      "count": 26059,
+      "avg": 4.3466,
+      "pick_rate": 0.086958
+    },
+    {
+      "day": "2026-12-05",
+      "count": 47268,
+      "avg": 4.3203,
+      "pick_rate": 0.087063
+    },
+    {
+      "day": "2026-12-06",
+      "count": 69289,
+      "avg": 4.3134,
+      "pick_rate": 0.085022
+    },
+    {
+      "day": "2026-12-07",
+      "count": 11081,
+      "avg": 4.3235,
+      "pick_rate": 0.08537
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": 0.081,
+  "tags": [
+    "ad_heavy",
+    "frontline_strong",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430002",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "斯特拉克的挑战护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "崔斯特",
+          "champion_id": "DA_TwistedFate19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "海妖之怒",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 薇恩 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "斯特拉克的挑战护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "海妖之怒",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

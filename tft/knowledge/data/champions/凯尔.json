@@ -2,67 +2,93 @@
   "name": "凯尔",
   "appear_in_comps": [
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "tier": "A",
-      "avg_placement": 4.3168
+      "avg_placement": 4.274
     },
     {
-      "cluster_id": "426025",
-      "comp_name": "DA_18_Inferno, DA_18_Akali_AD",
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
       "tier": "B",
-      "avg_placement": 4.5921
+      "avg_placement": 4.6262
     },
     {
-      "cluster_id": "426031",
-      "comp_name": "DA_18_Elderwood, DA_18_Kayle",
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
       "tier": "B",
-      "avg_placement": 4.7426
+      "avg_placement": 4.7138
     },
     {
-      "cluster_id": "426053",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_18_Vanguard",
-      "tier": "B",
-      "avg_placement": 4.7656
-    },
-    {
-      "cluster_id": "426035",
-      "comp_name": "DA_18_Blossom, DA_18_Yunara",
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
       "tier": "C",
-      "avg_placement": 4.9744
+      "avg_placement": 5.0869
     }
   ],
   "builds": [
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "items": [
         "鬼索的狂暴之刃",
         "珠光护手",
-        "灭世者的死亡之帽"
+        "强袭者的链枷"
       ],
-      "avg_placement": 3.9743,
-      "count": 1168,
+      "avg_placement": 4.1288,
+      "count": 7803,
       "priority_scores": {
         "鬼索的狂暴之刃": 100,
         "珠光护手": 85,
-        "灭世者的死亡之帽": 72
+        "强袭者的链枷": 72
       }
     },
     {
-      "cluster_id": "426031",
-      "comp_name": "DA_18_Elderwood, DA_18_Kayle",
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "items": [
+        "珠光护手",
+        "红霸符",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.9407,
+      "count": 455,
+      "priority_scores": {
+        "珠光护手": 100,
+        "红霸符": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "红霸符"
+      ],
+      "avg_placement": 3.2647,
+      "count": 34,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "红霸符": 72
+      }
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
       "items": [
         "鬼索的狂暴之刃",
         "珠光护手",
-        "灭世者的死亡之帽"
+        "强袭者的链枷"
       ],
-      "avg_placement": 4.6333,
-      "count": 1140,
+      "avg_placement": 1.5,
+      "count": 2,
       "priority_scores": {
         "鬼索的狂暴之刃": 100,
         "珠光护手": 85,
-        "灭世者的死亡之帽": 72
+        "强袭者的链枷": 72
       }
     }
   ]

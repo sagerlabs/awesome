@@ -1,0 +1,519 @@
+{
+  "cluster_id": "430020",
+  "tft_set": "TFTSet19",
+  "units": [
+    "布隆",
+    "德莱文",
+    "纳尔",
+    "卡莎",
+    "佛耶戈",
+    "永恩",
+    "约里克"
+  ],
+  "traits": [
+    "心之钢 (1)",
+    "大触打击乐 (1)",
+    "主宰 (1)",
+    "舞者 (1)",
+    "五杀乐队 (1)",
+    "花式射手 (2)"
+  ],
+  "stars": [
+    "德莱文",
+    "布隆",
+    "佛耶戈",
+    "卡莎",
+    "阿木木",
+    "贝蕾亚"
+  ],
+  "name_string": "DA_Trickshot19, DA_Draven19",
+  "display_names": [
+    {
+      "name": "花式射手",
+      "type": "trait",
+      "score": 2.083545918367347
+    },
+    {
+      "name": "德莱文",
+      "type": "unit",
+      "score": 4.14811862244898
+    },
+    {
+      "name": "布隆",
+      "type": "unit",
+      "score": 3.7474489795918364
+    }
+  ],
+  "count": 9494,
+  "avg_placement": 4.7712,
+  "top4_rate": 0.4407,
+  "win_rate": 0.1233,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "布隆",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.2021,
+      "count": 945,
+      "score": 0.5242,
+      "place_change": -0.571,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "德莱文",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.1383,
+      "count": 282,
+      "score": 0.5023,
+      "place_change": -0.635,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "佛耶戈",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.62,
+      "count": 100,
+      "score": 0.4467,
+      "place_change": -1.153,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.85,
+      "count": 20,
+      "score": 0.0751,
+      "place_change": -0.923,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 10626,
+      "avg": 4.5535,
+      "pcnt": 1.12946
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 8572,
+      "avg": 4.5689,
+      "pcnt": 0.91114
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 4855,
+      "avg": 4.4809,
+      "pcnt": 0.51605
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 4643,
+      "avg": 4.387,
+      "pcnt": 0.49352
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 4266,
+      "avg": 4.5572,
+      "pcnt": 0.45344
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 3993,
+      "avg": 4.43,
+      "pcnt": 0.42443
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 3143,
+      "avg": 4.4149,
+      "pcnt": 0.33408
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 2990,
+      "avg": 4.2843,
+      "pcnt": 0.31781
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 1607,
+      "avg": 4.201,
+      "pcnt": 0.17081
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 92,
+      "avg": 4.9348,
+      "pick_rate": 0.011066
+    },
+    {
+      "day": "2026-12-03",
+      "count": 917,
+      "avg": 4.6379,
+      "pick_rate": 0.009968
+    },
+    {
+      "day": "2026-12-04",
+      "count": 2016,
+      "avg": 4.6513,
+      "pick_rate": 0.006727
+    },
+    {
+      "day": "2026-12-05",
+      "count": 3136,
+      "avg": 4.8064,
+      "pick_rate": 0.005776
+    },
+    {
+      "day": "2026-12-06",
+      "count": 3912,
+      "avg": 4.7878,
+      "pick_rate": 0.0048
+    },
+    {
+      "day": "2026-12-07",
+      "count": 574,
+      "avg": 4.8693,
+      "pick_rate": 0.004422
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": -0.113,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430020",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "约里克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "约里克 收到后排，紧贴 布隆 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

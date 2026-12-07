@@ -2,75 +2,51 @@
   "name": "圣盾使的誓约",
   "priority_list": [
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
       "comp_tier": "A",
-      "comp_avg": 4.2727,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 85
+      "comp_avg": 4.3446,
+      "carry": "约里克",
+      "priority_score": 100
     },
     {
-      "cluster_id": "426037",
-      "comp_name": "DA_18_Slayer, DA_Brambleback18",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "comp_tier": "A",
-      "comp_avg": 4.3419,
-      "carry": "苍蓝雕纹魔像",
+      "comp_avg": 4.274,
+      "carry": "约里克",
       "priority_score": 85
     },
     {
-      "cluster_id": "426018",
-      "comp_name": "DA_18_Defender, DA_18_Cassiopeia",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.5077,
-      "carry": "莉莉娅",
+      "comp_avg": 4.3688,
+      "carry": "蕾欧娜",
       "priority_score": 85
     },
     {
-      "cluster_id": "426017",
-      "comp_name": "DA_18_Vanguard, DA_18_Aphelios",
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
       "comp_tier": "A",
-      "comp_avg": 4.5099,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "comp_tier": "S",
-      "comp_avg": 4.1832,
-      "carry": "苍蓝雕纹魔像",
+      "comp_avg": 4.4413,
+      "carry": "阿利斯塔",
       "priority_score": 72
     },
     {
-      "cluster_id": "426001",
-      "comp_name": "DA_18_Rapidfire, DA_18_Aphelios",
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
       "comp_tier": "A",
-      "comp_avg": 4.2678,
-      "carry": "苍蓝雕纹魔像",
+      "comp_avg": 4.4949,
+      "carry": "蕾欧娜",
       "priority_score": 72
     },
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "comp_tier": "A",
-      "comp_avg": 4.3346,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426013",
-      "comp_name": "DA_18_Invoker, DA_18_Teemo",
-      "comp_tier": "A",
-      "comp_avg": 4.3827,
-      "carry": "苍蓝雕纹魔像",
+      "comp_avg": 4.5004,
+      "carry": "艾克",
       "priority_score": 72
     }
   ]

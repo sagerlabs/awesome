@@ -2,93 +2,99 @@
   "name": "艾希",
   "appear_in_comps": [
     {
-      "cluster_id": "426040",
-      "comp_name": "DA_Juggernaut18, DA_18_Sivir",
-      "tier": "B",
-      "avg_placement": 4.6236
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
     },
     {
-      "cluster_id": "426032",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_18_Sejuani",
-      "tier": "B",
-      "avg_placement": 4.6383
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "tier": "A",
+      "avg_placement": 4.3068
     },
     {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "tier": "B",
-      "avg_placement": 4.7055
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "tier": "C",
+      "avg_placement": 4.8386
     },
     {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "tier": "B",
-      "avg_placement": 4.731
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "tier": "D",
+      "avg_placement": 5.8957
     }
   ],
   "builds": [
     {
-      "cluster_id": "426040",
-      "comp_name": "DA_Juggernaut18, DA_18_Sivir",
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
       "items": [
-        "最后的轻语",
-        "红霸符",
-        "朔极之矛"
+        "死亡之刃",
+        "海妖之怒",
+        "红霸符"
       ],
-      "avg_placement": 3.8592,
-      "count": 3004,
+      "avg_placement": 2.9344,
+      "count": 61,
       "priority_scores": {
-        "最后的轻语": 100,
-        "红霸符": 85,
-        "朔极之矛": 72
+        "死亡之刃": 100,
+        "海妖之怒": 85,
+        "红霸符": 72
       }
     },
     {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
       "items": [
-        "最后的轻语",
-        "红霸符",
-        "朔极之矛"
+        "死亡之刃",
+        "无尽之刃",
+        "最后的轻语"
       ],
-      "avg_placement": 3.5247,
-      "count": 566,
+      "avg_placement": 3.9322,
+      "count": 2315,
       "priority_scores": {
-        "最后的轻语": 100,
-        "红霸符": 85,
-        "朔极之矛": 72
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
       }
     },
     {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
       "items": [
-        "最后的轻语",
-        "红霸符",
-        "朔极之矛"
+        "死亡之刃",
+        "无尽之刃",
+        "最后的轻语"
       ],
-      "avg_placement": 3.9042,
-      "count": 480,
+      "avg_placement": 3.2667,
+      "count": 15,
       "priority_scores": {
-        "最后的轻语": 100,
-        "红霸符": 85,
-        "朔极之矛": 72
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
       }
     },
     {
-      "cluster_id": "426045",
-      "comp_name": "DA_Juggernaut18, DA_Nidalee18_AP",
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
       "items": [
-        "野兽之灵纹章",
-        "红霸符",
-        "朔极之矛"
+        "死亡之刃",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
       ],
-      "avg_placement": 3.6471,
-      "count": 68,
+      "avg_placement": 4.2836,
+      "count": 67,
       "priority_scores": {
-        "野兽之灵纹章": 100,
-        "红霸符": 85,
-        "朔极之矛": 72
+        "死亡之刃": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
       }
     }
   ]

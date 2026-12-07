@@ -1,0 +1,544 @@
+{
+  "cluster_id": "qq14451",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "斗鱼|林小北Lindo",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14451/detail",
+  "difficulty_label": "高手进阶",
+  "units": [
+    "扎克",
+    "塔里克",
+    "格雷福斯",
+    "派克",
+    "雷克顿",
+    "俄洛伊",
+    "塔莉垭",
+    "悠米",
+    "辛德拉"
+  ],
+  "traits": [
+    "海之歌 (7)",
+    "主宰 (2)",
+    "非主流 (2)",
+    "主唱 (2)",
+    "酷炫节拍 (2)",
+    "安可 (2)"
+  ],
+  "stars": [
+    "扎克",
+    "格雷福斯"
+  ],
+  "name_string": "DA_Zac19, DA_Taric19, DA_Graves19, DA_Pyke19, DA_Renekton19, DA_Illaoi19, DA_Taliyah19, DA_Yuumi19, DA_Syndra19",
+  "display_names": [
+    {
+      "name": "海之歌男枪",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "石像鬼石板甲",
+        "狂徒铠甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "狂徒铠甲": 90,
+        "振奋盔甲": 80
+      }
+    },
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "正义之手",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "正义之手": 100,
+        "斯特拉克的挑战护手": 90,
+        "泰坦的坚决": 80
+      }
+    },
+    {
+      "unit": "派克",
+      "items": [
+        "窃贼手套",
+        "正义之手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "窃贼手套": 100,
+        "正义之手": 90,
+        "斯特拉克的挑战护手": 80
+      }
+    },
+    {
+      "unit": "塔莉垭",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 90,
+        "灭世者的死亡之帽": 80
+      }
+    },
+    {
+      "unit": "悠米",
+      "items": [
+        "海之歌纹章",
+        "虚空之杖",
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "海之歌纹章": 100,
+        "虚空之杖": 90,
+        "莫雷洛秘典": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14451",
+    "name": "海之歌男枪",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "石像鬼石板甲",
+            "狂徒铠甲",
+            "振奋盔甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "row": 2,
+          "col": 0,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "正义之手",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "窃贼手套",
+            "正义之手",
+            "斯特拉克的挑战护手"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "灭世者的死亡之帽"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "海之歌纹章",
+            "虚空之杖",
+            "莫雷洛秘典"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "辛德拉",
+          "champion_id": "DA_Syndra19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 7,
+          "id": "DA_OceanSong19",
+          "tier": "silver"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "非主流",
+          "count": 2,
+          "id": "DA_Renegade19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "酷炫节拍",
+          "count": 2,
+          "id": "DA_Illbeats19",
+          "tier": "bronze"
+        },
+        {
+          "name": "安可",
+          "count": 2,
+          "id": "DA_Encore19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "围着海之歌柱子站就行，男枪最好打对方弱侧"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "row": 2,
+          "col": 5,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "row": 2,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 3,
+          "id": "DA_OceanSong19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期用低费海之歌牌打工，3-5左右拉7解锁扎克。海克斯拿1经济类，快速攒到7级85块解锁派克"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 5,
+          "id": "DA_OceanSong19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "非主流",
+          "count": 2,
+          "id": "DA_Renegade19",
+          "tier": "bronze"
+        },
+        {
+          "name": "酷炫节拍",
+          "count": 2,
+          "id": "DA_Illbeats19",
+          "tier": "bronze"
+        },
+        {
+          "name": "安可",
+          "count": 2,
+          "id": "DA_Encore19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期划水，4-1左右升8，打D出中期阵容"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "塔里克",
+        "row": 3,
+        "col": 4,
+        "from_row": 1,
+        "from_col": 4,
+        "note": "塔里克 收到后排，紧贴 扎克 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期用低费海之歌牌打工，3-5左右拉7解锁扎克。海克斯拿1经济类，快速攒到7级85块解锁派克\n【D牌节奏】前期划水，4-1左右升8，打D出中期阵容\n【装备思路】刚需海之歌转职！然后优先扎克和男枪装备，岩雀捡多余法系，派克捡多余物理\n【站位思路】围着海之歌柱子站就行，男枪最好打对方弱侧\n【强化符文】优先转职类，其次经济和装备类"
+}

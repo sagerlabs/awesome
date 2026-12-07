@@ -1,0 +1,51 @@
+{
+  "name": "李青",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "tier": "C",
+      "avg_placement": 4.96
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "items": [
+        "饮血剑",
+        "夜之锋刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 2.6266,
+      "count": 158,
+      "priority_scores": {
+        "饮血剑": 100,
+        "夜之锋刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "items": [
+        "饮血剑",
+        "天祈绘卷",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 2.9184,
+      "count": 49,
+      "priority_scores": {
+        "饮血剑": 100,
+        "天祈绘卷": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ]
+}

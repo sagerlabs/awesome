@@ -1,0 +1,84 @@
+{
+  "name": "卡尔萨斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "tier": "B",
+      "avg_placement": 4.5692
+    },
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "tier": "B",
+      "avg_placement": 4.6262
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "tier": "C",
+      "avg_placement": 5.0869
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "tier": "D",
+      "avg_placement": 5.8249
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.6667,
+      "count": 36,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "items": [
+        "大天使之杖",
+        "大天使之杖",
+        "海克斯科技枪刃"
+      ],
+      "avg_placement": 3.6667,
+      "count": 12,
+      "priority_scores": {
+        "大天使之杖": 85,
+        "海克斯科技枪刃": 72
+      }
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "items": [
+        "巨人杀手",
+        "珠光护手",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.6364,
+      "count": 44,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "珠光护手": 85,
+        "朔极之矛": 72
+      }
+    }
+  ]
+}

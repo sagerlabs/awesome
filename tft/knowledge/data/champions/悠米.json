@@ -1,0 +1,113 @@
+{
+  "name": "悠米",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.4351
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.6277
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "tier": "D",
+      "avg_placement": 5.1809
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "tier": "D",
+      "avg_placement": 5.2989
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "tier": "D",
+      "avg_placement": 5.815
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.5871,
+      "count": 993,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "items": [
+        "莫雷洛秘典",
+        "海之歌纹章",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.7651,
+      "count": 3018,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "海之歌纹章": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "items": [
+        "珠光护手",
+        "纳什之牙",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 2.5,
+      "count": 12,
+      "priority_scores": {
+        "珠光护手": 100,
+        "纳什之牙": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "items": [
+        "巨人杀手",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.625,
+      "count": 8,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    }
+  ]
+}

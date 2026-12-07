@@ -1,596 +1,838 @@
 {
-  "version": "TFTSet18",
+  "version": "TFTSet19",
   "source": "MetaTFT lookup",
-  "generated_at": "2026-10-10T13:46:19+0800",
+  "generated_at": "2026-12-07T13:59:17+0800",
   "champions": {
-    "乐芙兰": {
-      "name": "乐芙兰",
-      "api_name": "DA_18_LeBlanc",
-      "cost": 2,
+    "亚索": {
+      "name": "亚索",
+      "api_name": "DA_Yasuo19",
+      "cost": 4,
       "traits": [
-        "永恒之森",
-        "法师"
+        "真实伤害",
+        "舞者"
       ]
     },
     "伊泽瑞尔": {
       "name": "伊泽瑞尔",
-      "api_name": "DA_18_Ezreal",
-      "cost": 4,
+      "api_name": "DA_Ezreal19",
+      "cost": 2,
       "traits": [
-        "永恒之森",
-        "裁决使"
+        "心之钢",
+        "安可"
+      ]
+    },
+    "伊芙琳": {
+      "name": "伊芙琳",
+      "api_name": "DA_Evelynn19",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "非主流"
       ]
     },
     "伊莉丝": {
       "name": "伊莉丝",
-      "api_name": "DA_18_Elise",
-      "cost": 2,
+      "api_name": "DA_Elise19",
+      "cost": 1,
       "traits": [
-        "魔女",
-        "重装战士"
+        "离子火花",
+        "主唱"
       ]
     },
-    "克格莫": {
-      "name": "克格莫",
-      "api_name": "DA_KogMaw18_AD",
+    "佐伊": {
+      "name": "佐伊",
+      "api_name": "DA_Zoe19",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "法师"
+      ]
+    },
+    "佛耶戈": {
+      "name": "佛耶戈",
+      "api_name": "DA_Viego19",
       "cost": 3,
       "traits": [
-        "帝王斑蝶",
-        "魔战士",
-        "神谕"
+        "五杀乐队",
+        "编舞师",
+        "舞者"
+      ]
+    },
+    "俄洛伊": {
+      "name": "俄洛伊",
+      "api_name": "DA_Illaoi19",
+      "cost": 2,
+      "traits": [
+        "大触打击乐",
+        "主唱"
+      ]
+    },
+    "内瑟斯": {
+      "name": "内瑟斯",
+      "api_name": "DA_Nasus19",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "护卫"
       ]
     },
     "凯南": {
       "name": "凯南",
-      "api_name": "DA_18_Kennen",
-      "cost": 5,
+      "api_name": "DA_Kennen19",
+      "cost": 1,
       "traits": [
-        "地狱火",
-        "裁决使"
+        "真实伤害",
+        "护卫"
       ]
     },
     "凯尔": {
       "name": "凯尔",
-      "api_name": "DA_18_Kayle",
-      "cost": 2,
+      "api_name": "DA_Kayle19",
+      "cost": 4,
       "traits": [
-        "日蚀骑士",
-        "迅捷射手"
+        "五杀乐队",
+        "迅击鼓手"
       ]
     },
-    "凯特琳": {
-      "name": "凯特琳",
-      "api_name": "DA_18_Caitlyn",
-      "cost": 2,
-      "traits": [
-        "魔女",
-        "猎人"
-      ]
-    },
-    "卡兹克": {
-      "name": "卡兹克",
-      "api_name": "DA_18_KhaZix",
-      "cost": 3,
-      "traits": [
-        "宿敌"
-      ]
-    },
-    "卡尔玛": {
-      "name": "卡尔玛",
-      "api_name": "DA_Karma18",
+    "凯隐": {
+      "name": "凯隐",
+      "api_name": "DA_Kayn19",
       "cost": 1,
       "traits": [
-        "灵魂莲华",
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "加里奥": {
+      "name": "加里奥",
+      "api_name": "DA_Galio19",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "主唱"
+      ]
+    },
+    "努努和威朗普": {
+      "name": "努努和威朗普",
+      "api_name": "DA_Nunu19",
+      "cost": 5,
+      "traits": [
+        "迪斯科",
+        "主唱"
+      ]
+    },
+    "卡尔萨斯": {
+      "name": "卡尔萨斯",
+      "api_name": "DA_Karthus19",
+      "cost": 2,
+      "traits": [
+        "五杀乐队",
         "法师"
+      ]
+    },
+    "卡特琳娜": {
+      "name": "卡特琳娜",
+      "api_name": "DA_Katarina19",
+      "cost": 1,
+      "traits": [
+        "古典乐",
+        "舞者"
+      ]
+    },
+    "卡莎": {
+      "name": "卡莎",
+      "api_name": "DA_Kaisa19",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "花式射手"
       ]
     },
     "卡蜜尔": {
       "name": "卡蜜尔",
-      "api_name": "DA_18_Camille",
-      "cost": 1,
+      "api_name": "DA_Camille19",
+      "cost": 2,
       "traits": [
-        "魔女",
-        "狂战士"
+        "摇滚恶魔",
+        "舞者"
       ]
     },
-    "卡西奥佩娅": {
-      "name": "卡西奥佩娅",
-      "api_name": "DA_18_Cassiopeia",
-      "cost": 3,
+    "卢锡安": {
+      "name": "卢锡安",
+      "api_name": "DA_Lucian19",
+      "cost": 2,
       "traits": [
-        "魔女",
-        "法师"
+        "爵士乐",
+        "音乐制作人",
+        "安可"
       ]
     },
     "厄斐琉斯": {
       "name": "厄斐琉斯",
-      "api_name": "DA_18_Aphelios",
-      "cost": 4,
+      "api_name": "DA_Aphelios19",
+      "cost": 5,
       "traits": [
-        "月蚀骑士",
-        "迅捷射手"
+        "心之钢"
+      ]
+    },
+    "厄运小姐": {
+      "name": "厄运小姐",
+      "api_name": "DA_MissFortune19",
+      "cost": 5,
+      "traits": [
+        "8比特音乐",
+        "音乐制作人"
+      ]
+    },
+    "古拉加斯": {
+      "name": "古拉加斯",
+      "api_name": "DA_Gragas19",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "主宰"
       ]
     },
     "可酷伯": {
       "name": "可酷伯",
-      "api_name": "DA_18_Kobuko",
+      "api_name": "DA_Kobuko19",
       "cost": 1,
       "traits": [
-        "约德尔人和朋友",
-        "斗士"
+        "高能流行",
+        "主唱"
+      ]
+    },
+    "史密奇": {
+      "name": "史密奇",
+      "api_name": "DA_Smeech19",
+      "cost": 7,
+      "traits": [
+        "爵士乐",
+        "舞者"
+      ]
+    },
+    "吉格斯": {
+      "name": "吉格斯",
+      "api_name": "DA_Ziggs19",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "法师",
+        "迅击鼓手"
+      ]
+    },
+    "塔莉垭": {
+      "name": "塔莉垭",
+      "api_name": "DA_Taliyah19",
+      "cost": 5,
+      "traits": [
+        "海之歌",
+        "安可"
       ]
     },
     "塔里克": {
       "name": "塔里克",
-      "api_name": "DA_Taric18",
-      "cost": 5,
+      "api_name": "DA_Taric19",
+      "cost": 1,
       "traits": [
-        "宝石骑士",
-        "重装战士"
+        "海之歌",
+        "主宰"
       ]
     },
-    "墨菲特": {
-      "name": "墨菲特",
-      "api_name": "DA_18_Malphite",
-      "cost": 4,
+    "奇亚娜": {
+      "name": "奇亚娜",
+      "api_name": "DA_Qiyana19",
+      "cost": 2,
       "traits": [
-        "黑荆棘",
-        "魔岩巨兽"
+        "真实伤害",
+        "非主流"
       ]
     },
     "奈德丽": {
       "name": "奈德丽",
-      "api_name": "DA_Nidalee18_AP",
-      "cost": 4,
+      "api_name": "DA_Nidalee19",
+      "cost": 5,
       "traits": [
-        "野兽之灵",
-        "魔战士"
+        "马里亚奇",
+        "编舞师"
       ]
     },
-    "奥恩": {
-      "name": "奥恩",
-      "api_name": "DA_18_Ornn",
-      "cost": 1,
+    "奎桑提": {
+      "name": "奎桑提",
+      "api_name": "DA_KSante19",
+      "cost": 3,
       "traits": [
-        "永恒之森",
+        "心之钢",
         "护卫"
       ]
     },
-    "婕拉": {
-      "name": "婕拉",
-      "api_name": "DA_18_Zyra",
-      "cost": 4,
+    "奥拉夫": {
+      "name": "奥拉夫",
+      "api_name": "DA_Olaf19",
+      "cost": 1,
       "traits": [
-        "荆棘之兴",
-        "召唤师"
+        "五杀乐队",
+        "摇滚恶魔",
+        "主宰"
       ]
     },
-    "峡谷迅捷蟹": {
-      "name": "峡谷迅捷蟹",
-      "api_name": "DA_Scuttlecrab18",
+    "妮蔻": {
+      "name": "妮蔻",
+      "api_name": "DA_Neeko19",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "安可",
+        "天才"
+      ]
+    },
+    "娑娜": {
+      "name": "娑娜",
+      "api_name": "DA_Sona19",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏"
+      ]
+    },
+    "孙悟空": {
+      "name": "孙悟空",
+      "api_name": "DA_Wukong19",
+      "cost": 4,
+      "traits": [
+        "国风"
+      ]
+    },
+    "安妮": {
+      "name": "安妮",
+      "api_name": "DA_Annie19",
       "cost": 2,
       "traits": [
-        "峡谷野怪",
+        "离子火花",
+        "法师",
         "主宰"
       ]
     },
     "崔丝塔娜": {
       "name": "崔丝塔娜",
-      "api_name": "DA_18_Tristana",
-      "cost": 3,
+      "api_name": "DA_Tristana19",
+      "cost": 2,
       "traits": [
-        "花仙子",
-        "约德尔人和朋友",
-        "猎人"
+        "高能流行",
+        "音乐制作人"
       ]
     },
-    "希维尔": {
-      "name": "希维尔",
-      "api_name": "DA_18_Sivir",
+    "崔斯特": {
+      "name": "崔斯特",
+      "api_name": "DA_TwistedFate19",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "花式射手"
+      ]
+    },
+    "巴德": {
+      "name": "巴德",
+      "api_name": "DA_Bard19",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "迅击鼓手"
+      ]
+    },
+    "布隆": {
+      "name": "布隆",
+      "api_name": "DA_Braum19",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "主宰"
+      ]
+    },
+    "希瓦娜": {
+      "name": "希瓦娜",
+      "api_name": "DA_Shyvana19",
       "cost": 4,
       "traits": [
-        "野兽之灵",
-        "猎人"
+        "离子火花",
+        "主唱"
+      ]
+    },
+    "弗拉基米尔": {
+      "name": "弗拉基米尔",
+      "api_name": "DA_Vladimir19",
+      "cost": 5,
+      "traits": [
+        "古典乐",
+        "法师"
       ]
     },
     "德莱文": {
       "name": "德莱文",
-      "api_name": "DA_Draven18",
-      "cost": 5,
+      "api_name": "DA_Draven19",
+      "cost": 3,
       "traits": [
-        "赏金猎人"
+        "大触打击乐",
+        "花式射手"
       ]
     },
-    "慎": {
-      "name": "慎",
-      "api_name": "DA_18_Shen",
-      "cost": 2,
+    "悠米": {
+      "name": "悠米",
+      "api_name": "DA_Yuumi19",
+      "cost": 4,
       "traits": [
-        "地狱火",
-        "护卫"
+        "大触打击乐",
+        "安可"
+      ]
+    },
+    "扎克": {
+      "name": "扎克",
+      "api_name": "DA_Zac19",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "主宰"
       ]
     },
     "拉克丝": {
       "name": "拉克丝",
-      "api_name": "TFT18_Lux_Base",
-      "cost": 5,
+      "api_name": "DA_Lux19",
+      "cost": 2,
       "traits": [
-        "自然之力！大元素使"
-      ]
-    },
-    "拉莫斯": {
-      "name": "拉莫斯",
-      "api_name": "DA_18_Rammus",
-      "cost": 3,
-      "traits": [
-        "约德尔人和朋友",
-        "护卫"
+        "离子火花",
+        "天才"
       ]
     },
     "拉露恩": {
       "name": "拉露恩",
-      "api_name": "DA_18_Alune",
-      "cost": 5,
+      "api_name": "DA_Alune19",
+      "cost": 4,
       "traits": [
-        "月华神女",
-        "月蚀骑士",
-        "法师"
+        "心之钢",
+        "经纪人",
+        "天才"
+      ]
+    },
+    "提伯斯": {
+      "name": "提伯斯",
+      "api_name": "DA_Tibbers19",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "护卫"
       ]
     },
     "提莫": {
       "name": "提莫",
-      "api_name": "DA_18_Teemo",
-      "cost": 2,
+      "api_name": "DA_Teemo19",
+      "cost": 5,
       "traits": [
-        "约德尔人和朋友",
-        "神谕"
+        "高能流行",
+        "气氛大王"
       ]
     },
-    "易": {
-      "name": "易",
-      "api_name": "DA_18_MasterYi_AD",
+    "斯维因": {
+      "name": "斯维因",
+      "api_name": "DA_Swain19",
       "cost": 3,
       "traits": [
-        "灵魂莲华",
-        "魔战士"
+        "摇滚恶魔",
+        "法师",
+        "主唱"
       ]
     },
-    "暗影狼": {
-      "name": "暗影狼",
-      "api_name": "DA_Murkwolf18",
+    "李青": {
+      "name": "李青",
+      "api_name": "DA_LeeSin19",
+      "cost": 5,
+      "traits": [
+        "国风"
+      ]
+    },
+    "格温": {
+      "name": "格温",
+      "api_name": "DA_Gwen19",
+      "cost": 5,
+      "traits": [
+        "离子火花",
+        "灵罗吉他"
+      ]
+    },
+    "格雷福斯": {
+      "name": "格雷福斯",
+      "api_name": "DA_Graves19",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "非主流"
+      ]
+    },
+    "梅尔": {
+      "name": "梅尔",
+      "api_name": "DA_Mel19",
+      "cost": 4,
+      "traits": [
+        "R&B",
+        "法师"
+      ]
+    },
+    "永恩": {
+      "name": "永恩",
+      "api_name": "DA_Yone19",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "泽丽": {
+      "name": "泽丽",
+      "api_name": "DA_Zeri19",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅击鼓手"
+      ]
+    },
+    "洛克": {
+      "name": "洛克",
+      "api_name": "DA_Locke19",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "迅击鼓手"
+      ]
+    },
+    "派克": {
+      "name": "派克",
+      "api_name": "DA_Pyke19",
+      "cost": 5,
+      "traits": [
+        "摇滚恶魔",
+        "非主流"
+      ]
+    },
+    "烈娜塔·戈拉斯克": {
+      "name": "烈娜塔·戈拉斯克",
+      "api_name": "DA_RenataGlasc19",
       "cost": 2,
       "traits": [
-        "峡谷野怪",
-        "狂战士"
+        "古典乐",
+        "编舞师"
       ]
     },
-    "沃里克": {
-      "name": "沃里克",
-      "api_name": "DA_18_Warwick",
-      "cost": 2,
+    "烬": {
+      "name": "烬",
+      "api_name": "DA_Jhin19",
+      "cost": 4,
       "traits": [
-        "黑荆棘",
-        "狂战士"
+        "古典乐",
+        "安可"
       ]
     },
-    "洛": {
-      "name": "洛",
-      "api_name": "DA_18_Rakan",
-      "cost": 1,
-      "traits": [
-        "花仙子",
-        "主宰",
-        "重装战士"
-      ]
-    },
-    "深红锋喙鸟": {
-      "name": "深红锋喙鸟",
-      "api_name": "DA_CrimsonRaptor18",
+    "玛尔扎哈": {
+      "name": "玛尔扎哈",
+      "api_name": "DA_Malzahar19",
       "cost": 3,
       "traits": [
-        "峡谷野怪",
-        "召唤师",
-        "迅捷射手"
-      ]
-    },
-    "瑟庄妮": {
-      "name": "瑟庄妮",
-      "api_name": "DA_18_Sejuani",
-      "cost": 2,
-      "traits": [
-        "日蚀骑士",
-        "主宰"
+        "作曲家",
+        "天才"
       ]
     },
     "瑟提": {
       "name": "瑟提",
-      "api_name": "DA_18_Sett",
-      "cost": 4,
+      "api_name": "DA_Sett19",
+      "cost": 1,
       "traits": [
-        "灵魂莲华",
-        "斗士"
+        "心之钢",
+        "主唱"
       ]
     },
-    "索拉卡": {
-      "name": "索拉卡",
-      "api_name": "DA_18_Soraka",
+    "璐璐": {
+      "name": "璐璐",
+      "api_name": "DA_Lulu19",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "编舞师"
+      ]
+    },
+    "盖伦": {
+      "name": "盖伦",
+      "api_name": "DA_Garen19",
       "cost": 4,
       "traits": [
-        "绝命花妖",
-        "裁决使"
+        "合成器浪潮",
+        "编舞师"
       ]
     },
     "约里克": {
       "name": "约里克",
-      "api_name": "DA_18_Yorick",
-      "cost": 1,
+      "api_name": "DA_Yorick19",
+      "cost": 4,
       "traits": [
-        "灵魂莲华",
-        "主宰",
-        "召唤师"
+        "五杀乐队",
+        "主宰"
+      ]
+    },
+    "纳什男爵": {
+      "name": "纳什男爵",
+      "api_name": "DA_BaronNashor19",
+      "cost": 7,
+      "traits": [
+        "一只怪乐团"
       ]
     },
     "纳尔": {
       "name": "纳尔",
-      "api_name": "DA_18_GnarSmall",
-      "cost": 5,
-      "traits": [
-        "永恒之森",
-        "约德尔人和朋友",
-        "斗士"
-      ]
-    },
-    "绯红印记树怪": {
-      "name": "绯红印记树怪",
-      "api_name": "DA_Brambleback18",
-      "cost": 4,
-      "traits": [
-        "峡谷野怪",
-        "狂战士"
-      ]
-    },
-    "绯红树怪": {
-      "name": "绯红树怪",
-      "api_name": "DA_Cinderling18",
+      "api_name": "DA_Gnar19",
       "cost": 1,
       "traits": [
-        "峡谷野怪",
-        "猎人"
+        "五杀乐队",
+        "花式射手"
       ]
     },
-    "维迦": {
-      "name": "维迦",
-      "api_name": "DA_18_Veigar",
-      "cost": 1,
+    "艾克": {
+      "name": "艾克",
+      "api_name": "DA_Ekko19",
+      "cost": 3,
       "traits": [
-        "黑荆棘",
-        "约德尔人和朋友",
-        "法师"
+        "真实伤害",
+        "主宰",
+        "天才"
       ]
     },
     "艾希": {
       "name": "艾希",
-      "api_name": "DA_18_Ashe",
-      "cost": 5,
+      "api_name": "DA_Ashe19",
+      "cost": 2,
       "traits": [
-        "灵魂莲华",
-        "猎人"
+        "海之歌",
+        "迅击鼓手"
       ]
     },
-    "艾翁": {
-      "name": "艾翁",
-      "api_name": "DA_18_Ivern",
+    "芮尔": {
+      "name": "芮尔",
+      "api_name": "DA_Rell19",
       "cost": 5,
       "traits": [
-        "翠神"
+        "R&B",
+        "节奏大师"
       ]
     },
     "芸阿娜": {
       "name": "芸阿娜",
-      "api_name": "DA_18_Yunara",
-      "cost": 2,
-      "traits": [
-        "灵魂莲华",
-        "裁决使"
-      ]
-    },
-    "苍蓝哨戒": {
-      "name": "苍蓝哨戒",
-      "api_name": "DA_18_Sentry",
+      "api_name": "DA_Yunara19",
       "cost": 1,
       "traits": [
-        "峡谷野怪",
-        "神谕"
-      ]
-    },
-    "苍蓝雕纹魔像": {
-      "name": "苍蓝雕纹魔像",
-      "api_name": "DA_Sentinel18",
-      "cost": 4,
-      "traits": [
-        "峡谷野怪",
-        "重装战士",
-        "神谕"
-      ]
-    },
-    "茂凯": {
-      "name": "茂凯",
-      "api_name": "DA_18_Maokai",
-      "cost": 5,
-      "traits": [
-        "远古树精",
-        "主宰"
+        "离子火花",
+        "迅击鼓手"
       ]
     },
     "莉莉娅": {
       "name": "莉莉娅",
-      "api_name": "DA_18_Lillia",
-      "cost": 4,
+      "api_name": "DA_Lillia19",
+      "cost": 1,
       "traits": [
-        "花仙子",
+        "K/DA",
         "护卫"
       ]
     },
-    "莫甘娜": {
-      "name": "莫甘娜",
-      "api_name": "DA_18_Morgana",
-      "cost": 4,
+    "莎弥拉": {
+      "name": "莎弥拉",
+      "api_name": "DA_Samira19",
+      "cost": 2,
       "traits": [
-        "魔女",
-        "神谕"
+        "古典乐",
+        "非主流",
+        "花式射手"
+      ]
+    },
+    "莫德凯撒": {
+      "name": "莫德凯撒",
+      "api_name": "DA_Mordekaiser19",
+      "cost": 5,
+      "traits": [
+        "五杀乐队"
+      ]
+    },
+    "萨勒芬妮": {
+      "name": "萨勒芬妮",
+      "api_name": "DA_Seraphine19_Indie",
+      "cost": 2,
+      "traits": [
+        "独立音乐人"
+      ]
+    },
+    "蒙多医生": {
+      "name": "蒙多医生",
+      "api_name": "DA_DrMundo19",
+      "cost": 5,
+      "traits": [
+        "唱片大亨",
+        "经纪人"
       ]
     },
     "蔚": {
       "name": "蔚",
-      "api_name": "DA_Vi18",
-      "cost": 3,
+      "api_name": "DA_Vi19",
+      "cost": 5,
       "traits": [
-        "野兽之灵",
+        "电子舞曲",
         "主宰"
       ]
     },
     "蕾欧娜": {
       "name": "蕾欧娜",
-      "api_name": "DA_18_Leona",
-      "cost": 1,
+      "api_name": "DA_Leona19",
+      "cost": 4,
       "traits": [
-        "日蚀骑士",
-        "护卫"
-      ]
-    },
-    "费德提克": {
-      "name": "费德提克",
-      "api_name": "DA_Fiddlesticks18",
-      "cost": 3,
-      "traits": [
-        "绝命花妖",
+        "K/DA",
         "护卫",
-        "法师"
+        "经纪人"
       ]
     },
-    "赫卡里姆": {
-      "name": "赫卡里姆",
-      "api_name": "DA_18_Hecarim",
+    "薇恩": {
+      "name": "薇恩",
+      "api_name": "DA_Vayne19",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "花式射手"
+      ]
+    },
+    "贝蕾亚": {
+      "name": "贝蕾亚",
+      "api_name": "DA_Briar19",
       "cost": 3,
       "traits": [
-        "永恒之森",
-        "重装战士"
+        "离子火花",
+        "舞者"
       ]
     },
-    "远古巨龙": {
-      "name": "远古巨龙",
-      "api_name": "DA_18_ElderDragon",
+    "贾克斯": {
+      "name": "贾克斯",
+      "api_name": "DA_Jax19",
+      "cost": 2,
+      "traits": [
+        "电子舞曲",
+        "护卫",
+        "迅击鼓手"
+      ]
+    },
+    "赛娜": {
+      "name": "赛娜",
+      "api_name": "DA_Senna19",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "音乐制作人"
+      ]
+    },
+    "辛德拉": {
+      "name": "辛德拉",
+      "api_name": "DA_Syndra19",
+      "cost": 3,
+      "traits": [
+        "海之歌",
+        "编舞师"
+      ]
+    },
+    "迦娜": {
+      "name": "迦娜",
+      "api_name": "DA_Janna19",
       "cost": 5,
       "traits": [
-        "顶级掠食者",
-        "峡谷野怪"
+        "乐风仙子",
+        "国风",
+        "天才"
       ]
     },
-    "远古石甲虫": {
-      "name": "远古石甲虫",
-      "api_name": "DA_Krug18",
-      "cost": 3,
+    "金克丝": {
+      "name": "金克丝",
+      "api_name": "DA_Jinx19",
+      "cost": 4,
       "traits": [
-        "峡谷野怪",
-        "斗士"
+        "离子火花",
+        "音乐制作人"
       ]
     },
-    "阿兹尔": {
-      "name": "阿兹尔",
-      "api_name": "DA_18_Azir",
-      "cost": 1,
-      "traits": []
+    "锤石": {
+      "name": "锤石",
+      "api_name": "DA_Thresh19",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "主唱"
+      ]
     },
     "阿利斯塔": {
       "name": "阿利斯塔",
-      "api_name": "DA_18_Alistar",
-      "cost": 2,
+      "api_name": "DA_Alistar19",
+      "cost": 4,
       "traits": [
-        "永恒之森",
-        "斗士"
+        "乡村音乐"
       ]
     },
     "阿卡丽": {
       "name": "阿卡丽",
-      "api_name": "DA_18_Akali_AD",
-      "cost": 1,
+      "api_name": "DA_AkaliKDA19",
+      "cost": 5,
       "traits": [
-        "地狱火",
-        "魔战士",
-        "狂战士"
+        "K/DA"
       ]
     },
     "阿木木": {
       "name": "阿木木",
-      "api_name": "DA_Amumu18",
-      "cost": 4,
+      "api_name": "DA_Amumu19",
+      "cost": 3,
       "traits": [
-        "地狱火",
-        "主宰"
+        "EMO"
       ]
     },
     "阿狸": {
       "name": "阿狸",
-      "api_name": "DA_18_Ahri",
+      "api_name": "DA_19_Ahri",
       "cost": 4,
       "traits": [
-        "灵魂莲华",
-        "法师"
+        "K/DA",
+        "编舞师"
       ]
     },
-    "雷克塞": {
-      "name": "雷克塞",
-      "api_name": "DA_18_RekSai",
-      "cost": 1,
+    "阿萝拉": {
+      "name": "阿萝拉",
+      "api_name": "DA_Aurora19",
+      "cost": 4,
       "traits": [
-        "黑荆棘",
-        "斗士"
+        "离子火花",
+        "非主流"
       ]
     },
-    "雷恩加尔": {
-      "name": "雷恩加尔",
-      "api_name": "DA_18_Rengar",
-      "cost": 3,
+    "雷克顿": {
+      "name": "雷克顿",
+      "api_name": "DA_Renekton19",
+      "cost": 2,
       "traits": [
-        "宿敌"
+        "海之歌",
+        "主唱"
       ]
     },
     "霞": {
       "name": "霞",
-      "api_name": "DA_18_Xayah",
-      "cost": 1,
+      "api_name": "DA_Xayah19",
+      "cost": 4,
       "traits": [
-        "永恒之森",
-        "花仙子",
-        "迅捷射手"
+        "国风",
+        "音乐制作人"
       ]
     },
     "韦鲁斯": {
       "name": "韦鲁斯",
-      "api_name": "DA_18_Varus",
+      "api_name": "DA_Varus19",
       "cost": 1,
       "traits": [
-        "地狱火",
-        "迅捷射手"
-      ]
-    },
-    "魔沼蛙": {
-      "name": "魔沼蛙",
-      "api_name": "DA_Gromp18_AP",
-      "cost": 2,
-      "traits": [
-        "峡谷野怪",
-        "魔战士"
-      ]
-    },
-    "黛安娜": {
-      "name": "黛安娜",
-      "api_name": "DA_18_Diana",
-      "cost": 3,
-      "traits": [
-        "月蚀骑士",
-        "狂战士",
-        "重装战士"
+        "摇滚恶魔",
+        "安可"
       ]
     }
   }

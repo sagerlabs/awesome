@@ -1,0 +1,519 @@
+{
+  "cluster_id": "qq14473",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14473/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "扎克",
+    "俄洛伊",
+    "格雷福斯",
+    "雷克顿",
+    "辛德拉",
+    "塔里克",
+    "艾希",
+    "塔莉垭",
+    "悠米"
+  ],
+  "traits": [
+    "海之歌 (7)",
+    "主宰 (2)",
+    "酷炫节拍 (2)",
+    "主唱 (2)",
+    "安可 (2)"
+  ],
+  "stars": [
+    "俄洛伊",
+    "雷克顿",
+    "艾希"
+  ],
+  "name_string": "DA_Zac19, DA_Illaoi19, DA_Graves19, DA_Renekton19, DA_Syndra19, DA_Taric19, DA_Ashe19, DA_Taliyah19, DA_Yuumi19",
+  "display_names": [
+    {
+      "name": "鳄鱼强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "振奋盔甲",
+        "狂徒铠甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "狂徒铠甲": 90,
+        "石像鬼石板甲": 80
+      }
+    },
+    {
+      "unit": "俄洛伊",
+      "items": [
+        "正义之手",
+        "无尽之刃"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 90
+      }
+    },
+    {
+      "unit": "雷克顿",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 90,
+        "斯特拉克的挑战护手": 80
+      }
+    },
+    {
+      "unit": "艾希",
+      "items": [
+        "最后的轻语",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "最后的轻语": 100,
+        "鬼索的狂暴之刃": 90,
+        "海妖之怒": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14473",
+    "name": "鳄鱼强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "row": 1,
+          "col": 2,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "正义之手",
+            "无尽之刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 2,
+          "col": 2,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "辛德拉",
+          "champion_id": "DA_Syndra19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "最后的轻语",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 7,
+          "id": "DA_OceanSong19",
+          "tier": "silver"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "酷炫节拍",
+          "count": 2,
+          "id": "DA_Illbeats19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "安可",
+          "count": 2,
+          "id": "DA_Encore19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "基本上不动，后期左右互换防一下控制和主坦"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "最后的轻语"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "辛德拉",
+          "champion_id": "DA_Syndra19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 5,
+          "id": "DA_OceanSong19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期手上有鳄鱼装备对拿专属，海之歌过度即可，可以连胜可以连败"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "最后的轻语",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "海之歌",
+          "count": 7,
+          "id": "DA_OceanSong19",
+          "tier": "silver"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "6人口小D一下凑齐鳄鱼和前排两星，存钱D三星鳄鱼艾希和俄洛伊，连胜节奏好可以多存钱开俄洛伊白金，能三星也能当主坦，三星鳄鱼之后上7人口开扎克，存钱开派克，用派克开岩雀，8人口艾希没三俄洛伊没3D两星扎克和男枪，最后上9挂猫咪"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "扎克",
+        "row": 3,
+        "col": 3,
+        "from_row": 0,
+        "from_col": 3,
+        "note": "扎克 收到后排，紧贴 俄洛伊 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期手上有鳄鱼装备对拿专属，海之歌过度即可，可以连胜可以连败\n【D牌节奏】6人口小D一下凑齐鳄鱼和前排两星，存钱D三星鳄鱼艾希和俄洛伊，连胜节奏好可以多存钱开俄洛伊白金，能三星也能当主坦，三星鳄鱼之后上7人口开扎克，存钱开派克，用派克开岩雀，8人口艾希没三俄洛伊没3D两星扎克和男枪，最后上9挂猫咪\n【装备思路】优先保证鳄鱼装备和穿甲，然后前排肉装\n【站位思路】基本上不动，后期左右互换防一下控制和主坦\n【强化符文】前期手上有鳄鱼装备对拿专属，尽可能拿一个妮蔻强化保节奏\n【克制关系】前期节奏强势好吃分，后期缺乏一定吃鸡上限"
+}

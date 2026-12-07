@@ -1,0 +1,30 @@
+{
+  "name": "莎弥拉",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "tier": "C",
+      "avg_placement": 4.8807
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "tier": "D",
+      "avg_placement": 5.815
+    }
+  ],
+  "builds": []
+}

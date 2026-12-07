@@ -1,0 +1,124 @@
+{
+  "name": "派克",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "tier": "A",
+      "avg_placement": 4.4413
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "tier": "B",
+      "avg_placement": 4.7138
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "tier": "B",
+      "avg_placement": 4.7265
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "tier": "C",
+      "avg_placement": 5.0448
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.2895,
+      "count": 1088,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "items": [
+        "夜之锋刃",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.4792,
+      "count": 48,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "正义之手"
+      ],
+      "avg_placement": 3.3636,
+      "count": 33,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 72
+      }
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "items": [
+        "死亡之刃",
+        "正义之手",
+        "无尽之刃"
+      ],
+      "avg_placement": 3,
+      "count": 14,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "正义之手": 85,
+        "无尽之刃": 72
+      }
+    }
+  ]
+}

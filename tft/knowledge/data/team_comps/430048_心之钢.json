@@ -1,0 +1,508 @@
+{
+  "cluster_id": "430048",
+  "tft_set": "TFTSet19",
+  "units": [
+    "拉露恩",
+    "厄斐琉斯",
+    "伊泽瑞尔",
+    "奎桑提",
+    "凯隐",
+    "蕾欧娜",
+    "瑟提",
+    "永恩"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "心之钢 (4)",
+    "经纪人 (1)",
+    "舞者 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_Heartsteel19, DA_Alune19",
+  "display_names": [
+    {
+      "name": "心之钢",
+      "type": "trait",
+      "score": 3.5891860279653356
+    },
+    {
+      "name": "厄斐琉斯",
+      "type": "unit",
+      "score": 3.1217768089744276
+    }
+  ],
+  "count": 19088,
+  "avg_placement": 5.2509,
+  "top4_rate": 0.353,
+  "win_rate": 0.0494,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "厄斐琉斯",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.3815,
+      "count": 346,
+      "score": 0.4363,
+      "place_change": -0.867,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "拉露恩",
+      "items": [
+        "适应性头盔",
+        "蓝霸符",
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 4.3962,
+      "count": 53,
+      "score": 0.2302,
+      "place_change": -0.853,
+      "priority_scores": {
+        "适应性头盔": 100,
+        "蓝霸符": 85,
+        "莫雷洛秘典": 72
+      }
+    },
+    {
+      "unit": "永恩",
+      "items": [
+        "饮血剑",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.7947,
+      "count": 341,
+      "score": 0.2246,
+      "place_change": -0.454,
+      "priority_scores": {
+        "饮血剑": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "蕾欧娜",
+      "items": [
+        "石像鬼石板甲",
+        "日炎斗篷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.4557,
+      "count": 79,
+      "score": 0.2,
+      "place_change": -0.793,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "日炎斗篷": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 14800,
+      "avg": 5.1834,
+      "pcnt": 0.78686
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 14132,
+      "avg": 5.091,
+      "pcnt": 0.75134
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 12161,
+      "avg": 5.0192,
+      "pcnt": 0.64655
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 8179,
+      "avg": 4.9559,
+      "pcnt": 0.43485
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 5711,
+      "avg": 5.0075,
+      "pcnt": 0.30363
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 4856,
+      "avg": 5.0373,
+      "pcnt": 0.25817
+    },
+    "蓝霸符": {
+      "itemNames": "DA_BlueBuff",
+      "count": 4642,
+      "avg": 5.0517,
+      "pcnt": 0.2468
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 4555,
+      "avg": 4.8753,
+      "pcnt": 0.24217
+    },
+    "日炎斗篷": {
+      "itemNames": "DA_SunfireCape",
+      "count": 4100,
+      "avg": 4.8622,
+      "pcnt": 0.21798
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 3817,
+      "avg": 4.8952,
+      "pcnt": 0.20293
+    },
+    "适应性头盔": {
+      "itemNames": "DA_AdaptiveHelm",
+      "count": 3543,
+      "avg": 4.7237,
+      "pcnt": 0.18837
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 2376,
+      "avg": 4.7736,
+      "pcnt": 0.12632
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 89,
+      "avg": 4.9213,
+      "pick_rate": 0.010705
+    },
+    {
+      "day": "2026-12-03",
+      "count": 1288,
+      "avg": 5.2453,
+      "pick_rate": 0.014001
+    },
+    {
+      "day": "2026-12-04",
+      "count": 3477,
+      "avg": 5.2053,
+      "pick_rate": 0.011603
+    },
+    {
+      "day": "2026-12-05",
+      "count": 5810,
+      "avg": 5.2212,
+      "pick_rate": 0.010701
+    },
+    {
+      "day": "2026-12-06",
+      "count": 8650,
+      "avg": 5.2712,
+      "pick_rate": 0.010614
+    },
+    {
+      "day": "2026-12-07",
+      "count": 1298,
+      "avg": 5.312,
+      "pick_rate": 0.01
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.261,
+  "tags": [
+    "hybrid_items",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430048",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "适应性头盔",
+            "蓝霸符",
+            "莫雷洛秘典"
+          ]
+        },
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_Aphelios19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "日炎斗篷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 厄斐琉斯 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "适应性头盔",
+            "蓝霸符",
+            "莫雷洛秘典"
+          ]
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "日炎斗篷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

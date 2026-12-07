@@ -1,0 +1,153 @@
+{
+  "name": "布隆",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.4351
+    },
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "tier": "A",
+      "avg_placement": 4.5004
+    },
+    {
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.5568
+    },
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "tier": "B",
+      "avg_placement": 4.5692
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.6277
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.7712
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "tier": "C",
+      "avg_placement": 4.8807
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "tier": "D",
+      "avg_placement": 5.2989
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.8498,
+      "count": 879,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.5844,
+      "count": 385,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.2021,
+      "count": 945,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.2261,
+      "count": 566,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.625,
+      "count": 8,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ]
+}

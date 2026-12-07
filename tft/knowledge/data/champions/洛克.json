@@ -1,0 +1,123 @@
+{
+  "name": "洛克",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.274
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "tier": "A",
+      "avg_placement": 4.4413
+    },
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "tier": "B",
+      "avg_placement": 4.6262
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "tier": "B",
+      "avg_placement": 4.7138
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "tier": "B",
+      "avg_placement": 4.7265
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "tier": "C",
+      "avg_placement": 5.0448
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "珠光护手"
+      ],
+      "avg_placement": 3.9045,
+      "count": 314,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 85,
+        "珠光护手": 72
+      }
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "items": [
+        "夜之锋刃",
+        "离子火花",
+        "珠光护手"
+      ],
+      "avg_placement": 3.55,
+      "count": 260,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "离子火花": 85,
+        "珠光护手": 72
+      }
+    },
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "items": [
+        "正义之手",
+        "珠光护手",
+        "五杀乐队纹章"
+      ],
+      "avg_placement": 4.1946,
+      "count": 442,
+      "priority_scores": {
+        "正义之手": 100,
+        "珠光护手": 85,
+        "五杀乐队纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "离子火花"
+      ],
+      "avg_placement": 3.8333,
+      "count": 30,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 85,
+        "离子火花": 72
+      }
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "items": [
+        "饮血剑",
+        "正义之手",
+        "珠光护手"
+      ],
+      "avg_placement": 3.9286,
+      "count": 14,
+      "priority_scores": {
+        "饮血剑": 100,
+        "正义之手": 85,
+        "珠光护手": 72
+      }
+    }
+  ]
+}

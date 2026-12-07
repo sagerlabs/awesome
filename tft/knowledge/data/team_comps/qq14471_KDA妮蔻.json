@@ -1,0 +1,506 @@
+{
+  "cluster_id": "qq14471",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14471/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "古拉加斯",
+    "莉莉娅",
+    "艾克",
+    "蕾欧娜",
+    "盖伦",
+    "阿卡丽",
+    "妮蔻",
+    "阿狸",
+    "萨勒芬妮"
+  ],
+  "traits": [
+    "合成器浪潮 (1)",
+    "独立音乐人 (1)",
+    "K/DA (5)",
+    "主宰 (2)",
+    "护卫 (2)",
+    "天才 (2)",
+    "编舞师 (2)"
+  ],
+  "stars": [
+    "古拉加斯",
+    "妮蔻"
+  ],
+  "name_string": "DA_Gragas19, DA_Lillia19, DA_Ekko19, DA_Leona19, DA_Garen19, DA_AkaliKDA19, DA_Neeko19, DA_19_Ahri, DA_Seraphine19_Indie",
+  "display_names": [
+    {
+      "name": "KDA妮蔻",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "古拉加斯",
+      "items": [
+        "振奋盔甲",
+        "狂徒铠甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "狂徒铠甲": 90,
+        "石像鬼石板甲": 80
+      }
+    },
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "无尽之刃"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 90,
+        "无尽之刃": 80
+      }
+    },
+    {
+      "unit": "妮蔻",
+      "items": [
+        "朔极之矛",
+        "珠光护手",
+        "虚空之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "朔极之矛": 100,
+        "珠光护手": 90,
+        "虚空之杖": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14471",
+    "name": "KDA妮蔻",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 2,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "无尽之刃"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "合成器浪潮",
+          "count": 1,
+          "id": "DA_Garen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 5,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        },
+        {
+          "name": "编舞师",
+          "count": 2,
+          "id": "DA_Choreographer19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "左右互换最大化阿卡丽的切后排即可。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 3,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "开局妮蔻多玩，保证妮蔻的快速三星，能够直接给装备击杀叠法强可以快速叠法强"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "7",
+      "units": [
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 5,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "2-3之前D4下解锁芬妮，3阶段慢D妮蔻莉莉娅三星，然后升6人口，D芬妮和酒桶的三星，给芬妮升级，三星之后上人口解锁阿卡丽，之后冲人口找两星阿卡丽上限。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "莉莉娅",
+        "row": 3,
+        "col": 3,
+        "from_row": 0,
+        "from_col": 3,
+        "note": "莉莉娅 收到后排，紧贴 古拉加斯 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】开局妮蔻多玩，保证妮蔻的快速三星，能够直接给装备击杀叠法强可以快速叠法强\n【D牌节奏】2-3之前D4下解锁芬妮，3阶段慢D妮蔻莉莉娅三星，然后升6人口，D芬妮和酒桶的三星，给芬妮升级，三星之后上人口解锁阿卡丽，之后冲人口找两星阿卡丽上限。\n【装备思路】优先妮蔻装备击杀叠法强和前排坦度装备，芬妮吃辅助装\n【站位思路】左右互换最大化阿卡丽的切后排即可。\n【强化符文】有限妮蔻类强化，宝宝学院不侦查不变阵之类的也可以\n【克制关系】赌狗阵容需要快速三星，芬妮升级和后期的阿卡丽有较高上限，不要硬玩"
+}

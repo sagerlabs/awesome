@@ -1,0 +1,514 @@
+{
+  "cluster_id": "430030",
+  "tft_set": "TFTSet19",
+  "units": [
+    "伊泽瑞尔",
+    "加里奥",
+    "烬",
+    "奎桑提",
+    "卢锡安",
+    "内瑟斯",
+    "瑟提",
+    "悠米"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "安可 (2)",
+    "主唱 (1)",
+    "心之钢 (2)",
+    "爵士乐 (1)",
+    "古典乐 (1)"
+  ],
+  "stars": [
+    "伊泽瑞尔",
+    "内瑟斯",
+    "卢锡安",
+    "俄洛伊",
+    "莉莉娅",
+    "韦鲁斯",
+    "雷克顿",
+    "萨勒芬妮",
+    "阿木木",
+    "芸阿娜"
+  ],
+  "name_string": "DA_Encore19, DA_Ezreal19",
+  "display_names": [
+    {
+      "name": "心之钢",
+      "type": "trait",
+      "score": 1.9105133132034038
+    },
+    {
+      "name": "伊泽瑞尔",
+      "type": "unit",
+      "score": 4.062105407631073
+    }
+  ],
+  "count": 7387,
+  "avg_placement": 5.1809,
+  "top4_rate": 0.3789,
+  "win_rate": 0.0407,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "伊泽瑞尔",
+      "items": [
+        "死亡之刃",
+        "无尽之刃",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.5,
+      "count": 258,
+      "score": 0.5293,
+      "place_change": -0.68,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "卢锡安",
+      "items": [
+        "死亡之刃",
+        "无尽之刃",
+        "红霸符"
+      ],
+      "avg_placement": 3.25,
+      "count": 20,
+      "score": 0.3708,
+      "place_change": -1.93,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "红霸符": 72
+      }
+    },
+    {
+      "unit": "内瑟斯",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.7604,
+      "count": 676,
+      "score": 0.2978,
+      "place_change": -0.42,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "奎桑提",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 4.2609,
+      "count": 23,
+      "score": 0.0831,
+      "place_change": -0.919,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "石像鬼石板甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 7664,
+      "avg": 4.8941,
+      "pcnt": 1.05188
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 6970,
+      "avg": 5.031,
+      "pcnt": 0.95663
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 4791,
+      "avg": 4.8944,
+      "pcnt": 0.65756
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 4322,
+      "avg": 4.8947,
+      "pcnt": 0.59319
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 3490,
+      "avg": 4.8954,
+      "pcnt": 0.479
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 3176,
+      "avg": 4.7645,
+      "pcnt": 0.4359
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 2548,
+      "avg": 4.4717,
+      "pcnt": 0.34971
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 1842,
+      "avg": 4.6477,
+      "pcnt": 0.25281
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 61,
+      "avg": 5.1803,
+      "pick_rate": 0.007337
+    },
+    {
+      "day": "2026-12-03",
+      "count": 454,
+      "avg": 5.0947,
+      "pick_rate": 0.004935
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1287,
+      "avg": 5.2261,
+      "pick_rate": 0.004295
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2263,
+      "avg": 5.1962,
+      "pick_rate": 0.004168
+    },
+    {
+      "day": "2026-12-06",
+      "count": 3314,
+      "avg": 5.1379,
+      "pick_rate": 0.004066
+    },
+    {
+      "day": "2026-12-07",
+      "count": 569,
+      "avg": 5.2619,
+      "pick_rate": 0.004384
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.008,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430030",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "石像鬼石板甲"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "薄暮法袍",
+            "石像鬼石板甲"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

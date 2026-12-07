@@ -1,0 +1,456 @@
+{
+  "cluster_id": "430029",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "阿萝拉",
+    "格雷福斯",
+    "雷克顿",
+    "希瓦娜",
+    "塔莉垭",
+    "扎克",
+    "佐伊"
+  ],
+  "traits": [
+    "法师 (1)",
+    "主唱 (1)",
+    "离子火花 (1)",
+    "主宰 (1)",
+    "海之歌 (2)",
+    "非主流 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_OceanSong19, DA_Graves19",
+  "display_names": [
+    {
+      "name": "海之歌",
+      "type": "trait",
+      "score": 1.7297174111212397
+    },
+    {
+      "name": "格雷福斯",
+      "type": "unit",
+      "score": 3.8491340018231543
+    }
+  ],
+  "count": 4436,
+  "avg_placement": 4.9817,
+  "top4_rate": 0.4062,
+  "win_rate": 0.0586,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "主唱纹章",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 2.7059,
+      "count": 17,
+      "score": 0.747,
+      "place_change": -2.284,
+      "priority_scores": {
+        "主唱纹章": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "死亡之刃",
+        "最后的轻语",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.5263,
+      "count": 19,
+      "score": 0.6814,
+      "place_change": -1.464,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "最后的轻语": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "阿萝拉",
+      "items": [
+        "蓝霸符",
+        "莫雷洛秘典",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 3.375,
+      "count": 16,
+      "score": 0.6487,
+      "place_change": -1.615,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "莫雷洛秘典": 85,
+        "灭世者的死亡之帽": 72
+      }
+    },
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.2727,
+      "count": 11,
+      "score": 0.194,
+      "place_change": -1.718,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 3674,
+      "avg": 4.8337,
+      "pcnt": 0.83728
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 1770,
+      "avg": 4.7011,
+      "pcnt": 0.40337
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 1665,
+      "avg": 4.6877,
+      "pcnt": 0.37944
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 1646,
+      "avg": 4.706,
+      "pcnt": 0.37511
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1615,
+      "avg": 4.735,
+      "pcnt": 0.36805
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 1517,
+      "avg": 4.7278,
+      "pcnt": 0.34572
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 1262,
+      "avg": 4.7956,
+      "pcnt": 0.2876
+    },
+    "蓝霸符": {
+      "itemNames": "DA_BlueBuff",
+      "count": 1061,
+      "avg": 4.5702,
+      "pcnt": 0.2418
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 930,
+      "avg": 4.7011,
+      "pcnt": 0.21194
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 704,
+      "avg": 4.652,
+      "pcnt": 0.16044
+    },
+    "主唱纹章": {
+      "itemNames": "DA_Frontman19_Emblem",
+      "count": 326,
+      "avg": 4.2607,
+      "pcnt": 0.07429
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 51,
+      "avg": 5.7647,
+      "pick_rate": 0.006134
+    },
+    {
+      "day": "2026-12-03",
+      "count": 417,
+      "avg": 4.8058,
+      "pick_rate": 0.004533
+    },
+    {
+      "day": "2026-12-04",
+      "count": 946,
+      "avg": 5.1258,
+      "pick_rate": 0.003157
+    },
+    {
+      "day": "2026-12-05",
+      "count": 1450,
+      "avg": 4.9545,
+      "pick_rate": 0.002671
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1837,
+      "avg": 4.9477,
+      "pick_rate": 0.002254
+    },
+    {
+      "day": "2026-12-07",
+      "count": 261,
+      "avg": 5.0077,
+      "pick_rate": 0.002011
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.164,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430029",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "蓝霸符",
+            "莫雷洛秘典",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "最后的轻语",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "主唱纹章",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "安妮",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "安妮 收到后排，紧贴 格雷福斯 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "蓝霸符",
+            "莫雷洛秘典",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "最后的轻语",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "主唱纹章",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

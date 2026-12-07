@@ -275,11 +275,22 @@ func writeCompSection(sb *strings.Builder, comps []CompSummary, itemMatchIndex m
 			break
 		}
 		sb.WriteString(fmt.Sprintf("\n### %d. %s（%s）\n", i+1, comp.Name, formatTier(comp.Tier)))
-		sb.WriteString(fmt.Sprintf("- 平均排名：%.2f｜前四率：%.0f%%｜吃鸡率：%.0f%%\n",
-			comp.AvgPlacement,
-			comp.Top4Rate*100,
-			comp.WinRate*100,
-		))
+		if comp.Count == 0 {
+			// 国服官网作者推荐阵容：没有胜率统计，统计字段全是占位 0，绝不能当成数据引用
+			sb.WriteString("- 数据来源：国服官网作者推荐阵容（没有胜率统计，不要引用平均排名 / 前四率 / 吃鸡率）\n")
+			if comp.Author != "" {
+				sb.WriteString(fmt.Sprintf("- 阵容作者：%s\n", comp.Author))
+			}
+			if comp.DifficultyLabel != "" {
+				sb.WriteString(fmt.Sprintf("- 上手难度：%s\n", comp.DifficultyLabel))
+			}
+		} else {
+			sb.WriteString(fmt.Sprintf("- 平均排名：%.2f｜前四率：%.0f%%｜吃鸡率：%.0f%%\n",
+				comp.AvgPlacement,
+				comp.Top4Rate*100,
+				comp.WinRate*100,
+			))
+		}
 		if comp.Count > 0 {
 			sb.WriteString(fmt.Sprintf("- 样本场次：%d\n", comp.Count))
 		}
@@ -293,6 +304,9 @@ func writeCompSection(sb *strings.Builder, comps []CompSummary, itemMatchIndex m
 		}
 		if comp.Levelling != "" {
 			sb.WriteString(fmt.Sprintf("- 运营节奏：%s\n", formatLevelling(comp.Levelling)))
+		}
+		if notes := strings.TrimSpace(comp.Notes); notes != "" {
+			sb.WriteString(fmt.Sprintf("- 作者运营思路：%s\n", truncateRunes(notes, 600)))
 		}
 		if matches := itemMatchIndex[comp.ClusterID]; len(matches) > 0 {
 			sb.WriteString(fmt.Sprintf("- 本次装备适配：%s\n", strings.Join(matches, "；")))
@@ -326,4 +340,13 @@ func writeTaskInstruction(sb *strings.Builder, ctx Context, input *NluEnrichedCo
 	sb.WriteString("先给玩家明确结论，再给理由和操作；阵容强度结论必须对应上方统计数据，版本原因可以引用官方版本环境。")
 	sb.WriteString(buildFeedbackInstruction(input.Feedback))
 	sb.WriteString(buildInstruction(ctx))
+}
+
+// truncateRunes 按字符数截断，避免超长文案挤占上下文。
+func truncateRunes(text string, limit int) string {
+	runes := []rune(text)
+	if len(runes) <= limit {
+		return text
+	}
+	return string(runes[:limit]) + "…"
 }

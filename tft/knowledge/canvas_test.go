@@ -238,6 +238,53 @@ func TestCompBoardSortedByTierThenPlacement(t *testing.T) {
 	}
 }
 
+func TestCompBoardAuthorCompsAfterRanked(t *testing.T) {
+	s := buildCanvasStore()
+	// 作者推荐阵容：评级 SS/S 但没有胜率统计 → 不能排在有统计的阵容前面
+	s.AddMetaComp(&models.MetaComp{
+		ClusterID: "qq1", TFTSet: "TFTSet18", Tier: "SS", Author: "某作者",
+		Units: []string{"金克丝", "慎"}, PositionSource: "qq",
+		Plan: &models.CompPlan{Final: models.BoardSnapshot{Units: []models.BoardUnit{{Name: "金克丝", Row: 3, Col: 3}}}},
+	})
+	s.AddMetaComp(&models.MetaComp{
+		ClusterID: "qq2", TFTSet: "TFTSet18", Tier: "S", Author: "某作者",
+		Units: []string{"乐芙兰", "慎"},
+	})
+	board := BuildCompBoard(s)
+	want := []string{"426001", "426002", "qq1", "qq2"}
+	if len(board.Comps) != len(want) {
+		t.Fatalf("应有 %d 套阵容，got %d", len(want), len(board.Comps))
+	}
+	for i, id := range want {
+		if board.Comps[i].ClusterID != id {
+			t.Fatalf("排序错误：第 %d 个应为 %s，got %+v", i, id, board.Comps)
+		}
+	}
+	if board.Comps[2].Author != "某作者" || board.Comps[2].Stats.SampleCount != 0 {
+		t.Errorf("作者推荐阵容应带署名且样本为 0：%+v", board.Comps[2])
+	}
+	if board.Comps[0].Author != "" {
+		t.Errorf("有统计的阵容不应标作者：%+v", board.Comps[0])
+	}
+
+	// 画布：作者、来源、难度、运营文案透出；零样本统计如实为 0，由前端显示"—"
+	s.AddMetaComp(&models.MetaComp{
+		ClusterID: "qq3", TFTSet: "TFTSet18", Tier: "S", Author: "云顶小猪",
+		SourceURL: "https://lol.qq.com/tft/", DifficultyLabel: "高手进阶", Description: "先攒钱上九。",
+		Units: []string{"乐芙兰", "慎"},
+	})
+	c, ok := BuildCompCanvas(s, "qq3")
+	if !ok || c == nil {
+		t.Fatal("作者推荐阵容应能构建画布")
+	}
+	if c.Author != "云顶小猪" || c.SourceURL != "https://lol.qq.com/tft/" || c.DifficultyLabel != "高手进阶" || c.Notes != "先攒钱上九。" {
+		t.Errorf("画布署名信息错误：%+v", c)
+	}
+	if c.Stats.SampleCount != 0 {
+		t.Errorf("作者推荐阵容不应有样本统计：%+v", c.Stats)
+	}
+}
+
 func TestLevelDisplay(t *testing.T) {
 	cases := map[string]string{
 		"Fast 8":   "速 8 成型",

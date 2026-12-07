@@ -2,77 +2,79 @@
   "name": "伊莉丝",
   "appear_in_comps": [
     {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
-      "tier": "A",
-      "avg_placement": 4.2727
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
     },
     {
-      "cluster_id": "426037",
-      "comp_name": "DA_18_Slayer, DA_Brambleback18",
-      "tier": "A",
-      "avg_placement": 4.3419
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
     },
     {
-      "cluster_id": "426054",
-      "comp_name": "DA_18_Coven, DA_18_Elise",
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
       "tier": "D",
-      "avg_placement": 5.3499
+      "avg_placement": 5.3656
     },
     {
-      "cluster_id": "426059",
-      "comp_name": "DA_18_Vanguard, DA_18_Elise",
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
       "tier": "D",
-      "avg_placement": 6.0797
+      "avg_placement": 5.9766
     }
   ],
   "builds": [
     {
-      "cluster_id": "426037",
-      "comp_name": "DA_18_Slayer, DA_Brambleback18",
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
       "items": [
-        "狂战士纹章",
-        "鬼索的狂暴之刃",
-        "泰坦的坚决"
+        "饮血剑",
+        "珠光护手",
+        "灭世者的死亡之帽"
       ],
-      "avg_placement": 3.8351,
-      "count": 194,
+      "avg_placement": 3.7222,
+      "count": 18,
       "priority_scores": {
-        "狂战士纹章": 100,
-        "鬼索的狂暴之刃": 85,
-        "泰坦的坚决": 72
+        "饮血剑": 100,
+        "珠光护手": 85,
+        "灭世者的死亡之帽": 72
       }
     },
     {
-      "cluster_id": "426054",
-      "comp_name": "DA_18_Coven, DA_18_Elise",
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "items": [
+        "舞者纹章"
+      ],
+      "avg_placement": 4.3,
+      "count": 10,
+      "priority_scores": {
+        "舞者纹章": 100
+      }
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
       "items": [
         "石像鬼石板甲",
-        "鬼索的狂暴之刃",
-        "泰坦的坚决"
+        "振奋盔甲",
+        "狂徒铠甲"
       ],
-      "avg_placement": 4.2341,
-      "count": 13149,
+      "avg_placement": 5.5714,
+      "count": 14,
       "priority_scores": {
         "石像鬼石板甲": 100,
-        "鬼索的狂暴之刃": 85,
-        "泰坦的坚决": 72
-      }
-    },
-    {
-      "cluster_id": "426059",
-      "comp_name": "DA_18_Vanguard, DA_18_Elise",
-      "items": [
-        "狂战士纹章",
-        "鬼索的狂暴之刃",
-        "泰坦的坚决"
-      ],
-      "avg_placement": 5.1935,
-      "count": 1023,
-      "priority_scores": {
-        "狂战士纹章": 100,
-        "鬼索的狂暴之刃": 85,
-        "泰坦的坚决": 72
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
       }
     }
   ]

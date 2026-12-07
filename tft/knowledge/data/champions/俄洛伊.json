@@ -1,0 +1,83 @@
+{
+  "name": "俄洛伊",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.6277
+    },
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "tier": "C",
+      "avg_placement": 4.8386
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430018",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Frontman19",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.5455,
+      "count": 11,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.92,
+      "count": 25,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.0435,
+      "count": 23,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

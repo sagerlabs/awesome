@@ -2,111 +2,57 @@
   "name": "凯南",
   "appear_in_comps": [
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
       "tier": "A",
-      "avg_placement": 4.3911
+      "avg_placement": 4.4085
     },
     {
-      "cluster_id": "426030",
-      "comp_name": "DA_Juggernaut18, DA_Amumu18",
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
       "tier": "B",
-      "avg_placement": 4.5203
+      "avg_placement": 4.6024
     },
     {
-      "cluster_id": "426028",
-      "comp_name": "DA_18_Executioner, DA_18_Malphite",
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
       "tier": "B",
-      "avg_placement": 4.5576
+      "avg_placement": 4.6251
     },
     {
-      "cluster_id": "426040",
-      "comp_name": "DA_Juggernaut18, DA_18_Sivir",
-      "tier": "B",
-      "avg_placement": 4.6236
-    },
-    {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "tier": "B",
-      "avg_placement": 4.731
-    },
-    {
-      "cluster_id": "426050",
-      "comp_name": "DA_18_Executioner, DA_18_Soraka",
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
       "tier": "C",
-      "avg_placement": 5.0042
+      "avg_placement": 5.0631
     },
     {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
       "tier": "D",
-      "avg_placement": 5.2417
+      "avg_placement": 5.2583
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
     }
   ],
   "builds": [
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
       "items": [
-        "夜之锋刃",
-        "正义之手",
+        "饮血剑",
+        "珠光护手",
         "强袭者的链枷"
       ],
-      "avg_placement": 2.5263,
-      "count": 152,
+      "avg_placement": 3.8824,
+      "count": 51,
       "priority_scores": {
-        "夜之锋刃": 100,
-        "正义之手": 85,
+        "饮血剑": 100,
+        "珠光护手": 85,
         "强袭者的链枷": 72
-      }
-    },
-    {
-      "cluster_id": "426030",
-      "comp_name": "DA_Juggernaut18, DA_Amumu18",
-      "items": [
-        "夜之锋刃",
-        "正义之手",
-        "珠光护手"
-      ],
-      "avg_placement": 3.3528,
-      "count": 309,
-      "priority_scores": {
-        "夜之锋刃": 100,
-        "正义之手": 85,
-        "珠光护手": 72
-      }
-    },
-    {
-      "cluster_id": "426050",
-      "comp_name": "DA_18_Executioner, DA_18_Soraka",
-      "items": [
-        "夜之锋刃",
-        "正义之手",
-        "虚空之杖"
-      ],
-      "avg_placement": 3.8333,
-      "count": 12,
-      "priority_scores": {
-        "夜之锋刃": 100,
-        "正义之手": 85,
-        "虚空之杖": 72
-      }
-    },
-    {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
-      "items": [
-        "夜之锋刃",
-        "正义之手",
-        "灭世者的死亡之帽"
-      ],
-      "avg_placement": 3,
-      "count": 9,
-      "priority_scores": {
-        "夜之锋刃": 100,
-        "正义之手": 85,
-        "灭世者的死亡之帽": 72
       }
     }
   ]

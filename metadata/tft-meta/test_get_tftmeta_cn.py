@@ -14,7 +14,7 @@ import unittest
 # 允许从 metadata/tft-meta 目录直接运行
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from get_tftmeta_cn import Translator, TFTDataPipeline  # noqa: E402
+from get_tftmeta_cn import DataParser, ItemBuild, Translator, TFTDataPipeline  # noqa: E402
 
 
 def _lookups_data(entries: list) -> dict:
@@ -174,3 +174,25 @@ class PipelineFetchFailureTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MergeBuildCarriesTest(unittest.TestCase):
+    """成型名单必须包含出装方案的 carry（MetaTFT 的 units_string 在 S19 不完整）。"""
+
+    @staticmethod
+    def _build(unit):
+        return ItemBuild(unit=unit, items=[], avg_placement=0.0, count=0, score=0.0,
+                         place_change=0.0, priority_scores={})
+
+    def test_carry_outside_units_string_is_appended(self):
+        builds = [self._build("DA_Seraphine19_Indie"), self._build("DA_Gragas19")]
+        units = DataParser.merge_build_carries(["DA_Gragas19", "DA_Neeko19"], builds)
+        self.assertEqual(units, ["DA_Gragas19", "DA_Neeko19", "DA_Seraphine19_Indie"])
+
+    def test_order_and_dedup_preserved(self):
+        builds = [self._build("DA_A"), self._build("DA_A"), self._build(""), self._build(None)]
+        units = DataParser.merge_build_carries(["DA_B", "DA_A"], builds)
+        self.assertEqual(units, ["DA_B", "DA_A"])
+
+    def test_no_builds_keeps_units_string(self):
+        self.assertEqual(DataParser.merge_build_carries(["DA_X"], []), ["DA_X"])

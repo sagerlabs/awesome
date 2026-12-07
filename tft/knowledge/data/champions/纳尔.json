@@ -2,104 +2,47 @@
   "name": "纳尔",
   "appear_in_comps": [
     {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
-      "tier": "S",
-      "avg_placement": 4.1565
-    },
-    {
-      "cluster_id": "426002",
-      "comp_name": "DA_18_Elderwood, DA_18_Aphelios",
-      "tier": "S",
-      "avg_placement": 4.1877
-    },
-    {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
       "tier": "A",
-      "avg_placement": 4.3911
+      "avg_placement": 4.3217
     },
     {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
       "tier": "A",
-      "avg_placement": 4.5055
+      "avg_placement": 4.3446
     },
     {
-      "cluster_id": "426026",
-      "comp_name": "DA_18_Elderwood, DA_18_Lillia",
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
       "tier": "B",
-      "avg_placement": 4.6838
+      "avg_placement": 4.5568
     },
     {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
       "tier": "B",
-      "avg_placement": 4.7055
+      "avg_placement": 4.6262
     },
     {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
       "tier": "B",
-      "avg_placement": 4.731
+      "avg_placement": 4.7265
     },
     {
-      "cluster_id": "426044",
-      "comp_name": "DA_18_Sprykin, DA_18_Veigar",
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.7712
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
       "tier": "C",
-      "avg_placement": 4.8811
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "tier": "C",
-      "avg_placement": 4.9679
+      "avg_placement": 5.0869
     }
   ],
-  "builds": [
-    {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
-      "items": [
-        "饮血剑",
-        "斯特拉克的挑战护手",
-        "泰坦的坚决"
-      ],
-      "avg_placement": 3.2651,
-      "count": 83,
-      "priority_scores": {
-        "饮血剑": 100,
-        "斯特拉克的挑战护手": 85,
-        "泰坦的坚决": 72
-      }
-    },
-    {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "items": [
-        "暴风大剑"
-      ],
-      "avg_placement": 3.4444,
-      "count": 18,
-      "priority_scores": {
-        "暴风大剑": 100
-      }
-    },
-    {
-      "cluster_id": "426047",
-      "comp_name": "DA_18_Sprykin, DA_18_Tristana",
-      "items": [
-        "饮血剑",
-        "斯特拉克的挑战护手",
-        "泰坦的坚决"
-      ],
-      "avg_placement": 3.1667,
-      "count": 6,
-      "priority_scores": {
-        "饮血剑": 100,
-        "斯特拉克的挑战护手": 85,
-        "泰坦的坚决": 72
-      }
-    }
-  ]
+  "builds": []
 }

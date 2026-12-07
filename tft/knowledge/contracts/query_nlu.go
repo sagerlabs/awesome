@@ -96,6 +96,11 @@ type CompSummary struct {
 	AllBuilds    []BuildInfo        `json:"all_builds,omitempty"`
 	Plan         *CompPlan          `json:"plan,omitempty"`
 	Tags         []string           `json:"tags,omitempty"`
+	// 国服官网作者阵容：Count=0 表示没有胜率统计，Author / DifficultyLabel / Notes 供回答引用。
+	Author          string `json:"author,omitempty"`
+	SourceURL       string `json:"source_url,omitempty"`
+	DifficultyLabel string `json:"difficulty_label,omitempty"`
+	Notes           string `json:"notes,omitempty"`
 }
 
 // BuildInfo 是阵容内某个核心英雄的装备方案。

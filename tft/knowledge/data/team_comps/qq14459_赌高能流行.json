@@ -1,0 +1,471 @@
+{
+  "cluster_id": "qq14459",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "花花九",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14459/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "可酷伯",
+    "努努和威朗普",
+    "弗拉基米尔",
+    "盖伦",
+    "吉格斯",
+    "璐璐",
+    "提莫",
+    "崔丝塔娜",
+    "萨勒芬妮"
+  ],
+  "traits": [
+    "迪斯科 (1)",
+    "合成器浪潮 (1)",
+    "气氛大王 (1)",
+    "独立音乐人 (1)",
+    "高能流行 (5)",
+    "主唱 (2)",
+    "法师 (2)",
+    "编舞师 (2)"
+  ],
+  "stars": [
+    "可酷伯",
+    "吉格斯"
+  ],
+  "name_string": "DA_Kobuko19, DA_Nunu19, DA_Vladimir19, DA_Garen19, DA_Ziggs19, DA_Lulu19, DA_Teemo19, DA_Tristana19, DA_Seraphine19_Indie",
+  "display_names": [
+    {
+      "name": "赌高能流行",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "可酷伯",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 90,
+        "狂徒铠甲": 80
+      }
+    },
+    {
+      "unit": "吉格斯",
+      "items": [
+        "鬼索的狂暴之刃",
+        "珠光护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "珠光护手": 90,
+        "强袭者的链枷": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14459",
+    "name": "赌高能流行",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "可酷伯",
+          "champion_id": "DA_Kobuko19",
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "努努和威朗普",
+          "champion_id": "DA_Nunu19",
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "弗拉基米尔",
+          "champion_id": "DA_Vladimir19",
+          "row": 2,
+          "col": 1,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "row": 2,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "吉格斯",
+          "champion_id": "DA_Ziggs19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "璐璐",
+          "champion_id": "DA_Lulu19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "提莫",
+          "champion_id": "DA_Teemo19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "崔丝塔娜",
+          "champion_id": "DA_Tristana19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "迪斯科",
+          "count": 1,
+          "id": "DA_Nunu19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "合成器浪潮",
+          "count": 1,
+          "id": "DA_Garen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "气氛大王",
+          "count": 1,
+          "id": "DA_Teemo19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "高能流行",
+          "count": 5,
+          "id": "DA_GlitterBomb19",
+          "tier": "silver"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "编舞师",
+          "count": 2,
+          "id": "DA_Choreographer19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "可酷派单顶，也可以把德玛跟吸血鬼丢到第二排去，其它后排尽量别扎堆就行了"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "可酷伯",
+          "champion_id": "DA_Kobuko19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "吉格斯",
+          "champion_id": "DA_Ziggs19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "璐璐",
+          "champion_id": "DA_Lulu19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "崔丝塔娜",
+          "champion_id": "DA_Tristana19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "高能流行",
+          "count": 4,
+          "id": "DA_GlitterBomb19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "二阶段选秀前，需要D四下找到芬妮，前中期只抓体系卡，没五费卡的时候，上乌鸦或者盖伦"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "可酷伯",
+          "champion_id": "DA_Kobuko19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "振奋盔甲",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "吉格斯",
+          "champion_id": "DA_Ziggs19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "崔丝塔娜",
+          "champion_id": "DA_Tristana19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "璐璐",
+          "champion_id": "DA_Lulu19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "高能流行",
+          "count": 4,
+          "id": "DA_GlitterBomb19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "二阶段选秀前，需要D四下找到芬妮，然后二阶段野怪打完，搜到32金币停手，卡50利息追三星，五级追一费三星，6级追二费三星，都三了以后再去拉人口补齐阵容的上限"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "努努和威朗普",
+        "row": 3,
+        "col": 4,
+        "from_row": 1,
+        "from_col": 3,
+        "note": "努努和威朗普 收到后排，紧贴 可酷伯 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】二阶段选秀前，需要D四下找到芬妮，前中期只抓体系卡，没五费卡的时候，上乌鸦或者盖伦\n【D牌节奏】二阶段选秀前，需要D四下找到芬妮，然后二阶段野怪打完，搜到32金币停手，卡50利息追三星，五级追一费三星，6级追二费三星，都三了以后再去拉人口补齐阵容的上限\n【装备思路】炸弹人带，羊刀/法爆/破防，芬妮带启动，可酷伯带传统肉装，有多余的装备在给丢给五费卡\n【站位思路】可酷派单顶，也可以把德玛跟吸血鬼丢到第二排去，其它后排尽量别扎堆就行了\n【强化符文】体系内能追多个三星，强化符文需要补多装备\n【克制关系】开局起手有两星的炸弹人，且有质量走出连胜可以玩玩，本质这套阵容是需要，你打出节奏，叠层数吃奖励，然后上九找到两星五费的上限，如果你根本走不出连胜，那你叠层就很慢，血量也不健康，这样的话其实不太好吃分，所以选择这套阵容是需要你能走出节奏压制的，硬玩是不行的，强化符文尽量多选装备类的吧，体系内能有多个棋子追到三星，都可以吃装备的，穷局的城邦这阵容会厉害点，因为大家发育慢，节奏方面就是常规的赌狗节奏了。后期如果发现打不过，可以把炸弹人的装备拆给两星的提莫"
+}

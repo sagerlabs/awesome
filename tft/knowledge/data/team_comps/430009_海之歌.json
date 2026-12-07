@@ -1,0 +1,522 @@
+{
+  "cluster_id": "430009",
+  "tft_set": "TFTSet19",
+  "units": [
+    "格雷福斯",
+    "俄洛伊",
+    "派克",
+    "雷克顿",
+    "塔莉垭",
+    "塔里克",
+    "悠米",
+    "扎克",
+    "佐伊"
+  ],
+  "traits": [
+    "安可 (1)",
+    "主唱 (1)",
+    "大触打击乐 (1)",
+    "主宰 (1)",
+    "海之歌 (3)",
+    "非主流 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+  "display_names": [
+    {
+      "name": "海之歌",
+      "type": "trait",
+      "score": 2.64918747955066
+    },
+    {
+      "name": "扎克",
+      "type": "unit",
+      "score": 4.070629294361435
+    }
+  ],
+  "count": 46305,
+  "avg_placement": 4.6069,
+  "top4_rate": 0.4885,
+  "win_rate": 0.0819,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.1086,
+      "count": 2081,
+      "score": 0.5006,
+      "place_change": -0.495,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "塔莉垭",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.2401,
+      "count": 2828,
+      "score": 0.3598,
+      "place_change": -0.364,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.913,
+      "count": 322,
+      "score": 0.3551,
+      "place_change": -0.691,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "悠米",
+      "items": [
+        "莫雷洛秘典",
+        "海之歌纹章",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.7651,
+      "count": 3018,
+      "score": 0.3371,
+      "place_change": -0.839,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "海之歌纹章": 85,
+        "虚空之杖": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 42229,
+      "avg": 4.4712,
+      "pcnt": 0.92113
+    },
+    "海之歌纹章": {
+      "itemNames": "DA_Oceansong19_Emblem",
+      "count": 30632,
+      "avg": 4.4115,
+      "pcnt": 0.66816
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 28894,
+      "avg": 4.4224,
+      "pcnt": 0.63025
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 24165,
+      "avg": 4.489,
+      "pcnt": 0.5271
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 21888,
+      "avg": 4.399,
+      "pcnt": 0.47743
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 19858,
+      "avg": 4.2494,
+      "pcnt": 0.43316
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 18871,
+      "avg": 4.3148,
+      "pcnt": 0.41163
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 18869,
+      "avg": 4.3207,
+      "pcnt": 0.41158
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 18485,
+      "avg": 4.2869,
+      "pcnt": 0.40321
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 16717,
+      "avg": 4.3968,
+      "pcnt": 0.36464
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 13118,
+      "avg": 4.2522,
+      "pcnt": 0.28614
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 8433,
+      "avg": 4.3413,
+      "pcnt": 0.18395
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 280,
+      "avg": 4.5893,
+      "pick_rate": 0.033678
+    },
+    {
+      "day": "2026-12-03",
+      "count": 3311,
+      "avg": 4.4992,
+      "pick_rate": 0.035992
+    },
+    {
+      "day": "2026-12-04",
+      "count": 9302,
+      "avg": 4.5846,
+      "pick_rate": 0.031041
+    },
+    {
+      "day": "2026-12-05",
+      "count": 14944,
+      "avg": 4.5973,
+      "pick_rate": 0.027525
+    },
+    {
+      "day": "2026-12-06",
+      "count": 19689,
+      "avg": 4.6181,
+      "pick_rate": 0.02416
+    },
+    {
+      "day": "2026-12-07",
+      "count": 2976,
+      "avg": 4.5941,
+      "pick_rate": 0.022928
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.123,
+  "tags": [
+    "hybrid_items",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430009",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔莉垭",
+          "champion_id": "DA_Taliyah19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "海之歌纹章",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "塔里克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "塔里克 收到后排，紧贴 悠米 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "海之歌纹章",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

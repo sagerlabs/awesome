@@ -1,0 +1,85 @@
+{
+  "name": "伊芙琳",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3481
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "tier": "A",
+      "avg_placement": 4.4085
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "tier": "C",
+      "avg_placement": 4.8
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.0093,
+      "count": 2037,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "items": [
+        "纳什之牙",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.346,
+      "count": 945,
+      "priority_scores": {
+        "纳什之牙": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "items": [
+        "正义之手",
+        "纳什之牙",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 3.3947,
+      "count": 38,
+      "priority_scores": {
+        "正义之手": 100,
+        "纳什之牙": 85,
+        "灭世者的死亡之帽": 72
+      }
+    }
+  ]
+}

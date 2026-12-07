@@ -1,0 +1,24 @@
+{
+  "name": "努努和威朗普",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    }
+  ],
+  "builds": []
+}

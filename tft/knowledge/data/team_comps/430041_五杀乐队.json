@@ -1,0 +1,484 @@
+{
+  "cluster_id": "430041",
+  "tft_set": "TFTSet19",
+  "units": [
+    "盖伦",
+    "纳尔",
+    "卡尔萨斯",
+    "凯尔",
+    "莫德凯撒",
+    "奥拉夫",
+    "佛耶戈",
+    "约里克"
+  ],
+  "traits": [
+    "编舞师 (1)",
+    "合成器浪潮 (1)",
+    "主宰 (1)",
+    "五杀乐队 (3)"
+  ],
+  "stars": [
+    "奥拉夫",
+    "纳尔",
+    "安妮",
+    "塔里克",
+    "古拉加斯"
+  ],
+  "name_string": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+  "display_names": [
+    {
+      "name": "五杀乐队",
+      "type": "trait",
+      "score": 1.9622641509433962
+    },
+    {
+      "name": "奥拉夫",
+      "type": "unit",
+      "score": 4.399854862119013
+    }
+  ],
+  "count": 702,
+  "avg_placement": 5.0869,
+  "top4_rate": 0.3846,
+  "win_rate": 0.0328,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "奥拉夫",
+      "items": [
+        "巨人杀手",
+        "鬼索的狂暴之刃",
+        "无尽之刃"
+      ],
+      "avg_placement": 4.5,
+      "count": 28,
+      "score": 0.5567,
+      "place_change": -0.583,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "鬼索的狂暴之刃": 85,
+        "无尽之刃": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9,
+      "count": 10,
+      "score": 0.3188,
+      "place_change": -1.183,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "莫德凯撒",
+      "items": [
+        "夜之锋刃",
+        "鬼索的狂暴之刃",
+        "珠光护手"
+      ],
+      "avg_placement": 2.4,
+      "count": 5,
+      "score": 0.0778,
+      "place_change": -2.683,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "鬼索的狂暴之刃": 85,
+        "珠光护手": 72
+      }
+    },
+    {
+      "unit": "凯尔",
+      "items": [
+        "鬼索的狂暴之刃",
+        "珠光护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 1.5,
+      "count": 2,
+      "score": 0.0062,
+      "place_change": -3.583,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "珠光护手": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ],
+  "build_items": {
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 916,
+      "avg": 4.9978,
+      "pcnt": 1.32946
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 507,
+      "avg": 4.9744,
+      "pcnt": 0.73585
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 477,
+      "avg": 4.8805,
+      "pcnt": 0.69231
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 422,
+      "avg": 4.8839,
+      "pcnt": 0.61248
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 169,
+      "avg": 4.432,
+      "pcnt": 0.24528
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 147,
+      "avg": 4.7075,
+      "pcnt": 0.21335
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 145,
+      "avg": 4.9034,
+      "pcnt": 0.21045
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 136,
+      "avg": 4.7941,
+      "pcnt": 0.19739
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 104,
+      "avg": 4.7115,
+      "pcnt": 0.15094
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-03",
+      "count": 26,
+      "avg": 5.2692,
+      "pick_rate": 0.000283
+    },
+    {
+      "day": "2026-12-04",
+      "count": 97,
+      "avg": 5.0309,
+      "pick_rate": 0.000324
+    },
+    {
+      "day": "2026-12-05",
+      "count": 228,
+      "avg": 4.9561,
+      "pick_rate": 0.00042
+    },
+    {
+      "day": "2026-12-06",
+      "count": 325,
+      "avg": 5.1662,
+      "pick_rate": 0.000399
+    },
+    {
+      "day": "2026-12-07",
+      "count": 47,
+      "avg": 5.2128,
+      "pick_rate": 0.000362
+    }
+  ],
+  "levelling": "lvl 5",
+  "difficulty": -0.232,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430041",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "莫德凯撒",
+          "champion_id": "DA_Mordekaiser19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "鬼索的狂暴之刃",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "无尽之刃"
+          ]
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "3",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "无尽之刃"
+          ]
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "无尽之刃"
+          ]
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

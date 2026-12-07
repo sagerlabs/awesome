@@ -1,0 +1,507 @@
+{
+  "cluster_id": "430005",
+  "tft_set": "TFTSet19",
+  "units": [
+    "布隆",
+    "德莱文",
+    "纳尔",
+    "奥拉夫",
+    "派克",
+    "崔斯特",
+    "薇恩",
+    "约里克",
+    "扎克"
+  ],
+  "traits": [
+    "摇滚恶魔 (1)",
+    "大触打击乐 (1)",
+    "主宰 (2)",
+    "五杀乐队 (1)",
+    "花式射手 (3)",
+    "探戈 (1)"
+  ],
+  "stars": [
+    "阿木木"
+  ],
+  "name_string": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+  "display_names": [
+    {
+      "name": "花式射手",
+      "type": "trait",
+      "score": 2.6852417940365823
+    },
+    {
+      "name": "薇恩",
+      "type": "unit",
+      "score": 4.344362315209221
+    }
+  ],
+  "count": 40343,
+  "avg_placement": 4.3446,
+  "top4_rate": 0.5451,
+  "win_rate": 0.0967,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "薇恩",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 4.2622,
+      "count": 9851,
+      "score": 0.3887,
+      "place_change": -0.084,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "海妖之怒": 72
+      }
+    },
+    {
+      "unit": "扎克",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.9413,
+      "count": 2147,
+      "score": 0.3068,
+      "place_change": -0.405,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "崔斯特",
+      "items": [
+        "大天使之杖",
+        "鬼索的狂暴之刃",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.4381,
+      "count": 105,
+      "score": 0.2248,
+      "place_change": -1.908,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "鬼索的狂暴之刃": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "圣盾使的誓约",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.416,
+      "count": 125,
+      "score": 0.1675,
+      "place_change": -0.93,
+      "priority_scores": {
+        "圣盾使的誓约": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 50135,
+      "avg": 4.1886,
+      "pcnt": 1.2562
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 34665,
+      "avg": 4.2283,
+      "pcnt": 0.86858
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 30875,
+      "avg": 4.2136,
+      "pcnt": 0.77362
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 28863,
+      "avg": 4.1889,
+      "pcnt": 0.7232
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 24784,
+      "avg": 4.2687,
+      "pcnt": 0.621
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 19896,
+      "avg": 4.0409,
+      "pcnt": 0.49852
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 16603,
+      "avg": 4.0382,
+      "pcnt": 0.41601
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 3561,
+      "avg": 3.2707,
+      "pcnt": 0.08923
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 2779,
+      "avg": 3.4221,
+      "pcnt": 0.06963
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 308,
+      "avg": 4.0162,
+      "pick_rate": 0.037046
+    },
+    {
+      "day": "2026-12-03",
+      "count": 3418,
+      "avg": 4.2902,
+      "pick_rate": 0.037155
+    },
+    {
+      "day": "2026-12-04",
+      "count": 7767,
+      "avg": 4.4008,
+      "pick_rate": 0.025918
+    },
+    {
+      "day": "2026-12-05",
+      "count": 12390,
+      "avg": 4.3116,
+      "pick_rate": 0.022821
+    },
+    {
+      "day": "2026-12-06",
+      "count": 17865,
+      "avg": 4.3407,
+      "pick_rate": 0.021922
+    },
+    {
+      "day": "2026-12-07",
+      "count": 2924,
+      "avg": 4.3871,
+      "pick_rate": 0.022527
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.05,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430005",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "崔斯特",
+          "champion_id": "DA_TwistedFate19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "鬼索的狂暴之刃",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "圣盾使的誓约",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "布隆",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "布隆 收到后排，紧贴 薇恩 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "圣盾使的誓约",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -2,165 +2,111 @@
   "name": "拉露恩",
   "appear_in_comps": [
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "tier": "S",
-      "avg_placement": 4.207
-    },
-    {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
       "tier": "A",
-      "avg_placement": 4.2727
+      "avg_placement": 4.2605
     },
     {
-      "cluster_id": "426009",
-      "comp_name": "DA_18_Invoker, DA_18_Morgana",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "tier": "A",
-      "avg_placement": 4.4227
+      "avg_placement": 4.3688
     },
     {
-      "cluster_id": "426026",
-      "comp_name": "DA_18_Elderwood, DA_18_Lillia",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "tier": "A",
+      "avg_placement": 4.5004
+    },
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
       "tier": "B",
-      "avg_placement": 4.6838
+      "avg_placement": 4.7741
     },
     {
-      "cluster_id": "426053",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_18_Vanguard",
-      "tier": "B",
-      "avg_placement": 4.7656
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "tier": "C",
-      "avg_placement": 4.9679
-    },
-    {
-      "cluster_id": "426050",
-      "comp_name": "DA_18_Executioner, DA_18_Soraka",
-      "tier": "C",
-      "avg_placement": 5.0042
-    },
-    {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
       "tier": "D",
-      "avg_placement": 5.2417
+      "avg_placement": 5.2509
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "tier": "D",
+      "avg_placement": 5.4824
     }
   ],
   "builds": [
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "items": [
-        "大天使之杖",
-        "珠光护手",
-        "朔极之矛"
-      ],
-      "avg_placement": 3.5946,
-      "count": 745,
-      "priority_scores": {
-        "大天使之杖": 100,
-        "珠光护手": 85,
-        "朔极之矛": 72
-      }
-    },
-    {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
-      "items": [
-        "珠光护手",
-        "纳什之牙",
-        "朔极之矛"
-      ],
-      "avg_placement": 3.4765,
-      "count": 447,
-      "priority_scores": {
-        "珠光护手": 100,
-        "纳什之牙": 85,
-        "朔极之矛": 72
-      }
-    },
-    {
-      "cluster_id": "426009",
-      "comp_name": "DA_18_Invoker, DA_18_Morgana",
-      "items": [
-        "神谕纹章",
-        "大天使之杖",
-        "灭世者的死亡之帽"
-      ],
-      "avg_placement": 2.871,
-      "count": 31,
-      "priority_scores": {
-        "神谕纹章": 100,
-        "大天使之杖": 85,
-        "灭世者的死亡之帽": 72
-      }
-    },
-    {
-      "cluster_id": "426026",
-      "comp_name": "DA_18_Elderwood, DA_18_Lillia",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
       "items": [
         "蓝霸符",
-        "珠光护手",
-        "纳什之牙"
-      ],
-      "avg_placement": 3.0833,
-      "count": 12,
-      "priority_scores": {
-        "蓝霸符": 100,
-        "珠光护手": 85,
-        "纳什之牙": 72
-      }
-    },
-    {
-      "cluster_id": "426053",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_18_Vanguard",
-      "items": [
-        "珠光护手",
-        "朔极之矛",
-        "强袭者的链枷"
-      ],
-      "avg_placement": 3.3571,
-      "count": 28,
-      "priority_scores": {
-        "珠光护手": 100,
-        "朔极之矛": 85,
-        "强袭者的链枷": 72
-      }
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "items": [
-        "红霸符",
-        "朔极之矛",
+        "莫雷洛秘典",
         "虚空之杖"
       ],
-      "avg_placement": 3.5476,
-      "count": 42,
+      "avg_placement": 3.4291,
+      "count": 2836,
       "priority_scores": {
-        "红霸符": 100,
-        "朔极之矛": 85,
+        "蓝霸符": 100,
+        "莫雷洛秘典": 85,
         "虚空之杖": 72
       }
     },
     {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "items": [
-        "蓝霸符",
-        "珠光护手",
-        "朔极之矛"
+        "莫雷洛秘典",
+        "灭世者的死亡之帽",
+        "虚空之杖"
       ],
-      "avg_placement": 4.4167,
-      "count": 12,
+      "avg_placement": 3.2685,
+      "count": 149,
       "priority_scores": {
-        "蓝霸符": 100,
-        "珠光护手": 85,
-        "朔极之矛": 72
+        "莫雷洛秘典": 100,
+        "灭世者的死亡之帽": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "items": [
+        "适应性头盔",
+        "蓝霸符",
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 4.3962,
+      "count": 53,
+      "priority_scores": {
+        "适应性头盔": 100,
+        "蓝霸符": 85,
+        "莫雷洛秘典": 72
+      }
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "items": [
+        "珠光护手",
+        "莫雷洛秘典",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 2.8571,
+      "count": 14,
+      "priority_scores": {
+        "珠光护手": 100,
+        "莫雷洛秘典": 85,
+        "灭世者的死亡之帽": 72
       }
     }
   ]

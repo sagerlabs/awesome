@@ -1,0 +1,460 @@
+{
+  "cluster_id": "qq14467",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号北派解说",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14467/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "安妮",
+    "约里克",
+    "扎克",
+    "蔚",
+    "格雷福斯",
+    "塔里克",
+    "奥拉夫",
+    "卡尔萨斯"
+  ],
+  "traits": [
+    "主宰 (6)",
+    "五杀乐队 (3)",
+    "海之歌 (3)",
+    "法师 (2)"
+  ],
+  "stars": [
+    "安妮",
+    "奥拉夫",
+    "卡尔萨斯"
+  ],
+  "name_string": "DA_Annie19, DA_Yorick19, DA_Zac19, DA_Vi19, DA_Graves19, DA_Taric19, DA_Olaf19, DA_Karthus19",
+  "display_names": [
+    {
+      "name": "奥拉夫强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "安妮",
+      "items": [
+        "石像鬼石板甲",
+        "冕卫",
+        "振奋盔甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "冕卫": 90,
+        "振奋盔甲": 80
+      }
+    },
+    {
+      "unit": "蔚",
+      "items": [
+        "窃贼手套"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "窃贼手套": 100
+      }
+    },
+    {
+      "unit": "奥拉夫",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 90,
+        "海妖之怒": 80
+      }
+    },
+    {
+      "unit": "卡尔萨斯",
+      "items": [
+        "蓝霸符",
+        "灭世者的死亡之帽",
+        "珠光护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "灭世者的死亡之帽": 90,
+        "珠光护手": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 8",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14467",
+    "name": "奥拉夫强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "qq",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "石像鬼石板甲",
+            "冕卫",
+            "振奋盔甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 1,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 1,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蔚",
+          "champion_id": "DA_Vi19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "窃贼手套"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 1,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "灭世者的死亡之帽",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "主宰",
+          "count": 6,
+          "id": "DA_Juggernaut19",
+          "tier": "silver"
+        },
+        {
+          "name": "五杀乐队",
+          "count": 3,
+          "id": "DA_Pentakill19",
+          "tier": "bronze"
+        },
+        {
+          "name": "海之歌",
+          "count": 3,
+          "id": "DA_OceanSong19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "根据海之歌乐器在前/后排抱团吃加成，主T安妮单顶前排抗伤害。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "4",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "石像鬼石板甲",
+            "冕卫",
+            "振奋盔甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "主宰",
+          "count": 4,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "开局用4主宰或3五杀2主宰过渡，不升人口宗族连败攒经济。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "7",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "石像鬼石板甲",
+            "冕卫",
+            "振奋盔甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 2,
+          "col": 1,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "灭世者的死亡之帽",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "主宰",
+          "count": 6,
+          "id": "DA_Juggernaut19",
+          "tier": "silver"
+        },
+        {
+          "name": "五杀乐队",
+          "count": 3,
+          "id": "DA_Pentakill19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "3-1卡四人口最后一波抽牌，留30左右经济时停手。在五人口继续慢D奥拉夫、宝石、安妮、死歌的三星。一费卡三星后升六级继续D二星卡，宝石先三星先带前排装。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "约里克",
+        "row": 3,
+        "col": 4,
+        "from_row": 1,
+        "from_col": 0,
+        "note": "约里克 收到后排，紧贴 安妮 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】开局用4主宰或3五杀2主宰过渡，不升人口宗族连败攒经济。\n【D牌节奏】3-1卡四人口最后一波抽牌，留30左右经济时停手。在五人口继续慢D奥拉夫、宝石、安妮、死歌的三星。一费卡三星后升六级继续D二星卡，宝石先三星先带前排装。\n【装备思路】主C奥拉夫核心装备羊刀必备，之后在无尽、海妖、轻语、巨杀、杀人剑中选择。主T安妮优先做石像鬼+冕卫的组合，第三件振奋/狂徒二选一。副C死歌消化水滴大棒，安妮自带重伤，鬼书不刚需。\n【站位思路】根据海之歌乐器在前/后排抱团吃加成，主T安妮单顶前排抗伤害。\n【强化符文】刚需符文[狂斧]渐强音，其次选增伤类符文和装备类符文。\n【克制关系】阵容偏烂分，后期缺少aoe，难打大成95等后期阵容。"
+}

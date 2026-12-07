@@ -1,0 +1,35 @@
+{
+  "name": "辛德拉",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "tier": "A",
+      "avg_placement": 4.3068
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "tier": "D",
+      "avg_placement": 5.8957
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "items": [
+        "大天使之杖",
+        "珠光护手",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.4545,
+      "count": 11,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "珠光护手": 85,
+        "朔极之矛": 72
+      }
+    }
+  ]
+}

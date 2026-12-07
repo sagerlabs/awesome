@@ -2,77 +2,266 @@
   "name": "约里克",
   "appear_in_comps": [
     {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "tier": "A",
-      "avg_placement": 4.4939
+      "avg_placement": 4.274
     },
     {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
       "tier": "A",
-      "avg_placement": 4.5193
+      "avg_placement": 4.3068
     },
     {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
       "tier": "B",
-      "avg_placement": 4.5472
+      "avg_placement": 4.5568
     },
     {
-      "cluster_id": "426028",
-      "comp_name": "DA_18_Executioner, DA_18_Malphite",
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
       "tier": "B",
-      "avg_placement": 4.5576
+      "avg_placement": 4.5692
     },
     {
-      "cluster_id": "426015",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_Nidalee18_AP",
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
       "tier": "B",
-      "avg_placement": 4.5807
+      "avg_placement": 4.6262
     },
     {
-      "cluster_id": "426034",
-      "comp_name": "DA_18_Executioner, DA_18_Azir",
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
       "tier": "B",
-      "avg_placement": 4.6172
+      "avg_placement": 4.7138
     },
     {
-      "cluster_id": "426032",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_18_Sejuani",
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
       "tier": "B",
-      "avg_placement": 4.6383
+      "avg_placement": 4.7265
     },
     {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
       "tier": "B",
-      "avg_placement": 4.7055
+      "avg_placement": 4.7585
     },
     {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
       "tier": "B",
-      "avg_placement": 4.731
+      "avg_placement": 4.7712
     },
     {
-      "cluster_id": "426035",
-      "comp_name": "DA_18_Blossom, DA_18_Yunara",
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
       "tier": "C",
-      "avg_placement": 4.9744
+      "avg_placement": 4.841
     },
     {
-      "cluster_id": "426039",
-      "comp_name": "DA_Juggernaut18, DA_18_Caitlyn",
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
       "tier": "C",
-      "avg_placement": 4.9795
+      "avg_placement": 5.0631
     },
     {
-      "cluster_id": "426043",
-      "comp_name": "DA_Juggernaut18, DA_18_Azir",
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
       "tier": "C",
-      "avg_placement": 4.987
+      "avg_placement": 5.0869
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "tier": "D",
+      "avg_placement": 5.2989
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "tier": "D",
+      "avg_placement": 5.8249
     }
   ],
-  "builds": []
+  "builds": [
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.8386,
+      "count": 1078,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "items": [
+        "圣盾使的誓约",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.416,
+      "count": 125,
+      "priority_scores": {
+        "圣盾使的誓约": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430025",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+      "items": [
+        "主唱纹章",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.3301,
+      "count": 103,
+      "priority_scores": {
+        "主唱纹章": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.2222,
+      "count": 45,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "items": [
+        "石像鬼石板甲",
+        "离子火花",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.5667,
+      "count": 30,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "离子火花": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.85,
+      "count": 20,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 4.3333,
+      "count": 27,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "石像鬼石板甲": 72
+      }
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9,
+      "count": 10,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "items": [
+        "石像鬼石板甲",
+        "狂徒铠甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.9565,
+      "count": 23,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.4737,
+      "count": 19,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ]
 }

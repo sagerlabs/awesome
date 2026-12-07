@@ -1,0 +1,185 @@
+{
+  "name": "奎桑提",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "tier": "S",
+      "avg_placement": 4.24
+    },
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
+    },
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "tier": "A",
+      "avg_placement": 4.2605
+    },
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3688
+    },
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "tier": "A",
+      "avg_placement": 4.4085
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "tier": "A",
+      "avg_placement": 4.4949
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "tier": "B",
+      "avg_placement": 4.6024
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6251
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
+      "tier": "C",
+      "avg_placement": 4.8136
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "tier": "D",
+      "avg_placement": 5.1809
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.2509
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "tier": "D",
+      "avg_placement": 5.3656
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "tier": "D",
+      "avg_placement": 5.5874
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "items": [
+        "薄暮法袍",
+        "日炎斗篷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.75,
+      "count": 16,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "日炎斗篷": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "items": [
+        "冕卫",
+        "薄暮法袍",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 4.2609,
+      "count": 23,
+      "priority_scores": {
+        "冕卫": 100,
+        "薄暮法袍": 85,
+        "石像鬼石板甲": 72
+      }
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "items": [
+        "冕卫",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.75,
+      "count": 8,
+      "priority_scores": {
+        "冕卫": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 4.3333,
+      "count": 15,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    }
+  ]
+}

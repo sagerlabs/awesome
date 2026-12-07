@@ -110,9 +110,11 @@ func shouldReturnTopComps(ctx contracts.QueryNLURequest) bool {
 	}
 }
 
+// 按 avg_placement 升序（越低越强）。样本数为 0 的阵容（国服官网作者阵容）没有胜率统计，
+// avg_placement=0 只是占位，一律排在有统计的阵容之后。
 func internalSortCompsByAvgPlacement(comps []data.Comp) {
 	for i := 1; i < len(comps); i++ {
-		for j := i; j > 0 && comps[j].AvgPlacement < comps[j-1].AvgPlacement; j-- {
+		for j := i; j > 0 && data.WeakerByStats(&comps[j], &comps[j-1]); j-- {
 			comps[j], comps[j-1] = comps[j-1], comps[j]
 		}
 	}
@@ -120,7 +122,7 @@ func internalSortCompsByAvgPlacement(comps []data.Comp) {
 
 func internalSortCompPointersByAvgPlacement(comps []*data.Comp) {
 	for i := 1; i < len(comps); i++ {
-		for j := i; j > 0 && comps[j].AvgPlacement < comps[j-1].AvgPlacement; j-- {
+		for j := i; j > 0 && data.WeakerByStats(comps[j], comps[j-1]); j-- {
 			comps[j], comps[j-1] = comps[j-1], comps[j]
 		}
 	}

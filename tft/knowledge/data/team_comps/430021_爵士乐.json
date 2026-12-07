@@ -1,0 +1,523 @@
+{
+  "cluster_id": "430021",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿木木",
+    "巴德",
+    "加里奥",
+    "贾克斯",
+    "奎桑提",
+    "梅尔",
+    "斯维因"
+  ],
+  "traits": [
+    "EMO (1)",
+    "法师 (1)",
+    "护卫 (1)",
+    "主唱 (1)",
+    "心之钢 (1)",
+    "爵士乐 (1)",
+    "R&B (1)",
+    "迅击鼓手 (1)"
+  ],
+  "stars": [
+    "巴德",
+    "阿木木",
+    "斯维因",
+    "德莱文",
+    "玛尔扎哈",
+    "辛德拉",
+    "伊芙琳",
+    "萨勒芬妮"
+  ],
+  "name_string": "DA_Swiftstriker19, DA_Bard19",
+  "display_names": [
+    {
+      "name": "爵士乐",
+      "type": "trait",
+      "score": 1.289370464797019
+    },
+    {
+      "name": "巴德",
+      "type": "unit",
+      "score": 3.9394489115512843
+    }
+  ],
+  "count": 10549,
+  "avg_placement": 4.8136,
+  "top4_rate": 0.4443,
+  "win_rate": 0.1063,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "巴德",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.0048,
+      "count": 631,
+      "score": 0.7058,
+      "place_change": -0.812,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.4703,
+      "count": 438,
+      "score": 0.4842,
+      "place_change": -1.347,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "阿木木",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.0923,
+      "count": 639,
+      "score": 0.4253,
+      "place_change": -0.725,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "加里奥",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.4756,
+      "count": 82,
+      "score": 0.0666,
+      "place_change": -0.341,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 10893,
+      "avg": 4.6725,
+      "pcnt": 1.06815
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 8351,
+      "avg": 4.4948,
+      "pcnt": 0.81889
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 7822,
+      "avg": 4.5155,
+      "pcnt": 0.76701
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 5234,
+      "avg": 4.4219,
+      "pcnt": 0.51324
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 5073,
+      "avg": 4.2434,
+      "pcnt": 0.49745
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 4009,
+      "avg": 4.2908,
+      "pcnt": 0.39312
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 3871,
+      "avg": 4.3562,
+      "pcnt": 0.37958
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 3056,
+      "avg": 4.4159,
+      "pcnt": 0.29967
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 41,
+      "avg": 4.2195,
+      "pick_rate": 0.004931
+    },
+    {
+      "day": "2026-12-03",
+      "count": 405,
+      "avg": 4.637,
+      "pick_rate": 0.004403
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1201,
+      "avg": 4.9425,
+      "pick_rate": 0.004008
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2059,
+      "avg": 5.017,
+      "pick_rate": 0.003792
+    },
+    {
+      "day": "2026-12-06",
+      "count": 5812,
+      "avg": 4.7564,
+      "pick_rate": 0.007132
+    },
+    {
+      "day": "2026-12-07",
+      "count": 1268,
+      "avg": 4.6759,
+      "pick_rate": 0.009769
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": 0.129,
+  "tags": [
+    "ap_heavy",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430021",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "贾克斯",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "贾克斯 收到后排，紧贴 阿木木 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -1,0 +1,457 @@
+{
+  "cluster_id": "430034",
+  "tft_set": "TFTSet19",
+  "units": [
+    "格雷福斯",
+    "凯尔",
+    "洛克",
+    "奥拉夫",
+    "派克",
+    "塔里克",
+    "约里克",
+    "扎克"
+  ],
+  "traits": [
+    "摇滚恶魔 (1)",
+    "主宰 (2)",
+    "海之歌 (1)",
+    "五杀乐队 (1)",
+    "非主流 (1)",
+    "迅击鼓手 (2)"
+  ],
+  "stars": [
+    "卡尔萨斯"
+  ],
+  "name_string": "DA_Juggernaut19, DA_Zac19",
+  "display_names": [
+    {
+      "name": "主宰",
+      "type": "trait",
+      "score": 1.9916795435635326
+    },
+    {
+      "name": "扎克",
+      "type": "unit",
+      "score": 3.634197075953881
+    }
+  ],
+  "count": 8509,
+  "avg_placement": 4.7138,
+  "top4_rate": 0.4717,
+  "win_rate": 0.0723,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "格雷福斯",
+      "items": [
+        "正义之手",
+        "主宰纹章",
+        "迅击鼓手纹章"
+      ],
+      "avg_placement": 2.7273,
+      "count": 22,
+      "score": 0.6554,
+      "place_change": -1.986,
+      "priority_scores": {
+        "正义之手": 100,
+        "主宰纹章": 85,
+        "迅击鼓手纹章": 72
+      }
+    },
+    {
+      "unit": "扎克",
+      "items": [
+        "薄暮法袍",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.5,
+      "count": 68,
+      "score": 0.5391,
+      "place_change": -1.213,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "unit": "凯尔",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "红霸符"
+      ],
+      "avg_placement": 3.2647,
+      "count": 34,
+      "score": 0.4175,
+      "place_change": -1.449,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "红霸符": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.2222,
+      "count": 45,
+      "score": 0.0776,
+      "place_change": -0.491,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 6651,
+      "avg": 4.6567,
+      "pcnt": 0.79056
+    },
+    "迅击鼓手纹章": {
+      "itemNames": "DA_Swiftstriker19_Emblem",
+      "count": 5171,
+      "avg": 4.3576,
+      "pcnt": 0.61464
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 4999,
+      "avg": 4.4483,
+      "pcnt": 0.5942
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 3237,
+      "avg": 4.443,
+      "pcnt": 0.38476
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 2964,
+      "avg": 4.5202,
+      "pcnt": 0.35231
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 2912,
+      "avg": 4.5003,
+      "pcnt": 0.34613
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 2563,
+      "avg": 4.2602,
+      "pcnt": 0.30465
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 2268,
+      "avg": 4.1071,
+      "pcnt": 0.26958
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 2203,
+      "avg": 4.3913,
+      "pcnt": 0.26186
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 1517,
+      "avg": 4.2564,
+      "pcnt": 0.18032
+    },
+    "主宰纹章": {
+      "itemNames": "DA_Juggernaut19_Emblem",
+      "count": 686,
+      "avg": 4.2522,
+      "pcnt": 0.08154
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 51,
+      "avg": 4.6863,
+      "pick_rate": 0.006134
+    },
+    {
+      "day": "2026-12-03",
+      "count": 854,
+      "avg": 4.6171,
+      "pick_rate": 0.009283
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1820,
+      "avg": 4.7967,
+      "pick_rate": 0.006073
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2713,
+      "avg": 4.7051,
+      "pick_rate": 0.004997
+    },
+    {
+      "day": "2026-12-06",
+      "count": 3583,
+      "avg": 4.7025,
+      "pick_rate": 0.004397
+    },
+    {
+      "day": "2026-12-07",
+      "count": 529,
+      "avg": 4.6049,
+      "pick_rate": 0.004076
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.01,
+  "tags": [
+    "hybrid_items",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430034",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "主宰纹章",
+            "迅击鼓手纹章"
+          ]
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 扎克 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "主宰纹章",
+            "迅击鼓手纹章"
+          ]
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "红霸符"
+          ]
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

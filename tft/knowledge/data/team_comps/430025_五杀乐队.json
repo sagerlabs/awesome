@@ -1,0 +1,538 @@
+{
+  "cluster_id": "430025",
+  "tft_set": "TFTSet19",
+  "units": [
+    "纳尔",
+    "卡尔萨斯",
+    "凯尔",
+    "洛克",
+    "莫德凯撒",
+    "奥拉夫",
+    "斯维因",
+    "佛耶戈",
+    "约里克"
+  ],
+  "traits": [
+    "法师 (1)",
+    "摇滚恶魔 (1)",
+    "主宰 (1)",
+    "五杀乐队 (3)",
+    "迅击鼓手 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_Pentakill19, DA_Kayle19, DA_Olaf19",
+  "display_names": [
+    {
+      "name": "五杀乐队",
+      "type": "trait",
+      "score": 2.8191196698762035
+    },
+    {
+      "name": "凯尔",
+      "type": "unit",
+      "score": 3.9202692080958936
+    }
+  ],
+  "count": 30962,
+  "avg_placement": 4.6262,
+  "top4_rate": 0.4764,
+  "win_rate": 0.0852,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "莫德凯撒",
+      "items": [
+        "饮血剑",
+        "夜之锋刃",
+        "鬼索的狂暴之刃"
+      ],
+      "avg_placement": 4.0981,
+      "count": 3272,
+      "score": 0.4784,
+      "place_change": -0.528,
+      "priority_scores": {
+        "饮血剑": 100,
+        "夜之锋刃": 85,
+        "鬼索的狂暴之刃": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "主唱纹章",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.3301,
+      "count": 103,
+      "score": 0.4468,
+      "place_change": -1.296,
+      "priority_scores": {
+        "主唱纹章": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "凯尔",
+      "items": [
+        "珠光护手",
+        "红霸符",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.9407,
+      "count": 455,
+      "score": 0.4271,
+      "place_change": -0.685,
+      "priority_scores": {
+        "珠光护手": 100,
+        "红霸符": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "洛克",
+      "items": [
+        "正义之手",
+        "珠光护手",
+        "五杀乐队纹章"
+      ],
+      "avg_placement": 4.1946,
+      "count": 442,
+      "score": 0.0824,
+      "place_change": -0.431,
+      "priority_scores": {
+        "正义之手": 100,
+        "珠光护手": 85,
+        "五杀乐队纹章": 72
+      }
+    }
+  ],
+  "build_items": {
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 38655,
+      "avg": 4.5061,
+      "pcnt": 1.26597
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 24394,
+      "avg": 4.5464,
+      "pcnt": 0.79891
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 22277,
+      "avg": 4.4463,
+      "pcnt": 0.72958
+    },
+    "五杀乐队纹章": {
+      "itemNames": "DA_Pentakill19_Emblem",
+      "count": 17967,
+      "avg": 4.4341,
+      "pcnt": 0.58843
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 16362,
+      "avg": 4.5087,
+      "pcnt": 0.53586
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 15731,
+      "avg": 4.3045,
+      "pcnt": 0.5152
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 14457,
+      "avg": 4.3005,
+      "pcnt": 0.47347
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 13650,
+      "avg": 4.3899,
+      "pcnt": 0.44704
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 8696,
+      "avg": 4.4194,
+      "pcnt": 0.2848
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 7645,
+      "avg": 4.1779,
+      "pcnt": 0.25038
+    },
+    "主唱纹章": {
+      "itemNames": "DA_Frontman19_Emblem",
+      "count": 1228,
+      "avg": 3.7158,
+      "pcnt": 0.04022
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 155,
+      "avg": 4.5806,
+      "pick_rate": 0.018643
+    },
+    {
+      "day": "2026-12-03",
+      "count": 2058,
+      "avg": 4.6467,
+      "pick_rate": 0.022372
+    },
+    {
+      "day": "2026-12-04",
+      "count": 5885,
+      "avg": 4.6316,
+      "pick_rate": 0.019638
+    },
+    {
+      "day": "2026-12-05",
+      "count": 9565,
+      "avg": 4.6132,
+      "pick_rate": 0.017618
+    },
+    {
+      "day": "2026-12-06",
+      "count": 13622,
+      "avg": 4.6347,
+      "pick_rate": 0.016715
+    },
+    {
+      "day": "2026-12-07",
+      "count": 2071,
+      "avg": 4.607,
+      "pick_rate": 0.015955
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.265,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430025",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "红霸符",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "珠光护手",
+            "五杀乐队纹章"
+          ]
+        },
+        {
+          "name": "莫德凯撒",
+          "champion_id": "DA_Mordekaiser19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "夜之锋刃",
+            "鬼索的狂暴之刃"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "主唱纹章",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 莫德凯撒 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "红霸符",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "珠光护手",
+            "五杀乐队纹章"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "主唱纹章",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

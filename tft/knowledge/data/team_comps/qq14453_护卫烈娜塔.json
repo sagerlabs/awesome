@@ -1,0 +1,399 @@
+{
+  "cluster_id": "qq14453",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14453/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "内瑟斯",
+    "奎桑提",
+    "莉莉娅",
+    "提伯斯",
+    "蕾欧娜",
+    "盖伦",
+    "贾克斯",
+    "烈娜塔·戈拉斯克"
+  ],
+  "traits": [
+    "合成器浪潮 (1)",
+    "护卫 (6)",
+    "古典乐 (2)",
+    "编舞师 (2)",
+    "心之钢 (1)"
+  ],
+  "stars": [
+    "内瑟斯",
+    "贾克斯",
+    "烈娜塔·戈拉斯克"
+  ],
+  "name_string": "DA_Nasus19, DA_KSante19, DA_Lillia19, DA_Tibbers19, DA_Leona19, DA_Garen19, DA_Jax19, DA_RenataGlasc19",
+  "display_names": [
+    {
+      "name": "护卫烈娜塔",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "内瑟斯",
+      "items": [
+        "振奋盔甲",
+        "日炎斗篷",
+        "离子火花"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "日炎斗篷": 90,
+        "离子火花": 80
+      }
+    },
+    {
+      "unit": "贾克斯",
+      "items": [
+        "饮血剑",
+        "泰坦的坚决",
+        "朔极之矛"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "饮血剑": 100,
+        "泰坦的坚决": 90,
+        "朔极之矛": 80
+      }
+    },
+    {
+      "unit": "烈娜塔·戈拉斯克",
+      "items": [
+        "蓝霸符",
+        "海克斯科技枪刃",
+        "大天使之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "海克斯科技枪刃": 90,
+        "大天使之杖": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 8",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14453",
+    "name": "护卫烈娜塔",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "qq",
+      "units": [
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "振奋盔甲",
+            "日炎斗篷",
+            "离子火花"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "row": 2,
+          "col": 0,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "朔极之矛"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "海克斯科技枪刃",
+            "大天使之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "合成器浪潮",
+          "count": 1,
+          "id": "DA_Garen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "护卫",
+          "count": 6,
+          "id": "DA_Bodyguard19",
+          "tier": "silver"
+        },
+        {
+          "name": "古典乐",
+          "count": 2,
+          "id": "DA_Virtuosos19",
+          "tier": "bronze"
+        },
+        {
+          "name": "编舞师",
+          "count": 2,
+          "id": "DA_Choreographer19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "贾克斯、狗头、烈娜塔在一侧。前排一字排开。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "3",
+      "units": [
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "古典乐",
+          "count": 2,
+          "id": "DA_Virtuosos19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期两张烈娜塔或者狗头过渡。优先找烈娜塔装备。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "护卫",
+          "count": 4,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "古典乐",
+          "count": 2,
+          "id": "DA_Virtuosos19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "6人口小D出两星狗熊烈娜塔贾克斯，然后50慢D三星，4/2左右出双三。上7人口挂六护卫，之后上人口挂编舞即可，看清楚追三星贾克斯或者阿狸副C。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 2,
+        "from_row": 0,
+        "from_col": 2,
+        "note": "奎桑提 收到后排，紧贴 内瑟斯 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期两张烈娜塔或者狗头过渡。优先找烈娜塔装备。\n【D牌节奏】6人口小D出两星狗熊烈娜塔贾克斯，然后50慢D三星，4/2左右出双三。上7人口挂六护卫，之后上人口挂编舞即可，看清楚追三星贾克斯或者阿狸副C。\n【装备思路】优先烈娜塔的三神装。阵容必备减魔抗。\n【站位思路】贾克斯、狗头、烈娜塔在一侧。前排一字排开。\n【强化符文】大天使专属看见必拿，其他优先战力海克斯。\n【克制关系】阵容是铁桶阵容，拖得越久越厉害，比较怕单点爆发阵容。"
+}

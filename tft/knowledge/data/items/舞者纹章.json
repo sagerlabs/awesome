@@ -1,0 +1,37 @@
+{
+  "name": "舞者纹章",
+  "priority_list": [
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "comp_tier": "A",
+      "comp_avg": 4.4949,
+      "carry": "阿狸",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "comp_tier": "S",
+      "comp_avg": 4.24,
+      "carry": "烬",
+      "priority_score": 72
+    },
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "comp_tier": "S",
+      "comp_avg": 4.24,
+      "carry": "弗拉基米尔",
+      "priority_score": 72
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "comp_tier": "A",
+      "comp_avg": 4.4351,
+      "carry": "金克丝",
+      "priority_score": 72
+    }
+  ]
+}

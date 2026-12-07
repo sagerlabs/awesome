@@ -2,27 +2,83 @@
   "name": "阿卡丽",
   "appear_in_comps": [
     {
-      "cluster_id": "426025",
-      "comp_name": "DA_18_Inferno, DA_18_Akali_AD",
-      "tier": "B",
-      "avg_placement": 4.5921
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3481
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "tier": "C",
+      "avg_placement": 4.8
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "tier": "C",
+      "avg_placement": 5.0631
+    },
+    {
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+      "tier": "D",
+      "avg_placement": 5.2583
     }
   ],
   "builds": [
     {
-      "cluster_id": "426025",
-      "comp_name": "DA_18_Inferno, DA_18_Akali_AD",
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
       "items": [
         "夜之锋刃",
-        "正义之手",
-        "无尽之刃"
+        "无尽之刃",
+        "强袭者的链枷"
       ],
-      "avg_placement": 4.3077,
-      "count": 1576,
+      "avg_placement": 3.8462,
+      "count": 26,
       "priority_scores": {
         "夜之锋刃": 100,
-        "正义之手": 85,
-        "无尽之刃": 72
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "items": [
+        "夜之锋刃",
+        "珠光护手",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.8696,
+      "count": 23,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "珠光护手": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+      "items": [
+        "夜之锋刃",
+        "莫雷洛秘典",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 2.6667,
+      "count": 21,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "莫雷洛秘典": 85,
+        "灭世者的死亡之帽": 72
       }
     }
   ]

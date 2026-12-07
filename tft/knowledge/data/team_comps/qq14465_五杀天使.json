@@ -1,0 +1,496 @@
+{
+  "cluster_id": "qq14465",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14465/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "约里克",
+    "洛克",
+    "佛耶戈",
+    "斯维因",
+    "奥拉夫",
+    "莫德凯撒",
+    "凯尔",
+    "卡尔萨斯",
+    "纳尔"
+  ],
+  "traits": [
+    "五杀乐队 (7)",
+    "摇滚恶魔 (3)",
+    "主宰 (2)",
+    "法师 (2)",
+    "迅击鼓手 (2)"
+  ],
+  "stars": [
+    "凯尔"
+  ],
+  "name_string": "DA_Yorick19, DA_Locke19, DA_Viego19, DA_Swain19, DA_Olaf19, DA_Mordekaiser19, DA_Kayle19, DA_Karthus19, DA_Gnar19",
+  "display_names": [
+    {
+      "name": "五杀天使",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "约里克",
+      "items": [
+        "狂徒铠甲",
+        "振奋盔甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "狂徒铠甲": 100,
+        "振奋盔甲": 90,
+        "石像鬼石板甲": 80
+      }
+    },
+    {
+      "unit": "莫德凯撒",
+      "items": [
+        "鬼索的狂暴之刃",
+        "夜之锋刃",
+        "珠光护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "夜之锋刃": 90,
+        "珠光护手": 80
+      }
+    },
+    {
+      "unit": "凯尔",
+      "items": [
+        "鬼索的狂暴之刃",
+        "珠光护手",
+        "虚空之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "珠光护手": 90,
+        "虚空之杖": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14465",
+    "name": "五杀天使",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "狂徒铠甲",
+            "振奋盔甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "莫德凯撒",
+          "champion_id": "DA_Mordekaiser19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "鬼索的狂暴之刃",
+            "夜之锋刃",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "五杀乐队",
+          "count": 7,
+          "id": "DA_Pentakill19",
+          "tier": "gold"
+        },
+        {
+          "name": "摇滚恶魔",
+          "count": 3,
+          "id": "DA_DemonVision19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "迅击鼓手",
+          "count": 2,
+          "id": "DA_Swiftstriker19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "左右互换即可，最好主坦对着对方主C"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "鬼索的狂暴之刃"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "五杀乐队",
+          "count": 3,
+          "id": "DA_Pentakill19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "花式射手",
+          "count": 2,
+          "id": "DA_Trickshot19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "羊刀纳尔过度，搭配主宰和法师，7人口解锁天使加强中期节奏"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "狂徒铠甲",
+            "振奋盔甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "莫德凯撒",
+          "champion_id": "DA_Mordekaiser19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "鬼索的狂暴之刃",
+            "夜之锋刃",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "凯尔",
+          "champion_id": "DA_Kayle19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "鬼索的狂暴之刃",
+            "珠光护手",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "五杀乐队",
+          "count": 7,
+          "id": "DA_Pentakill19",
+          "tier": "gold"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "迅击鼓手",
+          "count": 2,
+          "id": "DA_Swiftstriker19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "8人口搜两星天使和约里克，开铁男，然后存钱上9找两星铁男，有转挂两星豹女或者卡牌"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "约里克",
+        "row": 3,
+        "col": 1,
+        "from_row": 0,
+        "from_col": 1,
+        "note": "约里克 收到后排，紧贴 凯尔 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】羊刀纳尔过度，搭配主宰和法师，7人口解锁天使加强中期节奏\n【D牌节奏】8人口搜两星天使和约里克，开铁男，然后存钱上9找两星铁男，有转挂两星豹女或者卡牌\n【装备思路】羊刀起手连胜玩，减疗可以挂卡牌，减抗必须开\n【站位思路】左右互换即可，最好主坦对着对方主C\n【强化符文】起码拿一个经济强化，或者五杀转职连胜玩\n【克制关系】比较平滑容易吃分，但是吃鸡上限不高，阵容简单。"
+}

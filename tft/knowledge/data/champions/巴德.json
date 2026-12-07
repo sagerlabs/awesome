@@ -1,0 +1,89 @@
+{
+  "name": "巴德",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
+    },
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.274
+    },
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "tier": "A",
+      "avg_placement": 4.4413
+    },
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
+      "tier": "C",
+      "avg_placement": 4.8136
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "items": [
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 3.5706,
+      "count": 326,
+      "priority_scores": {
+        "莫雷洛秘典": 100
+      }
+    },
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "items": [
+        "金铲铲冠冕"
+      ],
+      "avg_placement": 3.6521,
+      "count": 983,
+      "priority_scores": {
+        "金铲铲冠冕": 100
+      }
+    },
+    {
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.0048,
+      "count": 631,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ]
+}

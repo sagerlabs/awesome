@@ -1,0 +1,480 @@
+{
+  "cluster_id": "qq14469",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号北派解说",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14469/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "蕾欧娜",
+    "艾克",
+    "阿卡丽",
+    "古拉加斯",
+    "阿狸",
+    "萨勒芬妮",
+    "莉莉娅",
+    "妮蔻"
+  ],
+  "traits": [
+    "独立音乐人 (1)",
+    "K/DA (5)",
+    "护卫 (2)",
+    "主宰 (2)",
+    "天才 (2)"
+  ],
+  "stars": [
+    "古拉加斯",
+    "莉莉娅"
+  ],
+  "name_string": "DA_Leona19, DA_Ekko19, DA_AkaliKDA19, DA_Gragas19, DA_19_Ahri, DA_Seraphine19_Indie, DA_Lillia19, DA_Neeko19",
+  "display_names": [
+    {
+      "name": "莉莉娅强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "窃贼手套"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "窃贼手套": 100
+      }
+    },
+    {
+      "unit": "古拉加斯",
+      "items": [
+        "振奋盔甲",
+        "冕卫",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "冕卫": 90,
+        "石像鬼石板甲": 80
+      }
+    },
+    {
+      "unit": "莉莉娅",
+      "items": [
+        "饮血剑",
+        "泰坦的坚决",
+        "大天使之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "饮血剑": 100,
+        "泰坦的坚决": 90,
+        "大天使之杖": 80
+      }
+    },
+    {
+      "unit": "妮蔻",
+      "items": [
+        "朔极之矛",
+        "珠光护手",
+        "巨人杀手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "朔极之矛": 100,
+        "珠光护手": 90,
+        "巨人杀手": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 8",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14469",
+    "name": "莉莉娅强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "qq",
+      "units": [
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "窃贼手套"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "振奋盔甲",
+            "冕卫",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 3,
+          "col": 4,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "大天使之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "巨人杀手"
+          ],
+          "is_core": true,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 5,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "莉莉娅后置站位，芬妮、副C妮蔻同侧集火挂减抗重伤。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "4",
+      "units": [
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "大天使之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 3,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "开局不升人口，无脑上kda单位，2阶段选秀前刷新4次解锁出萨勒芬妮。中期补艾克开出2主宰2天才后继续补至15kda。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "7",
+      "units": [
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "冕卫",
+            "振奋盔甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "饮血剑",
+            "泰坦的坚决",
+            "大天使之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "巨人杀手"
+          ],
+          "is_core": true,
+          "role": "support"
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "id": "DA_Seraphine19_IndieTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "K/DA",
+          "count": 5,
+          "id": "DA_KDA19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "天才",
+          "count": 2,
+          "id": "DA_Prodigy19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "3-1卡四人口最后一波抽牌，优先留一费卡，留30左右在五人口继续慢D。两张一费卡三星后升六人口继续D出芬妮和酒桶的三星。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "蕾欧娜",
+        "row": 3,
+        "col": 3,
+        "from_row": 0,
+        "from_col": 1,
+        "note": "蕾欧娜 收到后排，紧贴 古拉加斯 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】开局不升人口，无脑上kda单位，2阶段选秀前刷新4次解锁出萨勒芬妮。中期补艾克开出2主宰2天才后继续补至15kda。\n【D牌节奏】3-1卡四人口最后一波抽牌，优先留一费卡，留30左右在五人口继续慢D。两张一费卡三星后升六人口继续D出芬妮和酒桶的三星。\n【装备思路】主C莉莉娅核心装备泰坦，之后补吸血装饮血剑/正义/科技枪，第三件大天使最优，其次法爆/帽子。\n副C萨勒芬妮带重伤+法穿棒，主T酒桶优先做冕卫、振奋、石像鬼强势装备。\n【站位思路】莉莉娅后置站位，芬妮、副C妮蔻同侧集火挂减抗重伤。\n【强化符文】刚需符文[我又蹦又唱]，其次优选装备类符文和提供kda纹章的符文（转职给萨勒芬妮）\n【克制关系】赌狗阵容后期缺少上限，以吃烂分为主"
+}

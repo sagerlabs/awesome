@@ -2,41 +2,264 @@
   "name": "蕾欧娜",
   "appear_in_comps": [
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
       "tier": "A",
-      "avg_placement": 4.3168
+      "avg_placement": 4.2605
     },
     {
-      "cluster_id": "426018",
-      "comp_name": "DA_18_Defender, DA_18_Cassiopeia",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
       "tier": "A",
-      "avg_placement": 4.5077
+      "avg_placement": 4.3481
     },
     {
-      "cluster_id": "426025",
-      "comp_name": "DA_18_Inferno, DA_18_Akali_AD",
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3688
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "tier": "A",
+      "avg_placement": 4.4949
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
       "tier": "B",
-      "avg_placement": 4.5921
+      "avg_placement": 4.6024
     },
     {
-      "cluster_id": "426031",
-      "comp_name": "DA_18_Elderwood, DA_18_Kayle",
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
       "tier": "B",
-      "avg_placement": 4.7426
+      "avg_placement": 4.6251
     },
     {
-      "cluster_id": "426053",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_18_Vanguard",
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
       "tier": "B",
-      "avg_placement": 4.7656
+      "avg_placement": 4.6555
     },
     {
-      "cluster_id": "426035",
-      "comp_name": "DA_18_Blossom, DA_18_Yunara",
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
       "tier": "C",
-      "avg_placement": 4.9744
+      "avg_placement": 4.8
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "tier": "C",
+      "avg_placement": 4.8807
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "tier": "C",
+      "avg_placement": 5.0631
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.2509
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
     }
   ],
-  "builds": []
+  "builds": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.8755,
+      "count": 2040,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "items": [
+        "薄暮法袍",
+        "圣盾使的誓约",
+        "日炎斗篷"
+      ],
+      "avg_placement": 3.0588,
+      "count": 17,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "圣盾使的誓约": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.9249,
+      "count": 373,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.0588,
+      "count": 17,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "坚定之心"
+      ],
+      "avg_placement": 3.2692,
+      "count": 26,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "坚定之心": 72
+      }
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "items": [
+        "冕卫",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.2222,
+      "count": 18,
+      "priority_scores": {
+        "冕卫": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "items": [
+        "石像鬼石板甲",
+        "日炎斗篷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.4557,
+      "count": 79,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "日炎斗篷": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "items": [
+        "离子火花",
+        "振奋盔甲",
+        "日炎斗篷"
+      ],
+      "avg_placement": 2.5455,
+      "count": 11,
+      "priority_scores": {
+        "离子火花": 100,
+        "振奋盔甲": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "items": [
+        "棘刺背心",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.95,
+      "count": 20,
+      "priority_scores": {
+        "棘刺背心": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
 }

@@ -17,7 +17,7 @@ MetaTFT 数据爬虫 (基于真实 API) - 中文版本（保持原设计）
 import json
 import time
 import logging
-from typing import Optional
+from typing import List, Optional
 
 import requests
 from pathlib import Path
@@ -310,6 +310,17 @@ class DataParser:
             }
         return result
 
+    @staticmethod
+    def merge_build_carries(units: List[str], builds: List["ItemBuild"]) -> List[str]:
+        """把出装方案的 carry 补进成型名单（保持原顺序，去重，丢弃空 ID）。"""
+        seen = set(units)
+        for b in builds:
+            unit = (getattr(b, "unit", "") or "").strip()
+            if unit and unit not in seen:
+                seen.add(unit)
+                units.append(unit)
+        return units
+
     def parse_comp(self, cid: str, raw: dict, stats: Optional[dict]) -> Comp:
         """解析单个阵容的完整数据（保持原设计，保留 TFT ID）"""
 
@@ -335,10 +346,19 @@ class DataParser:
         top4_rate     = stats["top4_rate"]       if stats else 0.0
         win_rate      = stats["win_rate"]         if stats else 0.0
 
+        # 成型名单：MetaTFT 的 units_string 只列阵容里的主要弈子，S19 起常见
+        # 带出装方案的核心（builds[].unit）不在其中。builds 是该阵容内真实出现过的
+        # 出装，其 carry 必然属于这套阵容 → 补进 units，保证"核心在阵容里"。
+        # 不用 stars 补全：stars 里混有大量阵容外弈子（数据源噪声）。
+        units = self.merge_build_carries(
+            [u.strip() for u in raw.get("units_string", "").split(",") if u.strip()],
+            builds,
+        )
+
         return Comp(
             cluster_id    = cid,
             tft_set       = "",
-            units         = [u.strip() for u in raw.get("units_string", "").split(",") if u.strip()],
+            units         = units,
             traits        = [t.strip() for t in raw.get("traits_string", "").split(",") if t.strip()],
             stars         = raw.get("stars", []),
             name_string   = raw.get("name_string", ""),

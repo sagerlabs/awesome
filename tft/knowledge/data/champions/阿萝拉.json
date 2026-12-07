@@ -1,0 +1,113 @@
+{
+  "name": "阿萝拉",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "tier": "A",
+      "avg_placement": 4.4413
+    },
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "tier": "C",
+      "avg_placement": 4.9817
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "tier": "D",
+      "avg_placement": 5.9766
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430044",
+      "comp_name": "DA_DemonVision19, DA_Aurora19",
+      "items": [
+        "红霸符",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.5969,
+      "count": 511,
+      "priority_scores": {
+        "红霸符": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "items": [
+        "大天使之杖",
+        "莫雷洛秘典",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.4872,
+      "count": 117,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "莫雷洛秘典": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "items": [
+        "蓝霸符",
+        "灭世者的死亡之帽",
+        "红霸符"
+      ],
+      "avg_placement": 3.5,
+      "count": 48,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "灭世者的死亡之帽": 85,
+        "红霸符": 72
+      }
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "items": [
+        "蓝霸符",
+        "莫雷洛秘典",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 3.375,
+      "count": 16,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "莫雷洛秘典": 85,
+        "灭世者的死亡之帽": 72
+      }
+    }
+  ]
+}

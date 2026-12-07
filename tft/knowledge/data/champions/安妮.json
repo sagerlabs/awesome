@@ -1,0 +1,180 @@
+{
+  "name": "安妮",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "tier": "A",
+      "avg_placement": 4.3068
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.4351
+    },
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "tier": "B",
+      "avg_placement": 4.5692
+    },
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "tier": "C",
+      "avg_placement": 4.9817
+    },
+    {
+      "cluster_id": "430050",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Juggernaut19",
+      "tier": "D",
+      "avg_placement": 5.2989
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "tier": "D",
+      "avg_placement": 5.4824
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "tier": "D",
+      "avg_placement": 5.8249
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "tier": "D",
+      "avg_placement": 5.9766
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 3.7255,
+      "count": 1778,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 72
+      }
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.4395,
+      "count": 1404,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.7529,
+      "count": 85,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9091,
+      "count": 121,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430062",
+      "comp_name": "DA_Arcanist19, DA_Karthus19",
+      "items": [
+        "石像鬼石板甲",
+        "离子火花",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.6875,
+      "count": 16,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "离子火花": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.1818,
+      "count": 11,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

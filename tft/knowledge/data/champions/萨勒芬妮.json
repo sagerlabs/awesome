@@ -1,0 +1,117 @@
+{
+  "name": "萨勒芬妮",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "tier": "A",
+      "avg_placement": 4.2882
+    },
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3481
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "tier": "B",
+      "avg_placement": 4.6024
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.4625,
+      "count": 11657,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "items": [
+        "红霸符",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.0769,
+      "count": 13,
+      "priority_scores": {
+        "红霸符": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.3796,
+      "count": 6406,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.5809,
+      "count": 1687,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "items": [
+        "大天使之杖",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.6875,
+      "count": 16,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    }
+  ]
+}

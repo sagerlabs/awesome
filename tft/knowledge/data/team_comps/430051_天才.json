@@ -1,0 +1,545 @@
+{
+  "cluster_id": "430051",
+  "tft_set": "TFTSet19",
+  "units": [
+    "拉露恩",
+    "安妮",
+    "艾克",
+    "拉克丝",
+    "玛尔扎哈",
+    "妮蔻",
+    "希瓦娜",
+    "斯维因"
+  ],
+  "traits": [
+    "法师 (1)",
+    "主唱 (1)",
+    "心之钢 (1)",
+    "离子火花 (1)",
+    "主宰 (1)",
+    "作曲家 (1)",
+    "天才 (4)"
+  ],
+  "stars": [
+    "拉克丝",
+    "安妮",
+    "萨勒芬妮",
+    "俄洛伊",
+    "雷克顿",
+    "卡尔萨斯",
+    "贾克斯"
+  ],
+  "name_string": "DA_IonicSpark19, DA_Lux19",
+  "display_names": [
+    {
+      "name": "天才",
+      "type": "trait",
+      "score": 1.8370244179443498
+    },
+    {
+      "name": "拉克丝",
+      "type": "unit",
+      "score": 3.7069846678023852
+    }
+  ],
+  "count": 1787,
+  "avg_placement": 5.4824,
+  "top4_rate": 0.338,
+  "win_rate": 0.0381,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "拉克丝",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.9419,
+      "count": 86,
+      "score": 0.9928,
+      "place_change": -1.535,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "安妮",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9091,
+      "count": 121,
+      "score": 0.6116,
+      "place_change": -1.568,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.0417,
+      "count": 24,
+      "score": 0.2071,
+      "place_change": -1.435,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "玛尔扎哈",
+      "items": [
+        "大天使之杖",
+        "海克斯科技枪刃",
+        "珠光护手"
+      ],
+      "avg_placement": 3.4,
+      "count": 5,
+      "score": 0.0276,
+      "place_change": -2.077,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "海克斯科技枪刃": 85,
+        "珠光护手": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 1674,
+      "avg": 5.1231,
+      "pcnt": 0.9506
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 1548,
+      "avg": 4.9419,
+      "pcnt": 0.87905
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 824,
+      "avg": 4.8228,
+      "pcnt": 0.46792
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 722,
+      "avg": 5.1108,
+      "pcnt": 0.40999
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 621,
+      "avg": 4.657,
+      "pcnt": 0.35264
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 578,
+      "avg": 4.7024,
+      "pcnt": 0.32822
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 529,
+      "avg": 4.6276,
+      "pcnt": 0.3004
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 484,
+      "avg": 4.9236,
+      "pcnt": 0.27484
+    },
+    "海克斯科技枪刃": {
+      "itemNames": "DA_HextechGunblade",
+      "count": 336,
+      "avg": 4.6339,
+      "pcnt": 0.1908
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-03",
+      "count": 104,
+      "avg": 5.5288,
+      "pick_rate": 0.001131
+    },
+    {
+      "day": "2026-12-04",
+      "count": 289,
+      "avg": 5.481,
+      "pick_rate": 0.000964
+    },
+    {
+      "day": "2026-12-05",
+      "count": 524,
+      "avg": 5.4714,
+      "pick_rate": 0.000965
+    },
+    {
+      "day": "2026-12-06",
+      "count": 843,
+      "avg": 5.4982,
+      "pick_rate": 0.001034
+    },
+    {
+      "day": "2026-12-07",
+      "count": 136,
+      "avg": 5.4044,
+      "pick_rate": 0.001048
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.069,
+  "tags": [
+    "ap_heavy",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430051",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "海克斯科技枪刃",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "艾克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "艾克 收到后排，紧贴 安妮 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "海克斯科技枪刃",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "海克斯科技枪刃",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

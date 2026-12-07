@@ -1,0 +1,534 @@
+{
+  "cluster_id": "430024",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿狸",
+    "加里奥",
+    "盖伦",
+    "奎桑提",
+    "蕾欧娜",
+    "梅尔",
+    "史密奇",
+    "斯维因",
+    "佛耶戈"
+  ],
+  "traits": [
+    "法师 (1)",
+    "护卫 (1)",
+    "编舞师 (2)",
+    "主唱 (1)",
+    "合成器浪潮 (1)",
+    "心之钢 (1)",
+    "爵士乐 (1)",
+    "K/DA (1)",
+    "舞者 (1)",
+    "R&B (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+  "display_names": [
+    {
+      "name": "编舞师",
+      "type": "trait",
+      "score": 1.654011899466192
+    },
+    {
+      "name": "阿狸",
+      "type": "unit",
+      "score": 4.008604870996441
+    },
+    {
+      "name": "梅尔",
+      "type": "unit",
+      "score": 2.9690558274021353
+    }
+  ],
+  "count": 72528,
+  "avg_placement": 4.4949,
+  "top4_rate": 0.4866,
+  "win_rate": 0.1575,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "阿狸",
+      "items": [
+        "珠光护手",
+        "舞者纹章",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.1375,
+      "count": 240,
+      "score": 0.5522,
+      "place_change": -1.358,
+      "priority_scores": {
+        "珠光护手": 100,
+        "舞者纹章": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "经纪人纹章",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.8958,
+      "count": 384,
+      "score": 0.4233,
+      "place_change": -1.6,
+      "priority_scores": {
+        "经纪人纹章": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "盖伦",
+      "items": [
+        "石像鬼石板甲",
+        "斯特拉克的挑战护手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 4.0542,
+      "count": 2527,
+      "score": 0.2727,
+      "place_change": -0.441,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "蕾欧娜",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.9249,
+      "count": 373,
+      "score": 0.1491,
+      "place_change": -0.57,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 73182,
+      "avg": 4.454,
+      "pcnt": 1.01732
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 70294,
+      "avg": 4.3687,
+      "pcnt": 0.97717
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 58323,
+      "avg": 4.2844,
+      "pcnt": 0.81076
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 45992,
+      "avg": 4.234,
+      "pcnt": 0.63935
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 32683,
+      "avg": 3.9965,
+      "pcnt": 0.45433
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 31216,
+      "avg": 4.2273,
+      "pcnt": 0.43394
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 24810,
+      "avg": 4.195,
+      "pcnt": 0.34489
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 14644,
+      "avg": 3.9307,
+      "pcnt": 0.20357
+    },
+    "经纪人纹章": {
+      "itemNames": "DA_Manager19_Emblem",
+      "count": 7245,
+      "avg": 3.0941,
+      "pcnt": 0.10071
+    },
+    "舞者纹章": {
+      "itemNames": "DA_Mosher19_Emblem",
+      "count": 5986,
+      "avg": 2.6191,
+      "pcnt": 0.08321
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 1207,
+      "avg": 4.4946,
+      "pick_rate": 0.145177
+    },
+    {
+      "day": "2026-12-03",
+      "count": 8489,
+      "avg": 4.4794,
+      "pick_rate": 0.09228
+    },
+    {
+      "day": "2026-12-04",
+      "count": 17535,
+      "avg": 4.4989,
+      "pick_rate": 0.058514
+    },
+    {
+      "day": "2026-12-05",
+      "count": 24768,
+      "avg": 4.4732,
+      "pick_rate": 0.04562
+    },
+    {
+      "day": "2026-12-06",
+      "count": 27992,
+      "avg": 4.5055,
+      "pick_rate": 0.034348
+    },
+    {
+      "day": "2026-12-07",
+      "count": 3904,
+      "avg": 4.4954,
+      "pick_rate": 0.030077
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": 0.024,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430024",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "舞者纹章",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "斯特拉克的挑战护手",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "经纪人纹章",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "史密奇",
+          "champion_id": "DA_Smeech19",
+          "cost": 7,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 盖伦 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "舞者纹章",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "斯特拉克的挑战护手",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "经纪人纹章",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -1,0 +1,434 @@
+{
+  "cluster_id": "430022",
+  "tft_set": "TFTSet19",
+  "units": [
+    "拉露恩",
+    "蒙多医生",
+    "迦娜",
+    "奎桑提",
+    "李青",
+    "蕾欧娜",
+    "厄运小姐",
+    "孙悟空",
+    "霞"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "唱片大亨 (1)",
+    "心之钢 (1)",
+    "国风 (3)",
+    "音乐制作人 (1)",
+    "乐风仙子 (1)",
+    "经纪人 (2)",
+    "8比特音乐 (1)",
+    "天才 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+  "display_names": [
+    {
+      "name": "国风",
+      "type": "trait",
+      "score": 2.5661824285218198
+    },
+    {
+      "name": "霞",
+      "type": "unit",
+      "score": 4.092357333024656
+    }
+  ],
+  "count": 35121,
+  "avg_placement": 4.7741,
+  "top4_rate": 0.4315,
+  "win_rate": 0.1354,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "霞",
+      "items": [
+        "天祈绘卷",
+        "无尽之刃",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.8022,
+      "count": 455,
+      "score": 0.5193,
+      "place_change": -0.973,
+      "priority_scores": {
+        "天祈绘卷": 100,
+        "无尽之刃": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "李青",
+      "items": [
+        "饮血剑",
+        "夜之锋刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 2.6266,
+      "count": 158,
+      "score": 0.3377,
+      "place_change": -2.149,
+      "priority_scores": {
+        "饮血剑": 100,
+        "夜之锋刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "unit": "孙悟空",
+      "items": [
+        "石像鬼石板甲",
+        "天祈绘卷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.7634,
+      "count": 131,
+      "score": 0.3366,
+      "place_change": -1.012,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "天祈绘卷": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "迦娜",
+      "items": [
+        "蓝霸符",
+        "天祈绘卷",
+        "莫雷洛秘典"
+      ],
+      "avg_placement": 3.187,
+      "count": 123,
+      "score": 0.259,
+      "place_change": -1.588,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "天祈绘卷": 85,
+        "莫雷洛秘典": 72
+      }
+    }
+  ],
+  "build_items": {
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 32621,
+      "avg": 4.6415,
+      "pcnt": 0.944
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 31891,
+      "avg": 4.7034,
+      "pcnt": 0.92288
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 28826,
+      "avg": 4.621,
+      "pcnt": 0.83418
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 16434,
+      "avg": 4.4555,
+      "pcnt": 0.47558
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 11963,
+      "avg": 4.4795,
+      "pcnt": 0.34619
+    },
+    "天祈绘卷": {
+      "itemNames": "DA_Heavenscale19_HeavenlyPrayer",
+      "count": 11177,
+      "avg": 3.686,
+      "pcnt": 0.32345
+    },
+    "蓝霸符": {
+      "itemNames": "DA_BlueBuff",
+      "count": 9182,
+      "avg": 4.1883,
+      "pcnt": 0.26571
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 8881,
+      "avg": 4.0127,
+      "pcnt": 0.257
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 7542,
+      "avg": 3.9829,
+      "pcnt": 0.21825
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 5806,
+      "avg": 3.839,
+      "pcnt": 0.16802
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 162,
+      "avg": 4.4938,
+      "pick_rate": 0.019485
+    },
+    {
+      "day": "2026-12-03",
+      "count": 1588,
+      "avg": 4.4351,
+      "pick_rate": 0.017262
+    },
+    {
+      "day": "2026-12-04",
+      "count": 5583,
+      "avg": 4.6928,
+      "pick_rate": 0.01863
+    },
+    {
+      "day": "2026-12-05",
+      "count": 10557,
+      "avg": 4.8031,
+      "pick_rate": 0.019445
+    },
+    {
+      "day": "2026-12-06",
+      "count": 16422,
+      "avg": 4.7804,
+      "pick_rate": 0.020151
+    },
+    {
+      "day": "2026-12-07",
+      "count": 2575,
+      "avg": 4.7973,
+      "pick_rate": 0.019838
+    }
+  ],
+  "levelling": "Fast 9",
+  "difficulty": -0.107,
+  "tags": [
+    "hybrid_items",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "430022",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "迦娜",
+          "champion_id": "DA_Janna19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "蓝霸符",
+            "天祈绘卷",
+            "莫雷洛秘典"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "李青",
+          "champion_id": "DA_LeeSin19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "夜之锋刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "厄运小姐",
+          "champion_id": "DA_MissFortune19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "孙悟空",
+          "champion_id": "DA_Wukong19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "天祈绘卷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "天祈绘卷",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 霞 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "孙悟空",
+          "champion_id": "DA_Wukong19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "天祈绘卷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "天祈绘卷",
+            "无尽之刃",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

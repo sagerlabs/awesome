@@ -1,0 +1,79 @@
+{
+  "name": "烬",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "tier": "S",
+      "avg_placement": 4.24
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "tier": "D",
+      "avg_placement": 5.1809
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "tier": "D",
+      "avg_placement": 5.815
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "items": [
+        "无尽之刃",
+        "最后的轻语",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.041,
+      "count": 5287,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "最后的轻语": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "items": [
+        "巨人杀手",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.5385,
+      "count": 13,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.88,
+      "count": 125,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    }
+  ]
+}

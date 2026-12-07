@@ -2,203 +2,139 @@
   "name": "石像鬼石板甲",
   "priority_list": [
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "comp_tier": "S",
-      "comp_avg": 4.1832,
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "comp_tier": "A",
+      "comp_avg": 4.2605,
+      "carry": "盖伦",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
+      "comp_tier": "A",
+      "comp_avg": 4.274,
+      "carry": "约里克",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "comp_tier": "A",
+      "comp_avg": 4.3217,
+      "carry": "扎克",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "comp_tier": "A",
+      "comp_avg": 4.3446,
+      "carry": "扎克",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "comp_tier": "A",
+      "comp_avg": 4.4351,
+      "carry": "希瓦娜",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "comp_tier": "A",
+      "comp_avg": 4.4949,
+      "carry": "盖伦",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "comp_tier": "A",
+      "comp_avg": 4.5004,
       "carry": "阿木木",
       "priority_score": 100
     },
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
       "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "塔里克",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426027",
-      "comp_name": "DA_18_Vanguard, DA_18_Ahri",
-      "comp_tier": "A",
-      "comp_avg": 4.2727,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
-      "comp_tier": "A",
-      "comp_avg": 4.3168,
-      "carry": "瑟庄妮",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
-      "comp_tier": "A",
-      "comp_avg": 4.3346,
-      "carry": "瑟提",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
-      "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "瑟提",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426037",
-      "comp_name": "DA_18_Slayer, DA_Brambleback18",
-      "comp_tier": "A",
-      "comp_avg": 4.3419,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426012",
-      "comp_name": "DA_18_Elderwood, DA_18_KhaZix",
-      "comp_tier": "A",
-      "comp_avg": 4.3675,
-      "carry": "赫卡里姆",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
-      "comp_tier": "A",
-      "comp_avg": 4.3911,
-      "carry": "茂凯",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426009",
-      "comp_name": "DA_18_Invoker, DA_18_Morgana",
-      "comp_tier": "A",
-      "comp_avg": 4.4227,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426018",
-      "comp_name": "DA_18_Defender, DA_18_Cassiopeia",
-      "comp_tier": "A",
-      "comp_avg": 4.5077,
-      "carry": "拉莫斯",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426018",
-      "comp_name": "DA_18_Defender, DA_18_Cassiopeia",
-      "comp_tier": "A",
-      "comp_avg": 4.5077,
-      "carry": "莉莉娅",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426017",
-      "comp_name": "DA_18_Vanguard, DA_18_Aphelios",
-      "comp_tier": "A",
-      "comp_avg": 4.5099,
-      "carry": "苍蓝雕纹魔像",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
-      "comp_tier": "S",
-      "comp_avg": 4.1565,
-      "carry": "远古石甲虫",
+      "comp_avg": 4.24,
+      "carry": "锤石",
       "priority_score": 85
     },
     {
-      "cluster_id": "426001",
-      "comp_name": "DA_18_Rapidfire, DA_18_Aphelios",
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
       "comp_tier": "A",
-      "comp_avg": 4.2678,
+      "comp_avg": 4.2504,
+      "carry": "扎克",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "comp_tier": "A",
+      "comp_avg": 4.2605,
+      "carry": "蕾欧娜",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "comp_tier": "A",
+      "comp_avg": 4.2882,
+      "carry": "可酷伯",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "comp_tier": "A",
+      "comp_avg": 4.3481,
+      "carry": "古拉加斯",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "comp_tier": "A",
+      "comp_avg": 4.3533,
+      "carry": "古拉加斯",
+      "priority_score": 85
+    },
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "comp_tier": "A",
+      "comp_avg": 4.4059,
       "carry": "阿木木",
       "priority_score": 85
     },
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
       "comp_tier": "A",
-      "comp_avg": 4.2845,
-      "carry": "阿利斯塔",
+      "comp_avg": 4.4949,
+      "carry": "蕾欧娜",
       "priority_score": 85
     },
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "comp_tier": "A",
-      "comp_avg": 4.2845,
-      "carry": "赫卡里姆",
+      "comp_avg": 4.5004,
+      "carry": "艾克",
       "priority_score": 85
     },
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
       "comp_tier": "A",
-      "comp_avg": 4.3168,
-      "carry": "慎",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426014",
-      "comp_name": "DA_18_Spellweaver, DA_18_Veigar",
-      "comp_tier": "A",
-      "comp_avg": 4.3434,
-      "carry": "阿利斯塔",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426014",
-      "comp_name": "DA_18_Spellweaver, DA_18_Veigar",
-      "comp_tier": "A",
-      "comp_avg": 4.3434,
-      "carry": "奥恩",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426016",
-      "comp_name": "DA_18_Hunter, DA_18_Malphite",
-      "comp_tier": "A",
-      "comp_avg": 4.4727,
-      "carry": "墨菲特",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
-      "comp_tier": "A",
-      "comp_avg": 4.4939,
-      "carry": "蔚",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
-      "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "蔚",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426003",
-      "comp_name": "DA_18_Sprykin, DA_18_Azir",
-      "comp_tier": "S",
-      "comp_avg": 4.1276,
-      "carry": "拉莫斯",
+      "comp_avg": 4.3068,
+      "carry": "安妮",
       "priority_score": 72
     }
   ]

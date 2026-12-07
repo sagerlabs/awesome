@@ -1,0 +1,141 @@
+{
+  "name": "格雷福斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "tier": "A",
+      "avg_placement": 4.4085
+    },
+    {
+      "cluster_id": "430013",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Taric19",
+      "tier": "B",
+      "avg_placement": 4.5692
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.6069
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "tier": "B",
+      "avg_placement": 4.7138
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "tier": "B",
+      "avg_placement": 4.7585
+    },
+    {
+      "cluster_id": "430006",
+      "comp_name": "DA_Juggernaut19, DA_Seraphine19_Indie",
+      "tier": "C",
+      "avg_placement": 4.841
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "tier": "C",
+      "avg_placement": 4.9817
+    },
+    {
+      "cluster_id": "430045",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Syndra19",
+      "tier": "D",
+      "avg_placement": 5.8957
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "items": [
+        "正义之手",
+        "斯特拉克的挑战护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.8377,
+      "count": 7947,
+      "priority_scores": {
+        "正义之手": 100,
+        "斯特拉克的挑战护手": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430009",
+      "comp_name": "DA_OceanSong19, DA_Zac19, DA_Graves19",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.913,
+      "count": 322,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430034",
+      "comp_name": "DA_Juggernaut19, DA_Zac19",
+      "items": [
+        "正义之手",
+        "主宰纹章",
+        "迅击鼓手纹章"
+      ],
+      "avg_placement": 2.7273,
+      "count": 22,
+      "priority_scores": {
+        "正义之手": 100,
+        "主宰纹章": 85,
+        "迅击鼓手纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430033",
+      "comp_name": "DA_Renegade19, DA_Graves19",
+      "items": [
+        "正义之手",
+        "斯特拉克的挑战护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.2776,
+      "count": 335,
+      "priority_scores": {
+        "正义之手": 100,
+        "斯特拉克的挑战护手": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "cluster_id": "430029",
+      "comp_name": "DA_OceanSong19, DA_Graves19",
+      "items": [
+        "死亡之刃",
+        "最后的轻语",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.5263,
+      "count": 19,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "最后的轻语": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    }
+  ]
+}

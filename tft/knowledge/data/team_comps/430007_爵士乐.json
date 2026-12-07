@@ -1,0 +1,534 @@
+{
+  "cluster_id": "430007",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "布隆",
+    "加里奥",
+    "金克丝",
+    "卢锡安",
+    "梅尔",
+    "希瓦娜",
+    "史密奇",
+    "悠米"
+  ],
+  "traits": [
+    "法师 (1)",
+    "安可 (1)",
+    "主唱 (1)",
+    "音乐制作人 (1)",
+    "大触打击乐 (1)",
+    "离子火花 (1)",
+    "爵士乐 (2)",
+    "主宰 (1)",
+    "R&B (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+  "display_names": [
+    {
+      "name": "爵士乐",
+      "type": "trait",
+      "score": 1.5569203810440055
+    },
+    {
+      "name": "金克丝",
+      "type": "unit",
+      "score": 4.322886691806179
+    }
+  ],
+  "count": 117622,
+  "avg_placement": 4.4351,
+  "top4_rate": 0.5152,
+  "win_rate": 0.0981,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "金克丝",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.5154,
+      "count": 1459,
+      "score": 0.4907,
+      "place_change": -0.92,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.0594,
+      "count": 9114,
+      "score": 0.4014,
+      "place_change": -0.376,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "悠米",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.5871,
+      "count": 993,
+      "score": 0.1871,
+      "place_change": -0.849,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "莫雷洛秘典",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.5463,
+      "count": 1816,
+      "score": 0.1601,
+      "place_change": -0.889,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 111989,
+      "avg": 4.3538,
+      "pcnt": 0.96196
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 106475,
+      "avg": 4.3795,
+      "pcnt": 0.9146
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 95535,
+      "avg": 4.3536,
+      "pcnt": 0.82063
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 66285,
+      "avg": 4.2778,
+      "pcnt": 0.56938
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 50263,
+      "avg": 4.2718,
+      "pcnt": 0.43175
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 45112,
+      "avg": 4.1327,
+      "pcnt": 0.3875
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 40935,
+      "avg": 4.1956,
+      "pcnt": 0.35162
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 38175,
+      "avg": 4.0991,
+      "pcnt": 0.32792
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 32422,
+      "avg": 3.9108,
+      "pcnt": 0.2785
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 18276,
+      "avg": 4.0843,
+      "pcnt": 0.15699
+    },
+    "舞者纹章": {
+      "itemNames": "DA_Mosher19_Emblem",
+      "count": 9621,
+      "avg": 3.168,
+      "pcnt": 0.08264
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 1003,
+      "avg": 4.6919,
+      "pick_rate": 0.12064
+    },
+    {
+      "day": "2026-12-03",
+      "count": 9033,
+      "avg": 4.5611,
+      "pick_rate": 0.098193
+    },
+    {
+      "day": "2026-12-04",
+      "count": 24065,
+      "avg": 4.4922,
+      "pick_rate": 0.080304
+    },
+    {
+      "day": "2026-12-05",
+      "count": 37667,
+      "avg": 4.4314,
+      "pick_rate": 0.069379
+    },
+    {
+      "day": "2026-12-06",
+      "count": 50294,
+      "avg": 4.4138,
+      "pick_rate": 0.061714
+    },
+    {
+      "day": "2026-12-07",
+      "count": 7233,
+      "avg": 4.4343,
+      "pick_rate": 0.055724
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.015,
+  "tags": [
+    "hybrid_items",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430007",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "史密奇",
+          "champion_id": "DA_Smeech19",
+          "cost": 7,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "安妮",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "安妮 收到后排，紧贴 希瓦娜 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "舞者纹章"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

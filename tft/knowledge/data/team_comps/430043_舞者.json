@@ -1,0 +1,572 @@
+{
+  "cluster_id": "430043",
+  "tft_set": "TFTSet19",
+  "units": [
+    "贝蕾亚",
+    "奎桑提",
+    "卡特琳娜",
+    "凯隐",
+    "内瑟斯",
+    "佛耶戈",
+    "亚索",
+    "永恩",
+    "盖伦",
+    "厄斐琉斯"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "心之钢 (2)",
+    "舞者 (3)",
+    "古典乐 (1)"
+  ],
+  "stars": [
+    "卡特琳娜"
+  ],
+  "name_string": "DA_Mosher19, DA_Yone19",
+  "display_names": [
+    {
+      "name": "舞者",
+      "type": "trait",
+      "score": 2.2290748898678414
+    },
+    {
+      "name": "永恩",
+      "type": "unit",
+      "score": 3.8976618095560824
+    }
+  ],
+  "count": 2994,
+  "avg_placement": 4.9589,
+  "top4_rate": 0.4305,
+  "win_rate": 0.0471,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "永恩",
+      "items": [
+        "饮血剑",
+        "巨人杀手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3.2,
+      "count": 15,
+      "score": 0.8394,
+      "place_change": -1.758,
+      "priority_scores": {
+        "饮血剑": 100,
+        "巨人杀手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "亚索",
+      "items": [
+        "无尽之刃",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3.3,
+      "count": 10,
+      "score": 0.5541,
+      "place_change": -1.658,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "盖伦",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.3529,
+      "count": 17,
+      "score": 0.2516,
+      "place_change": -1.605,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "厄斐琉斯",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.5556,
+      "count": 18,
+      "score": 0.1463,
+      "place_change": -1.402,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "舞者纹章": 72
+      }
+    }
+  ],
+  "build_items": {
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 1862,
+      "avg": 4.5768,
+      "pcnt": 0.63097
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 1754,
+      "avg": 4.7987,
+      "pcnt": 0.59437
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 1656,
+      "avg": 4.6153,
+      "pcnt": 0.56117
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 1604,
+      "avg": 4.7276,
+      "pcnt": 0.54354
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 1433,
+      "avg": 4.85,
+      "pcnt": 0.4856
+    },
+    "舞者纹章": {
+      "itemNames": "DA_Mosher19_Emblem",
+      "count": 1233,
+      "avg": 4.8143,
+      "pcnt": 0.41782
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 1172,
+      "avg": 4.9923,
+      "pcnt": 0.39715
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 919,
+      "avg": 4.8096,
+      "pcnt": 0.31142
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 834,
+      "avg": 4.6523,
+      "pcnt": 0.28262
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 673,
+      "avg": 4.4993,
+      "pcnt": 0.22806
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 315,
+      "avg": 4.5397,
+      "pcnt": 0.10674
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 12,
+      "avg": 3.6667,
+      "pick_rate": 0.001443
+    },
+    {
+      "day": "2026-12-03",
+      "count": 239,
+      "avg": 4.8912,
+      "pick_rate": 0.002598
+    },
+    {
+      "day": "2026-12-04",
+      "count": 587,
+      "avg": 5.0017,
+      "pick_rate": 0.001959
+    },
+    {
+      "day": "2026-12-05",
+      "count": 915,
+      "avg": 5.0011,
+      "pick_rate": 0.001685
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1315,
+      "avg": 4.9072,
+      "pick_rate": 0.001614
+    },
+    {
+      "day": "2026-12-07",
+      "count": 202,
+      "avg": 4.9257,
+      "pick_rate": 0.001556
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.152,
+  "tags": [
+    "hybrid_items",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430043",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "贝蕾亚",
+          "champion_id": "DA_Briar19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "巨人杀手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_Aphelios19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "海妖之怒",
+            "舞者纹章"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 厄斐琉斯 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "贝蕾亚",
+          "champion_id": "DA_Briar19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "贝蕾亚",
+          "champion_id": "DA_Briar19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佛耶戈",
+          "champion_id": "DA_Viego19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "巨人杀手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "盖伦",
+          "champion_id": "DA_Garen19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

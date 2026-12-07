@@ -1,0 +1,514 @@
+{
+  "cluster_id": "430052",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿卡丽",
+    "阿木木",
+    "艾克",
+    "凯南",
+    "赛娜",
+    "霞",
+    "亚索",
+    "永恩"
+  ],
+  "traits": [
+    "说唱女王 (1)",
+    "EMO (1)",
+    "心之钢 (1)",
+    "音乐制作人 (1)",
+    "舞者 (1)",
+    "真实伤害 (2)"
+  ],
+  "stars": [
+    "赛娜",
+    "艾克",
+    "阿木木",
+    "布隆",
+    "古拉加斯",
+    "伊芙琳",
+    "提伯斯",
+    "德莱文"
+  ],
+  "name_string": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+  "display_names": [
+    {
+      "name": "真实伤害",
+      "type": "trait",
+      "score": 2.1471752776436506
+    },
+    {
+      "name": "赛娜",
+      "type": "unit",
+      "score": 3.962288749396427
+    }
+  ],
+  "count": 10781,
+  "avg_placement": 5.2583,
+  "top4_rate": 0.3582,
+  "win_rate": 0.0821,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "赛娜",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.5391,
+      "count": 729,
+      "score": 0.6925,
+      "place_change": -0.736,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "艾克",
+      "items": [
+        "薄暮法袍",
+        "日炎斗篷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.3333,
+      "count": 27,
+      "score": 0.3854,
+      "place_change": -1.942,
+      "priority_scores": {
+        "薄暮法袍": 100,
+        "日炎斗篷": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "夜之锋刃",
+        "莫雷洛秘典",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 2.6667,
+      "count": 21,
+      "score": 0.2997,
+      "place_change": -2.608,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "莫雷洛秘典": 85,
+        "灭世者的死亡之帽": 72
+      }
+    },
+    {
+      "unit": "亚索",
+      "items": [
+        "正义之手",
+        "无尽之刃",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.7447,
+      "count": 47,
+      "score": 0.235,
+      "place_change": -1.53,
+      "priority_scores": {
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "斯特拉克的挑战护手": 72
+      }
+    }
+  ],
+  "build_items": {
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 9137,
+      "avg": 5.0313,
+      "pcnt": 0.88238
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 7787,
+      "avg": 4.9355,
+      "pcnt": 0.752
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 4579,
+      "avg": 5.0437,
+      "pcnt": 0.4422
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 3718,
+      "avg": 4.6229,
+      "pcnt": 0.35905
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 3188,
+      "avg": 4.6038,
+      "pcnt": 0.30787
+    },
+    "薄暮法袍": {
+      "itemNames": "DA_Evenshroud",
+      "count": 2548,
+      "avg": 4.6028,
+      "pcnt": 0.24606
+    },
+    "日炎斗篷": {
+      "itemNames": "DA_SunfireCape",
+      "count": 2318,
+      "avg": 4.8533,
+      "pcnt": 0.22385
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 2143,
+      "avg": 4.6598,
+      "pcnt": 0.20695
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 1768,
+      "avg": 4.7868,
+      "pcnt": 0.17074
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 1153,
+      "avg": 4.6132,
+      "pcnt": 0.11135
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 28,
+      "avg": 5.1429,
+      "pick_rate": 0.003368
+    },
+    {
+      "day": "2026-12-03",
+      "count": 316,
+      "avg": 5.5443,
+      "pick_rate": 0.003435
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1039,
+      "avg": 5.41,
+      "pick_rate": 0.003467
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2249,
+      "avg": 5.4984,
+      "pick_rate": 0.004142
+    },
+    {
+      "day": "2026-12-06",
+      "count": 5795,
+      "avg": 5.2069,
+      "pick_rate": 0.007111
+    },
+    {
+      "day": "2026-12-07",
+      "count": 1379,
+      "avg": 5.0877,
+      "pick_rate": 0.010624
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": -0.082,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430052",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "莫雷洛秘典",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "日炎斗篷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "艾克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "艾克 收到后排，紧贴 赛娜 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "日炎斗篷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "日炎斗篷",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "霞",
+          "champion_id": "DA_Xayah19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "无尽之刃",
+            "斯特拉克的挑战护手"
+          ]
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

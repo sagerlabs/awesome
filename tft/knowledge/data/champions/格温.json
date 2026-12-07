@@ -1,0 +1,79 @@
+{
+  "name": "格温",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "tier": "D",
+      "avg_placement": 5.9766
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "items": [
+        "珠光护手",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.7222,
+      "count": 18,
+      "priority_scores": {
+        "珠光护手": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "items": [
+        "正义之手",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.3846,
+      "count": 91,
+      "priority_scores": {
+        "正义之手": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "items": [
+        "饮血剑",
+        "红霸符",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.3684,
+      "count": 19,
+      "priority_scores": {
+        "饮血剑": 100,
+        "红霸符": 85,
+        "虚空之杖": 72
+      }
+    }
+  ]
+}

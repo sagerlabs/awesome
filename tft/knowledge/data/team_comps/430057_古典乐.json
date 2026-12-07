@@ -1,0 +1,520 @@
+{
+  "cluster_id": "430057",
+  "tft_set": "TFTSet19",
+  "units": [
+    "烬",
+    "内瑟斯",
+    "烈娜塔·戈拉斯克",
+    "莎弥拉",
+    "斯维因",
+    "锤石",
+    "弗拉基米尔",
+    "悠米"
+  ],
+  "traits": [
+    "法师 (1)",
+    "安可 (1)",
+    "主唱 (1)",
+    "古典乐 (3)"
+  ],
+  "stars": [
+    "萨勒芬妮"
+  ],
+  "name_string": "DA_Virtuosos19, DA_Thresh19",
+  "display_names": [
+    {
+      "name": "古典乐",
+      "type": "trait",
+      "score": 2.091462411580852
+    },
+    {
+      "name": "锤石",
+      "type": "unit",
+      "score": 3.448593518670834
+    },
+    {
+      "name": "烬",
+      "type": "unit",
+      "score": 2.087267642704392
+    }
+  ],
+  "count": 6174,
+  "avg_placement": 5.815,
+  "top4_rate": 0.2698,
+  "win_rate": 0.0556,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "锤石",
+      "items": [
+        "巨龙之爪",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 4,
+      "count": 13,
+      "score": 0.5442,
+      "place_change": -1.819,
+      "priority_scores": {
+        "巨龙之爪": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    },
+    {
+      "unit": "烬",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.88,
+      "count": 125,
+      "score": 0.2892,
+      "place_change": -0.939,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "unit": "弗拉基米尔",
+      "items": [
+        "珠光护手",
+        "莫雷洛秘典",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.0952,
+      "count": 21,
+      "score": 0.2215,
+      "place_change": -1.724,
+      "priority_scores": {
+        "珠光护手": 100,
+        "莫雷洛秘典": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "烈娜塔·戈拉斯克",
+      "items": [
+        "大天使之杖",
+        "蓝霸符",
+        "海克斯科技枪刃"
+      ],
+      "avg_placement": 4.1667,
+      "count": 24,
+      "score": 0.0909,
+      "place_change": -1.653,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "蓝霸符": 85,
+        "海克斯科技枪刃": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 5358,
+      "avg": 5.5872,
+      "pcnt": 0.88139
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 3150,
+      "avg": 5.9359,
+      "pcnt": 0.51818
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 2145,
+      "avg": 5.9007,
+      "pcnt": 0.35285
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 2072,
+      "avg": 5.2119,
+      "pcnt": 0.34085
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 2006,
+      "avg": 5.3819,
+      "pcnt": 0.32999
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 1802,
+      "avg": 5.5616,
+      "pcnt": 0.29643
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 1613,
+      "avg": 5.5493,
+      "pcnt": 0.26534
+    },
+    "蓝霸符": {
+      "itemNames": "DA_BlueBuff",
+      "count": 1528,
+      "avg": 5.356,
+      "pcnt": 0.25136
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 1027,
+      "avg": 5.0643,
+      "pcnt": 0.16894
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 1016,
+      "avg": 4.9665,
+      "pcnt": 0.16713
+    },
+    "海克斯科技枪刃": {
+      "itemNames": "DA_HextechGunblade",
+      "count": 937,
+      "avg": 4.9968,
+      "pcnt": 0.15414
+    },
+    "巨龙之爪": {
+      "itemNames": "DA_DragonsClaw",
+      "count": 779,
+      "avg": 5.4005,
+      "pcnt": 0.12815
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 28,
+      "avg": 5.0714,
+      "pick_rate": 0.003368
+    },
+    {
+      "day": "2026-12-03",
+      "count": 281,
+      "avg": 5.8826,
+      "pick_rate": 0.003055
+    },
+    {
+      "day": "2026-12-04",
+      "count": 953,
+      "avg": 5.7996,
+      "pick_rate": 0.00318
+    },
+    {
+      "day": "2026-12-05",
+      "count": 1805,
+      "avg": 5.8,
+      "pick_rate": 0.003325
+    },
+    {
+      "day": "2026-12-06",
+      "count": 2958,
+      "avg": 5.8093,
+      "pick_rate": 0.00363
+    },
+    {
+      "day": "2026-12-07",
+      "count": 461,
+      "avg": 5.9783,
+      "pick_rate": 0.003552
+    }
+  ],
+  "levelling": "Fast 9",
+  "difficulty": -0.183,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "430057",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "蓝霸符",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "锤石",
+          "champion_id": "DA_Thresh19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨龙之爪",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "弗拉基米尔",
+          "champion_id": "DA_Vladimir19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "莫雷洛秘典",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "内瑟斯",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "内瑟斯 收到后排，紧贴 烬 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "蓝霸符",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "champion_id": "DA_RenataGlasc19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "蓝霸符",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "锤石",
+          "champion_id": "DA_Thresh19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨龙之爪",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

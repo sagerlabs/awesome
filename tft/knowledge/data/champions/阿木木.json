@@ -2,265 +2,110 @@
   "name": "阿木木",
   "appear_in_comps": [
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "tier": "S",
-      "avg_placement": 4.1832
-    },
-    {
-      "cluster_id": "426001",
-      "comp_name": "DA_18_Rapidfire, DA_18_Aphelios",
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
       "tier": "A",
-      "avg_placement": 4.2678
+      "avg_placement": 4.4059
     },
     {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "tier": "A",
-      "avg_placement": 4.3168
+      "avg_placement": 4.5004
     },
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
-      "tier": "A",
-      "avg_placement": 4.3911
-    },
-    {
-      "cluster_id": "426030",
-      "comp_name": "DA_Juggernaut18, DA_Amumu18",
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
       "tier": "B",
-      "avg_placement": 4.5203
+      "avg_placement": 4.5568
     },
     {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
-      "tier": "B",
-      "avg_placement": 4.5472
-    },
-    {
-      "cluster_id": "426028",
-      "comp_name": "DA_18_Executioner, DA_18_Malphite",
-      "tier": "B",
-      "avg_placement": 4.5576
-    },
-    {
-      "cluster_id": "426015",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_Nidalee18_AP",
-      "tier": "B",
-      "avg_placement": 4.5807
-    },
-    {
-      "cluster_id": "426040",
-      "comp_name": "DA_Juggernaut18, DA_18_Sivir",
-      "tier": "B",
-      "avg_placement": 4.6236
-    },
-    {
-      "cluster_id": "426032",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_18_Sejuani",
-      "tier": "B",
-      "avg_placement": 4.6383
-    },
-    {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "tier": "B",
-      "avg_placement": 4.731
-    },
-    {
-      "cluster_id": "426045",
-      "comp_name": "DA_Juggernaut18, DA_Nidalee18_AP",
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
       "tier": "C",
-      "avg_placement": 4.911
+      "avg_placement": 4.8136
     },
     {
-      "cluster_id": "426039",
-      "comp_name": "DA_Juggernaut18, DA_18_Caitlyn",
-      "tier": "C",
-      "avg_placement": 4.9795
-    },
-    {
-      "cluster_id": "426043",
-      "comp_name": "DA_Juggernaut18, DA_18_Azir",
-      "tier": "C",
-      "avg_placement": 4.987
-    },
-    {
-      "cluster_id": "426050",
-      "comp_name": "DA_18_Executioner, DA_18_Soraka",
-      "tier": "C",
-      "avg_placement": 5.0042
-    },
-    {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
       "tier": "D",
-      "avg_placement": 5.2417
+      "avg_placement": 5.2583
     },
     {
-      "cluster_id": "426058",
-      "comp_name": "DA_18_Fae, DA_18_Xayah",
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
       "tier": "D",
-      "avg_placement": 5.8032
+      "avg_placement": 5.5874
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "tier": "D",
+      "avg_placement": 5.5874
     }
   ],
   "builds": [
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
       "items": [
-        "石像鬼石板甲",
-        "振奋盔甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.7403,
-      "count": 5059,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "振奋盔甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426001",
-      "comp_name": "DA_18_Rapidfire, DA_18_Aphelios",
-      "items": [
-        "重装战士纹章",
+        "冕卫",
         "石像鬼石板甲",
         "振奋盔甲"
       ],
-      "avg_placement": 3.2683,
-      "count": 82,
+      "avg_placement": 4.0012,
+      "count": 2607,
       "priority_scores": {
-        "重装战士纹章": 100,
+        "冕卫": 100,
         "石像鬼石板甲": 85,
         "振奋盔甲": 72
       }
     },
     {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
-      "items": [
-        "石像鬼石板甲",
-        "坚定之心",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.875,
-      "count": 88,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "坚定之心": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426015",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_Nidalee18_AP",
-      "items": [
-        "石像鬼石板甲",
-        "日炎斗篷",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 4.0252,
-      "count": 437,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "日炎斗篷": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426040",
-      "comp_name": "DA_Juggernaut18, DA_18_Sivir",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "items": [
         "石像鬼石板甲",
         "振奋盔甲",
-        "狂徒铠甲"
+        "天才纹章"
       ],
-      "avg_placement": 4.3774,
-      "count": 1166,
+      "avg_placement": 3.2562,
+      "count": 1885,
       "priority_scores": {
         "石像鬼石板甲": 100,
         "振奋盔甲": 85,
-        "狂徒铠甲": 72
+        "天才纹章": 72
       }
     },
     {
-      "cluster_id": "426032",
-      "comp_name": "DA_Juggernaut18, DA_18_Zyra, DA_18_Sejuani",
-      "items": [
-        "石像鬼石板甲",
-        "振奋盔甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 4.3539,
-      "count": 1619,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "振奋盔甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426045",
-      "comp_name": "DA_Juggernaut18, DA_Nidalee18_AP",
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
       "items": [
         "冕卫",
-        "巨龙之爪",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.0833,
-      "count": 12,
-      "priority_scores": {
-        "冕卫": 100,
-        "巨龙之爪": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426043",
-      "comp_name": "DA_Juggernaut18, DA_18_Azir",
-      "items": [
         "石像鬼石板甲",
-        "石像鬼石板甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 4.6136,
-      "count": 176,
-      "priority_scores": {
-        "石像鬼石板甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426050",
-      "comp_name": "DA_18_Executioner, DA_18_Soraka",
-      "items": [
-        "石像鬼石板甲",
-        "圣盾使的誓约",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.8,
-      "count": 15,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "圣盾使的誓约": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426055",
-      "comp_name": "DA_18_Inferno, DA_Amumu18",
-      "items": [
-        "石像鬼石板甲",
-        "圣盾使的誓约",
         "振奋盔甲"
       ],
-      "avg_placement": 4.1852,
-      "count": 27,
+      "avg_placement": 3.6541,
+      "count": 185,
       "priority_scores": {
-        "石像鬼石板甲": 100,
-        "圣盾使的誓约": 85,
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.0923,
+      "count": 639,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
         "振奋盔甲": 72
       }
     }

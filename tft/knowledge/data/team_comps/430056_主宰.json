@@ -1,0 +1,351 @@
+{
+  "cluster_id": "430056",
+  "tft_set": "TFTSet19",
+  "units": [
+    "蒙多医生",
+    "贾克斯",
+    "蕾欧娜",
+    "厄运小姐",
+    "芮尔",
+    "崔斯特",
+    "蔚",
+    "约里克",
+    "泽丽"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "唱片大亨 (1)",
+    "电子舞曲 (1)",
+    "主宰 (1)",
+    "经纪人 (1)",
+    "8比特音乐 (1)",
+    "节奏大师 (1)",
+    "R&B (1)",
+    "迅击鼓手 (1)",
+    "探戈 (1)",
+    "哥特 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_Juggernaut19, DA_Yorick19",
+  "display_names": [
+    {
+      "name": "主宰",
+      "type": "trait",
+      "score": 1.2179802955665024
+    },
+    {
+      "name": "约里克",
+      "type": "unit",
+      "score": 3.9310344827586206
+    }
+  ],
+  "count": 2480,
+  "avg_placement": 5.7198,
+  "top4_rate": 0.2774,
+  "win_rate": 0.0617,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "约里克",
+      "items": [
+        "石像鬼石板甲",
+        "狂徒铠甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.9565,
+      "count": 23,
+      "score": 0.4835,
+      "place_change": -0.765,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "泽丽",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.8421,
+      "count": 19,
+      "score": 0.1752,
+      "place_change": -0.88,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "厄运小姐",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.1333,
+      "count": 15,
+      "score": 0.1286,
+      "place_change": -1.588,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "蔚",
+      "items": [
+        "饮血剑",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3.9231,
+      "count": 13,
+      "score": 0.112,
+      "place_change": -1.799,
+      "priority_scores": {
+        "饮血剑": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 2003,
+      "avg": 5.7459,
+      "pcnt": 0.82225
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 1207,
+      "avg": 5.8824,
+      "pcnt": 0.49548
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 1162,
+      "avg": 5.8382,
+      "pcnt": 0.47701
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 1048,
+      "avg": 5.4313,
+      "pcnt": 0.43021
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 458,
+      "avg": 5.1288,
+      "pcnt": 0.18801
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 415,
+      "avg": 5.0578,
+      "pcnt": 0.17036
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 332,
+      "avg": 5.503,
+      "pcnt": 0.13629
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 331,
+      "avg": 5.139,
+      "pcnt": 0.13588
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 16,
+      "avg": 5.4375,
+      "pick_rate": 0.001924
+    },
+    {
+      "day": "2026-12-03",
+      "count": 127,
+      "avg": 5.3543,
+      "pick_rate": 0.001381
+    },
+    {
+      "day": "2026-12-04",
+      "count": 419,
+      "avg": 5.5823,
+      "pick_rate": 0.001398
+    },
+    {
+      "day": "2026-12-05",
+      "count": 764,
+      "avg": 5.7042,
+      "pick_rate": 0.001407
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1134,
+      "avg": 5.7743,
+      "pick_rate": 0.001391
+    },
+    {
+      "day": "2026-12-07",
+      "count": 168,
+      "avg": 5.881,
+      "pick_rate": 0.001294
+    }
+  ],
+  "levelling": "Fast 9",
+  "difficulty": -0.094,
+  "tags": [
+    "hybrid_items",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "430056",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "厄运小姐",
+          "champion_id": "DA_MissFortune19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "芮尔",
+          "champion_id": "DA_Rell19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "崔斯特",
+          "champion_id": "DA_TwistedFate19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蔚",
+          "champion_id": "DA_Vi19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "狂徒铠甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "泽丽",
+          "champion_id": "DA_Zeri19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "贾克斯",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "贾克斯 收到后排，紧贴 约里克 挡切入的刺客"
+      }
+    ]
+  },
+  "position_source": "derived"
+}

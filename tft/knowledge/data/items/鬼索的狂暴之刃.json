@@ -2,76 +2,60 @@
   "name": "鬼索的狂暴之刃",
   "priority_list": [
     {
-      "cluster_id": "426003",
-      "comp_name": "DA_18_Sprykin, DA_18_Azir",
-      "comp_tier": "S",
-      "comp_avg": 4.1276,
-      "carry": "阿兹尔",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
+      "cluster_id": "430008",
+      "comp_name": "DA_Pentakill19, DA_Kayle19, DA_Mel19",
       "comp_tier": "A",
-      "comp_avg": 4.3168,
+      "comp_avg": 4.274,
       "carry": "凯尔",
       "priority_score": 100
     },
     {
-      "cluster_id": "426017",
-      "comp_name": "DA_18_Vanguard, DA_18_Aphelios",
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
       "comp_tier": "A",
-      "comp_avg": 4.5099,
-      "carry": "深红锋喙鸟",
+      "comp_avg": 4.2882,
+      "carry": "吉格斯",
       "priority_score": 100
     },
     {
-      "cluster_id": "426000",
-      "comp_name": "DA_18_Defender, DA_18_Rengar",
-      "comp_tier": "S",
-      "comp_avg": 4.0991,
-      "carry": "雷恩加尔",
-      "priority_score": 85
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "comp_tier": "A",
+      "comp_avg": 4.3217,
+      "carry": "薇恩",
+      "priority_score": 100
     },
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "comp_tier": "S",
-      "comp_avg": 4.1832,
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "comp_tier": "A",
+      "comp_avg": 4.3446,
+      "carry": "薇恩",
+      "priority_score": 100
+    },
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "comp_tier": "A",
+      "comp_avg": 4.3688,
       "carry": "厄斐琉斯",
-      "priority_score": 85
+      "priority_score": 100
     },
     {
-      "cluster_id": "426037",
-      "comp_name": "DA_18_Slayer, DA_Brambleback18",
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
       "comp_tier": "A",
-      "comp_avg": 4.3419,
-      "carry": "伊莉丝",
-      "priority_score": 85
+      "comp_avg": 4.4351,
+      "carry": "金克丝",
+      "priority_score": 100
     },
     {
-      "cluster_id": "426011",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_Draven18",
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
       "comp_tier": "A",
-      "comp_avg": 4.3911,
-      "carry": "德莱文",
+      "comp_avg": 4.3446,
+      "carry": "崔斯特",
       "priority_score": 85
-    },
-    {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
-      "comp_tier": "A",
-      "comp_avg": 4.4939,
-      "carry": "雷恩加尔",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
-      "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "易",
-      "priority_score": 72
     }
   ]
 }

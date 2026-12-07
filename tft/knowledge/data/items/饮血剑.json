@@ -2,20 +2,20 @@
   "name": "饮血剑",
   "priority_list": [
     {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
       "comp_tier": "A",
-      "comp_avg": 4.5055,
-      "carry": "纳尔",
+      "comp_avg": 4.4059,
+      "carry": "亚索",
       "priority_score": 100
     },
     {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "奈德丽",
-      "priority_score": 100
+      "comp_avg": 4.3481,
+      "carry": "莉莉娅",
+      "priority_score": 85
     }
   ]
 }

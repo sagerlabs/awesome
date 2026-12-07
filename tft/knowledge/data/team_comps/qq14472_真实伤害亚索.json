@@ -1,0 +1,488 @@
+{
+  "cluster_id": "qq14472",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14472/detail",
+  "difficulty_label": "趣味娱乐",
+  "units": [
+    "蕾欧娜",
+    "艾克",
+    "凯南",
+    "永恩",
+    "亚索",
+    "蒙多医生",
+    "阿卡丽",
+    "赛娜",
+    "厄运小姐"
+  ],
+  "traits": [
+    "说唱女王 (1)",
+    "8比特音乐 (1)",
+    "唱片大亨 (1)",
+    "真实伤害 (5)",
+    "音乐制作人 (2)",
+    "护卫 (2)",
+    "经纪人 (2)",
+    "舞者 (2)",
+    "心之钢 (1)"
+  ],
+  "stars": [
+    "亚索"
+  ],
+  "name_string": "DA_Leona19, DA_Ekko19, DA_Kennen19, DA_Yone19, DA_Yasuo19, DA_DrMundo19, DA_Akali_TrueDamage19, DA_Senna19, DA_MissFortune19",
+  "display_names": [
+    {
+      "name": "真实伤害亚索",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "亚索",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "无尽之刃"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 90,
+        "无尽之刃": 80
+      }
+    },
+    {
+      "unit": "蒙多医生",
+      "items": [
+        "振奋盔甲",
+        "石像鬼石板甲",
+        "薄暮法袍"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "石像鬼石板甲": 90,
+        "薄暮法袍": 80
+      }
+    },
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "夜之锋刃",
+        "珠光护手",
+        "红霸符"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "珠光护手": 90,
+        "红霸符": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14472",
+    "name": "真实伤害亚索",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "无尽之刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "振奋盔甲",
+            "石像鬼石板甲",
+            "薄暮法袍"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_Akali_TrueDamage19",
+          "row": 1,
+          "col": 6,
+          "star": 1,
+          "cost": 0,
+          "items": [
+            "夜之锋刃",
+            "珠光护手",
+            "红霸符"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "厄运小姐",
+          "champion_id": "DA_MissFortune19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "说唱女王",
+          "count": 1,
+          "id": "DA_Akali_TrueDamage19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "8比特音乐",
+          "count": 1,
+          "id": "DA_MissFortune19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "唱片大亨",
+          "count": 1,
+          "id": "DA_DrMundo19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "真实伤害",
+          "count": 5,
+          "id": "DA_TrueDamage19",
+          "tier": "gold"
+        },
+        {
+          "name": "音乐制作人",
+          "count": 2,
+          "id": "DA_Hitmaker19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "经纪人",
+          "count": 2,
+          "id": "DA_Manager19",
+          "tier": "bronze"
+        },
+        {
+          "name": "舞者",
+          "count": 2,
+          "id": "DA_Mosher19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "左右互换从薄弱侧快速切入即可，尽可能不要怼主坦"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "3",
+      "units": [
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奇亚娜",
+          "champion_id": "DA_Qiyana19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "真实伤害",
+          "count": 3,
+          "id": "DA_TrueDamage19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "开局3真伤玩，走10连败以上，开500层，亚索开的早5真伤可以11连败600层，前期都是B面连败路线，尽快凑星级解锁亚索开5真伤，然后10连败以上转A面打连胜，很胡前期质量的少数情况能够前期走A面纯连胜，适合少量天胡娱乐情况。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "亚索",
+          "champion_id": "DA_Yasuo19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_Akali_TrueDamage19",
+          "row": 1,
+          "col": 6,
+          "star": 1,
+          "cost": 0,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "说唱女王",
+          "count": 1,
+          "id": "DA_Akali_TrueDamage19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "真实伤害",
+          "count": 5,
+          "id": "DA_TrueDamage19",
+          "tier": "gold"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "舞者",
+          "count": 2,
+          "id": "DA_Mosher19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "正常一路连败到4-1，然后搜两星亚索蕾欧娜，和整体两星，赢1-2波收菜500，存钱上9转3-5真伤九五。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "蕾欧娜",
+        "row": 3,
+        "col": 5,
+        "from_row": 0,
+        "from_col": 0,
+        "note": "蕾欧娜 收到后排，紧贴 亚索 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】开局3真伤玩，走10连败以上，开500层，亚索开的早5真伤可以11连败600层，前期都是B面连败路线，尽快凑星级解锁亚索开5真伤，然后10连败以上转A面打连胜，很胡前期质量的少数情况能够前期走A面纯连胜，适合少量天胡娱乐情况。\n【D牌节奏】正常一路连败到4-1，然后搜两星亚索蕾欧娜，和整体两星，赢1-2波收菜500，存钱上9转3-5真伤九五。\n【装备思路】优先保证亚索的夜刃和暴力装备，然后做减抗减疗和防御装\n【站位思路】左右互换从薄弱侧快速切入即可，尽可能不要怼主坦\n【强化符文】本质上是84运营阵容，优先保证一个经济类强化"
+}

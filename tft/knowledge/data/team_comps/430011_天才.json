@@ -1,0 +1,533 @@
+{
+  "cluster_id": "430011",
+  "tft_set": "TFTSet19",
+  "units": [
+    "拉露恩",
+    "阿木木",
+    "布隆",
+    "艾克",
+    "拉克丝",
+    "玛尔扎哈",
+    "妮蔻"
+  ],
+  "traits": [
+    "EMO (1)",
+    "心之钢 (1)",
+    "主宰 (1)",
+    "作曲家 (1)",
+    "天才 (4)"
+  ],
+  "stars": [
+    "玛尔扎哈",
+    "阿木木",
+    "艾克",
+    "布隆",
+    "贾克斯",
+    "萨勒芬妮",
+    "赛娜",
+    "伊芙琳"
+  ],
+  "name_string": "DA_Prodigy19, DA_Malzahar19",
+  "display_names": [
+    {
+      "name": "天才",
+      "type": "trait",
+      "score": 3.583941815672972
+    },
+    {
+      "name": "玛尔扎哈",
+      "type": "unit",
+      "score": 4.562654516184672
+    }
+  ],
+  "count": 35375,
+  "avg_placement": 4.5004,
+  "top4_rate": 0.4951,
+  "win_rate": 0.1169,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "玛尔扎哈",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.0478,
+      "count": 3659,
+      "score": 0.6361,
+      "place_change": -0.451,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "阿木木",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "天才纹章"
+      ],
+      "avg_placement": 3.2562,
+      "count": 1885,
+      "score": 0.5909,
+      "place_change": -1.243,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "天才纹章": 72
+      }
+    },
+    {
+      "unit": "拉露恩",
+      "items": [
+        "莫雷洛秘典",
+        "灭世者的死亡之帽",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.2685,
+      "count": 149,
+      "score": 0.2862,
+      "place_change": -1.23,
+      "priority_scores": {
+        "莫雷洛秘典": 100,
+        "灭世者的死亡之帽": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "艾克",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.8811,
+      "count": 143,
+      "score": 0.148,
+      "place_change": -0.618,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 41825,
+      "avg": 4.3965,
+      "pcnt": 1.20235
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 35373,
+      "avg": 4.3328,
+      "pcnt": 1.01687
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 19738,
+      "avg": 4.1856,
+      "pcnt": 0.56741
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 16870,
+      "avg": 4.1814,
+      "pcnt": 0.48497
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 16153,
+      "avg": 4.1531,
+      "pcnt": 0.46435
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 13037,
+      "avg": 4.1431,
+      "pcnt": 0.37478
+    },
+    "天才纹章": {
+      "itemNames": "TFT_Emblem_CHANGEME",
+      "count": 11895,
+      "avg": 3.8632,
+      "pcnt": 0.34195
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 10749,
+      "avg": 4.5104,
+      "pcnt": 0.309
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 10667,
+      "avg": 4.1334,
+      "pcnt": 0.30665
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 7276,
+      "avg": 3.9274,
+      "pcnt": 0.20916
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 160,
+      "avg": 4.5563,
+      "pick_rate": 0.019245
+    },
+    {
+      "day": "2026-12-03",
+      "count": 1946,
+      "avg": 4.4296,
+      "pick_rate": 0.021154
+    },
+    {
+      "day": "2026-12-04",
+      "count": 5944,
+      "avg": 4.4963,
+      "pick_rate": 0.019835
+    },
+    {
+      "day": "2026-12-05",
+      "count": 10757,
+      "avg": 4.5183,
+      "pick_rate": 0.019813
+    },
+    {
+      "day": "2026-12-06",
+      "count": 16066,
+      "avg": 4.4912,
+      "pick_rate": 0.019714
+    },
+    {
+      "day": "2026-12-07",
+      "count": 2642,
+      "avg": 4.4822,
+      "pick_rate": 0.020354
+    }
+  ],
+  "levelling": "lvl 7",
+  "difficulty": -0.141,
+  "tags": [
+    "ap_heavy",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430011",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "灭世者的死亡之帽",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "天才纹章"
+          ]
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "布隆",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "布隆 收到后排，紧贴 玛尔扎哈 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "天才纹章"
+          ]
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "莫雷洛秘典",
+            "灭世者的死亡之帽",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "天才纹章"
+          ]
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "玛尔扎哈",
+          "champion_id": "DA_Malzahar19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "灭世者的死亡之帽",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

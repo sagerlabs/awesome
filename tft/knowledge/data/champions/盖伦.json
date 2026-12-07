@@ -1,0 +1,89 @@
+{
+  "name": "盖伦",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "tier": "A",
+      "avg_placement": 4.2605
+    },
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "tier": "A",
+      "avg_placement": 4.2882
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "tier": "A",
+      "avg_placement": 4.4949
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "tier": "B",
+      "avg_placement": 4.6024
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430041",
+      "comp_name": "DA_Olaf19_HeroAugment, DA_Pentakill19",
+      "tier": "C",
+      "avg_placement": 5.0869
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "items": [
+        "石像鬼石板甲",
+        "斯特拉克的挑战护手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 3.743,
+      "count": 23148,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "items": [
+        "石像鬼石板甲",
+        "斯特拉克的挑战护手",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 4.0542,
+      "count": 2527,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "斯特拉克的挑战护手": 72
+      }
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.3529,
+      "count": 17,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

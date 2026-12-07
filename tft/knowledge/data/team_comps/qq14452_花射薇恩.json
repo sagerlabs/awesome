@@ -1,0 +1,403 @@
+{
+  "cluster_id": "qq14452",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14452/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "奥拉夫",
+    "布隆",
+    "约里克",
+    "扎克",
+    "纳尔",
+    "派克",
+    "德莱文",
+    "薇恩",
+    "崔斯特"
+  ],
+  "traits": [
+    "探戈 (1)",
+    "花式射手 (4)",
+    "主宰 (4)",
+    "五杀乐队 (3)",
+    "摇滚恶魔 (3)",
+    "酷炫节拍 (2)"
+  ],
+  "stars": [
+    "薇恩"
+  ],
+  "name_string": "DA_Olaf19, DA_Braum19, DA_Yorick19, DA_Zac19, DA_Gnar19, DA_Pyke19, DA_Draven19, DA_Vayne19, DA_TwistedFate19",
+  "display_names": [
+    {
+      "name": "花射薇恩",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "扎克",
+      "items": [
+        "狂徒铠甲",
+        "振奋盔甲",
+        "冕卫"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "狂徒铠甲": 100,
+        "振奋盔甲": 90,
+        "冕卫": 80
+      }
+    },
+    {
+      "unit": "薇恩",
+      "items": [
+        "鬼索的狂暴之刃",
+        "最后的轻语",
+        "海妖之怒"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "最后的轻语": 90,
+        "海妖之怒": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14452",
+    "name": "花射薇恩",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "狂徒铠甲",
+            "振奋盔甲",
+            "冕卫"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "row": 3,
+          "col": 5,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "鬼索的狂暴之刃",
+            "最后的轻语",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "崔斯特",
+          "champion_id": "DA_TwistedFate19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "探戈",
+          "count": 1,
+          "id": "DA_TwistedFate19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "花式射手",
+          "count": 4,
+          "id": "DA_Trickshot19",
+          "tier": "silver"
+        },
+        {
+          "name": "主宰",
+          "count": 4,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "五杀乐队",
+          "count": 3,
+          "id": "DA_Pentakill19",
+          "tier": "bronze"
+        },
+        {
+          "name": "摇滚恶魔",
+          "count": 3,
+          "id": "DA_DemonVision19",
+          "tier": "bronze"
+        },
+        {
+          "name": "酷炫节拍",
+          "count": 2,
+          "id": "DA_Illbeats19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前排一字排开，后排主C在一侧集火。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "3",
+      "units": [
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "羊刀纳尔起手连胜或者经济海克斯玩。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "莎弥拉",
+          "champion_id": "DA_Samira19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "花式射手",
+          "count": 3,
+          "id": "DA_Trickshot19",
+          "tier": "bronze"
+        },
+        {
+          "name": "五杀乐队",
+          "count": 3,
+          "id": "DA_Pentakill19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "7人口解锁派克、vn、扎克。8人口D扎克、vn、约里克两星。前后排两星上9人口找两星卡牌、派克拉升上限。"
+    },
+    "anti_assassin_board": []
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】羊刀纳尔起手连胜或者经济海克斯玩。\n【D牌节奏】7人口解锁派克、vn、扎克。8人口D扎克、vn、约里克两星。前后排两星上9人口找两星卡牌、派克拉升上限。\n【装备思路】优先羊刀。vn和扎克一定要确保三装备。\n【站位思路】前排一字排开，后排主C在一侧集火。\n【强化符文】优先战力海克斯。\n【克制关系】阵容上限靠五费二星，是常规运营阵容，比较怕前中期掉血太多。"
+}

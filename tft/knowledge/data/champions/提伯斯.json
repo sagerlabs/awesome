@@ -1,0 +1,47 @@
+{
+  "name": "提伯斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
+    },
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6773
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "tier": "D",
+      "avg_placement": 5.9766
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430017",
+      "comp_name": "DA_Annie19_HeroAugment",
+      "items": [
+        "棘刺背心",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9677,
+      "count": 31,
+      "priority_scores": {
+        "棘刺背心": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

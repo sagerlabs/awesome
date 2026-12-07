@@ -1,0 +1,520 @@
+{
+  "cluster_id": "430014",
+  "tft_set": "TFTSet19",
+  "units": [
+    "卡蜜尔",
+    "纳尔",
+    "洛克",
+    "奥拉夫",
+    "派克",
+    "斯维因",
+    "韦鲁斯",
+    "薇恩",
+    "约里克"
+  ],
+  "traits": [
+    "摇滚恶魔 (4)",
+    "主宰 (1)",
+    "五杀乐队 (1)",
+    "花式射手 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+  "display_names": [
+    {
+      "name": "摇滚恶魔",
+      "type": "trait",
+      "score": 3.2705568477219864
+    },
+    {
+      "name": "薇恩",
+      "type": "unit",
+      "score": 4.21216992748666
+    }
+  ],
+  "count": 14786,
+  "avg_placement": 4.7265,
+  "top4_rate": 0.4542,
+  "win_rate": 0.0622,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "薇恩",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "迅击鼓手纹章"
+      ],
+      "avg_placement": 3.8881,
+      "count": 143,
+      "score": 0.5098,
+      "place_change": -0.838,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "迅击鼓手纹章": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "石像鬼石板甲",
+        "离子火花",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.5667,
+      "count": 30,
+      "score": 0.4002,
+      "place_change": -1.159,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "离子火花": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "派克",
+      "items": [
+        "夜之锋刃",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.4792,
+      "count": 48,
+      "score": 0.2113,
+      "place_change": -1.247,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "洛克",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "离子火花"
+      ],
+      "avg_placement": 3.8333,
+      "count": 30,
+      "score": 0.1086,
+      "place_change": -0.893,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 85,
+        "离子火花": 72
+      }
+    }
+  ],
+  "build_items": {
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 15562,
+      "avg": 4.6081,
+      "pcnt": 1.06458
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 11135,
+      "avg": 4.6754,
+      "pcnt": 0.76173
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 9278,
+      "avg": 4.5723,
+      "pcnt": 0.6347
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 8576,
+      "avg": 4.6666,
+      "pcnt": 0.58667
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 7134,
+      "avg": 4.6326,
+      "pcnt": 0.48803
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 6273,
+      "avg": 4.4216,
+      "pcnt": 0.42913
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 6170,
+      "avg": 4.5373,
+      "pcnt": 0.42208
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 1849,
+      "avg": 4.2764,
+      "pcnt": 0.12649
+    },
+    "迅击鼓手纹章": {
+      "itemNames": "DA_Swiftstriker19_Emblem",
+      "count": 1034,
+      "avg": 3.9352,
+      "pcnt": 0.07073
+    },
+    "离子火花": {
+      "itemNames": "DA_IonicSpark",
+      "count": 963,
+      "avg": 4.2285,
+      "pcnt": 0.06588
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 164,
+      "avg": 4.7439,
+      "pick_rate": 0.019726
+    },
+    {
+      "day": "2026-12-03",
+      "count": 1218,
+      "avg": 4.72,
+      "pick_rate": 0.01324
+    },
+    {
+      "day": "2026-12-04",
+      "count": 2963,
+      "avg": 4.7364,
+      "pick_rate": 0.009887
+    },
+    {
+      "day": "2026-12-05",
+      "count": 4690,
+      "avg": 4.7601,
+      "pick_rate": 0.008638
+    },
+    {
+      "day": "2026-12-06",
+      "count": 6361,
+      "avg": 4.6796,
+      "pick_rate": 0.007805
+    },
+    {
+      "day": "2026-12-07",
+      "count": 973,
+      "avg": 4.8078,
+      "pick_rate": 0.007496
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.205,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430014",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "卡蜜尔",
+          "champion_id": "DA_Camille19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "离子火花"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "派克",
+          "champion_id": "DA_Pyke19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "无尽之刃",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "韦鲁斯",
+          "champion_id": "DA_Varus19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "海妖之怒",
+            "迅击鼓手纹章"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "离子火花",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 薇恩 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "卡蜜尔",
+          "champion_id": "DA_Camille19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "韦鲁斯",
+          "champion_id": "DA_Varus19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "卡蜜尔",
+          "champion_id": "DA_Camille19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_Gnar19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "洛克",
+          "champion_id": "DA_Locke19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "离子火花"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "韦鲁斯",
+          "champion_id": "DA_Varus19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "薇恩",
+          "champion_id": "DA_Vayne19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "海妖之怒",
+            "迅击鼓手纹章"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "离子火花",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

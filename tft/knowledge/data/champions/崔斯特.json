@@ -1,0 +1,47 @@
+{
+  "name": "崔斯特",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "tier": "C",
+      "avg_placement": 5.0448
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "items": [
+        "大天使之杖",
+        "鬼索的狂暴之刃",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.4381,
+      "count": 105,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "鬼索的狂暴之刃": 85,
+        "虚空之杖": 72
+      }
+    }
+  ]
+}

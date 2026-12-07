@@ -1,0 +1,504 @@
+{
+  "cluster_id": "430062",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "卡尔萨斯",
+    "梅尔",
+    "奥拉夫",
+    "斯维因",
+    "弗拉基米尔",
+    "约里克",
+    "佐伊"
+  ],
+  "traits": [
+    "法师 (3)",
+    "主宰 (1)",
+    "五杀乐队 (1)",
+    "R&B (1)"
+  ],
+  "stars": [
+    "卡尔萨斯",
+    "安妮",
+    "佐伊",
+    "雷克顿",
+    "俄洛伊",
+    "卡蜜尔",
+    "玛尔扎哈"
+  ],
+  "name_string": "DA_Arcanist19, DA_Karthus19",
+  "display_names": [
+    {
+      "name": "法师",
+      "type": "trait",
+      "score": 1.8025387870239775
+    },
+    {
+      "name": "卡尔萨斯",
+      "type": "unit",
+      "score": 3.9033850493653035
+    }
+  ],
+  "count": 2165,
+  "avg_placement": 5.8249,
+  "top4_rate": 0.2503,
+  "win_rate": 0.0259,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "卡尔萨斯",
+      "items": [
+        "巨人杀手",
+        "珠光护手",
+        "朔极之矛"
+      ],
+      "avg_placement": 4.6364,
+      "count": 44,
+      "score": 0.792,
+      "place_change": -1.191,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "珠光护手": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "梅尔",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.9167,
+      "count": 12,
+      "score": 0.2339,
+      "place_change": -1.911,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "安妮",
+      "items": [
+        "石像鬼石板甲",
+        "离子火花",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.6875,
+      "count": 16,
+      "score": 0.2126,
+      "place_change": -1.14,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "离子火花": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "约里克",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.4737,
+      "count": 19,
+      "score": 0.1475,
+      "place_change": -1.354,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 1929,
+      "avg": 5.5982,
+      "pcnt": 0.90691
+    },
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 1697,
+      "avg": 5.5156,
+      "pcnt": 0.79784
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 1073,
+      "avg": 5.3942,
+      "pcnt": 0.50447
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 978,
+      "avg": 5.316,
+      "pcnt": 0.4598
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 978,
+      "avg": 5.4775,
+      "pcnt": 0.4598
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 768,
+      "avg": 5.5833,
+      "pcnt": 0.36107
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 546,
+      "avg": 5.1941,
+      "pcnt": 0.2567
+    },
+    "离子火花": {
+      "itemNames": "DA_IonicSpark",
+      "count": 445,
+      "avg": 5.0966,
+      "pcnt": 0.20921
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 15,
+      "avg": 5,
+      "pick_rate": 0.001804
+    },
+    {
+      "day": "2026-12-03",
+      "count": 111,
+      "avg": 5.6847,
+      "pick_rate": 0.001207
+    },
+    {
+      "day": "2026-12-04",
+      "count": 372,
+      "avg": 5.7527,
+      "pick_rate": 0.001241
+    },
+    {
+      "day": "2026-12-05",
+      "count": 599,
+      "avg": 5.7796,
+      "pick_rate": 0.001103
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1024,
+      "avg": 5.8496,
+      "pick_rate": 0.001257
+    },
+    {
+      "day": "2026-12-07",
+      "count": 170,
+      "avg": 6.0294,
+      "pick_rate": 0.00131
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.089,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430062",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "离子火花",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "弗拉基米尔",
+          "champion_id": "DA_Vladimir19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奥拉夫",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奥拉夫 收到后排，紧贴 卡尔萨斯 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "离子火花",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "离子火花",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "珠光护手",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

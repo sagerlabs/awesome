@@ -1,0 +1,28 @@
+{
+  "name": "奇亚娜",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "tier": "A",
+      "avg_placement": 4.4085
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
+      "items": [
+        "夜之锋刃",
+        "正义之手",
+        "正义之手"
+      ],
+      "avg_placement": 4.1011,
+      "count": 3056,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "正义之手": 72
+      }
+    }
+  ]
+}

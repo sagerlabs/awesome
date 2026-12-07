@@ -83,6 +83,41 @@ func (s *Store) loadComps(path string) error {
 	return nil
 }
 
+// LoadExtraCompsFile 读取一份与 comps_for_agent.json 同构的补充阵容文件（如国服官网阵容）。
+// 文件不存在时返回 (nil, nil)，调用方按"没有补充数据"处理。
+func LoadExtraCompsFile(path string) ([]Comp, error) {
+	b, err := os.ReadFile(path)
+	if err != nil {
+		if os.IsNotExist(err) {
+			return nil, nil
+		}
+		return nil, err
+	}
+	var f CompsFile
+	if err := json.Unmarshal(b, &f); err != nil {
+		return nil, err
+	}
+	return f.Comps, nil
+}
+
+// AddComps 追加补充阵容并重建索引。cluster_id 已存在的条目跳过（主数据优先）。
+// 返回实际追加的条数。
+func (s *Store) AddComps(comps []Comp) int {
+	added := 0
+	for _, c := range comps {
+		c := c
+		if _, dup := s.compByClusterID[c.ClusterID]; dup || c.ClusterID == "" {
+			continue
+		}
+		s.comps = append(s.comps, c)
+		added++
+	}
+	if added > 0 {
+		s.buildIndexes()
+	}
+	return added
+}
+
 func (s *Store) loadItems(path string) error {
 	b, err := os.ReadFile(path)
 	if err != nil {
@@ -203,14 +238,24 @@ func (s *Store) GetTopCompsByUnit(unitName string) []*Comp {
 		}
 	}
 
-	// 按 avg_placement 升序（越低越强）
+	// 按 avg_placement 升序（越低越强）；没有样本的阵容（国服官网作者阵容）没有统计，排最后
 	for i := 1; i < len(result); i++ {
-		for j := i; j > 0 && result[j].AvgPlacement < result[j-1].AvgPlacement; j-- {
+		for j := i; j > 0 && WeakerByStats(result[j], result[j-1]); j-- {
 			result[j], result[j-1] = result[j-1], result[j]
 		}
 	}
 
 	return result
+}
+
+// WeakerByStats 报告 a 是否应排在 b 之后使用：样本数（Count）为 0 的阵容没有胜率统计，
+// 它的 avg_placement=0 只是占位，不能当成"平均排名 0 的最强阵容"。
+func WeakerByStats(a, b *Comp) bool {
+	aEmpty, bEmpty := a.Count == 0, b.Count == 0
+	if aEmpty != bEmpty {
+		return aEmpty
+	}
+	return a.AvgPlacement < b.AvgPlacement
 }
 
 // GetBestItemsForUnit 查询特定阵容下某个英雄的最佳装备
@@ -250,8 +295,8 @@ func (s *Store) GetBestItemsForUnit(clusterID string, unitName string) *BuildInf
 // GetCompStrategy 查询阵容的运营策略
 // 返回该阵容的升级节奏（Levelling）、推荐升3星的英雄（Stars）等信息
 type CompStrategy struct {
-	Levelling string   `json:"levelling"` // 推荐升级节点，如 "Fast 8", "lvl 7"
-	Stars     []string `json:"stars"`     // 推荐升3星的英雄（中文名）
+	Levelling  string   `json:"levelling"`  // 推荐升级节点，如 "Fast 8", "lvl 7"
+	Stars      []string `json:"stars"`      // 推荐升3星的英雄（中文名）
 	Difficulty float64  `json:"difficulty"` // 操作难度
 }
 
@@ -268,8 +313,8 @@ func (s *Store) GetCompStrategy(clusterID string) *CompStrategy {
 	}
 
 	return &CompStrategy{
-		Levelling: comp.Levelling,
-		Stars:     starsCN,
+		Levelling:  comp.Levelling,
+		Stars:      starsCN,
 		Difficulty: comp.Difficulty,
 	}
 }

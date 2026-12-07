@@ -1,0 +1,85 @@
+{
+  "name": "芮尔",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430055",
+      "comp_name": "DA_Illbeats19, DA_Yuumi19",
+      "tier": "D",
+      "avg_placement": 5.4755
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.8528,
+      "count": 781,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "items": [
+        "巨龙之爪",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.6667,
+      "count": 33,
+      "priority_scores": {
+        "巨龙之爪": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.6429,
+      "count": 14,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ]
+}

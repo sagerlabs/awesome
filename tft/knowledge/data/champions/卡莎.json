@@ -1,0 +1,97 @@
+{
+  "name": "卡莎",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3481
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.5568
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.6277
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.7712
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "tier": "C",
+      "avg_placement": 4.8
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "tier": "C",
+      "avg_placement": 4.8807
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430026",
+      "comp_name": "DA_KDA19, DA_Draven19",
+      "items": [
+        "巨人杀手",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 3.6387,
+      "count": 238,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
+      }
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "大触打击乐纹章",
+        "最后的轻语"
+      ],
+      "avg_placement": 2.9474,
+      "count": 190,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "大触打击乐纹章": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "cluster_id": "430031",
+      "comp_name": "DA_KDA19, DA_Leona19",
+      "items": [
+        "死亡之刃",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 3.9867,
+      "count": 150,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
+      }
+    }
+  ]
+}

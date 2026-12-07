@@ -1,0 +1,115 @@
+{
+  "name": "永恩",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430001",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Alune19",
+      "tier": "A",
+      "avg_placement": 4.2605
+    },
+    {
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3688
+    },
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "tier": "A",
+      "avg_placement": 4.4059
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430020",
+      "comp_name": "DA_Trickshot19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.7712
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "tier": "C",
+      "avg_placement": 5.0631
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.2509
+    },
+    {
+      "cluster_id": "430052",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Ekko19",
+      "tier": "D",
+      "avg_placement": 5.2583
+    },
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "tier": "D",
+      "avg_placement": 5.3656
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "items": [
+        "饮血剑",
+        "巨人杀手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3.2,
+      "count": 15,
+      "priority_scores": {
+        "饮血剑": 100,
+        "巨人杀手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "cluster_id": "430047",
+      "comp_name": "DA_TrueDamage19, DA_Yasuo19",
+      "items": [
+        "饮血剑",
+        "泰坦的坚决",
+        "真实伤害纹章"
+      ],
+      "avg_placement": 4.4681,
+      "count": 47,
+      "priority_scores": {
+        "饮血剑": 100,
+        "泰坦的坚决": 85,
+        "真实伤害纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "items": [
+        "饮血剑",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.7947,
+      "count": 341,
+      "priority_scores": {
+        "饮血剑": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ]
+}

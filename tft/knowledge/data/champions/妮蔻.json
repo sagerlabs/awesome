@@ -1,0 +1,75 @@
+{
+  "name": "妮蔻",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "tier": "A",
+      "avg_placement": 4.3481
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "tier": "A",
+      "avg_placement": 4.3533
+    },
+    {
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
+      "tier": "A",
+      "avg_placement": 4.5004
+    },
+    {
+      "cluster_id": "430042",
+      "comp_name": "DA_KDA19, DA_19_Ahri",
+      "tier": "C",
+      "avg_placement": 4.8
+    },
+    {
+      "cluster_id": "430049",
+      "comp_name": "DA_Prodigy19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.3241
+    },
+    {
+      "cluster_id": "430051",
+      "comp_name": "DA_IonicSpark19, DA_Lux19",
+      "tier": "D",
+      "avg_placement": 5.4824
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "items": [
+        "珠光护手",
+        "灭世者的死亡之帽",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.8636,
+      "count": 44,
+      "priority_scores": {
+        "珠光护手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430027",
+      "comp_name": "DA_KDA19, DA_Neeko19",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.1757,
+      "count": 15430,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ]
+}

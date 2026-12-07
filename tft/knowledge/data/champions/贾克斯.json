@@ -1,0 +1,125 @@
+{
+  "name": "贾克斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
+      "tier": "A",
+      "avg_placement": 4.2504
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "tier": "B",
+      "avg_placement": 4.6024
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6251
+    },
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430021",
+      "comp_name": "DA_Swiftstriker19, DA_Bard19",
+      "tier": "C",
+      "avg_placement": 4.8136
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "tier": "D",
+      "avg_placement": 5.2214
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    },
+    {
+      "cluster_id": "430059",
+      "comp_name": "DA_IonicSpark19, DA_Yunara19",
+      "tier": "D",
+      "avg_placement": 5.9766
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "items": [
+        "饮血剑",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.203,
+      "count": 12918,
+      "priority_scores": {
+        "饮血剑": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "items": [
+        "饮血剑",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.1429,
+      "count": 126,
+      "priority_scores": {
+        "饮血剑": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "cluster_id": "430046",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+      "items": [
+        "正义之手",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4,
+      "count": 29,
+      "priority_scores": {
+        "正义之手": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "items": [
+        "饮血剑",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.0208,
+      "count": 769,
+      "priority_scores": {
+        "饮血剑": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ]
+}

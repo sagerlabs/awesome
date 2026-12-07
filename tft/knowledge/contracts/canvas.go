@@ -119,6 +119,11 @@ type CompCanvas struct {
 	Pivot         *PivotRef    `json:"pivot,omitempty"`
 	CompCode      string       `json:"comp_code,omitempty"` // 预留：游戏内阵容码
 	Board         BoardSpec    `json:"board"`
+	// 以下为作者推荐阵容（无胜率统计，Stats.SampleCount == 0）的署名与来源。
+	Author          string `json:"author,omitempty"`
+	SourceURL       string `json:"source_url,omitempty"`       // 数据来源页面
+	DifficultyLabel string `json:"difficulty_label,omitempty"` // 来源给出的上手难度（如"简单"）
+	Notes           string `json:"notes,omitempty"`            // 来源作者的运营思路
 	// Tags 阵容属性标签（ap_heavy / reroll / fast8 ...）。
 	Tags      []string           `json:"tags,omitempty"`
 	DataNotes []string           `json:"data_notes,omitempty"` // 未接入能力的机器可读声明
@@ -147,6 +152,9 @@ type CompBoardEntry struct {
 	Traits       []string  `json:"traits,omitempty"`
 	Carries      []string  `json:"carries,omitempty"` // 有出装方案的核心弈子
 	Tags         []string  `json:"tags,omitempty"`    // 阵容属性标签
+	// Author 非空表示作者推荐阵容（Stats.SampleCount == 0，无胜率统计）。
+	Author          string `json:"author,omitempty"`
+	DifficultyLabel string `json:"difficulty_label,omitempty"`
 }
 
 // CompBoard 版本梯队（按梯队、平均排名排序）。

@@ -1,0 +1,518 @@
+{
+  "cluster_id": "430058",
+  "tft_set": "TFTSet19",
+  "units": [
+    "蒙多医生",
+    "贾克斯",
+    "奎桑提",
+    "凯南",
+    "蕾欧娜",
+    "莉莉娅",
+    "内瑟斯",
+    "蔚",
+    "泽丽"
+  ],
+  "traits": [
+    "护卫 (3)",
+    "唱片大亨 (1)",
+    "电子舞曲 (1)",
+    "心之钢 (1)",
+    "K/DA (1)",
+    "经纪人 (1)",
+    "迅击鼓手 (1)",
+    "哥特 (1)"
+  ],
+  "stars": [
+    "贾克斯",
+    "莉莉娅",
+    "凯南",
+    "萨勒芬妮",
+    "芸阿娜",
+    "艾希"
+  ],
+  "name_string": "DA_Bodyguard19, DA_Jax19",
+  "display_names": [
+    {
+      "name": "护卫",
+      "type": "trait",
+      "score": 2.1907915484074425
+    },
+    {
+      "name": "贾克斯",
+      "type": "unit",
+      "score": 3.5274361400189216
+    },
+    {
+      "name": "泽丽",
+      "type": "unit",
+      "score": 1.6026490066225163
+    }
+  ],
+  "count": 3263,
+  "avg_placement": 5.2706,
+  "top4_rate": 0.3564,
+  "win_rate": 0.1201,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "贾克斯",
+      "items": [
+        "饮血剑",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4.0208,
+      "count": 769,
+      "score": 0.8702,
+      "place_change": -1.248,
+      "priority_scores": {
+        "饮血剑": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "蕾欧娜",
+      "items": [
+        "离子火花",
+        "振奋盔甲",
+        "日炎斗篷"
+      ],
+      "avg_placement": 2.5455,
+      "count": 11,
+      "score": 0.241,
+      "place_change": -2.724,
+      "priority_scores": {
+        "离子火花": 100,
+        "振奋盔甲": 85,
+        "日炎斗篷": 72
+      }
+    },
+    {
+      "unit": "泽丽",
+      "items": [
+        "死亡之刃",
+        "最后的轻语",
+        "朔极之矛"
+      ],
+      "avg_placement": 3,
+      "count": 9,
+      "score": 0.1906,
+      "place_change": -2.269,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "最后的轻语": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "奎桑提",
+      "items": [
+        "冕卫",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.75,
+      "count": 8,
+      "score": 0.067,
+      "place_change": -1.519,
+      "priority_scores": {
+        "冕卫": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ],
+  "build_items": {
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 2786,
+      "avg": 4.6863,
+      "pcnt": 0.87859
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 1956,
+      "avg": 4.5072,
+      "pcnt": 0.61684
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 1763,
+      "avg": 4.5672,
+      "pcnt": 0.55598
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 1417,
+      "avg": 4.7996,
+      "pcnt": 0.44686
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1281,
+      "avg": 4.7877,
+      "pcnt": 0.40397
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 854,
+      "avg": 4.7459,
+      "pcnt": 0.26932
+    },
+    "日炎斗篷": {
+      "itemNames": "DA_SunfireCape",
+      "count": 758,
+      "avg": 4.7863,
+      "pcnt": 0.23904
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 735,
+      "avg": 5.3034,
+      "pcnt": 0.23179
+    },
+    "离子火花": {
+      "itemNames": "DA_IonicSpark",
+      "count": 639,
+      "avg": 4.0689,
+      "pcnt": 0.20151
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 333,
+      "avg": 4.6396,
+      "pcnt": 0.10501
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 10,
+      "avg": 5.7,
+      "pick_rate": 0.001203
+    },
+    {
+      "day": "2026-12-03",
+      "count": 82,
+      "avg": 5.2561,
+      "pick_rate": 0.000891
+    },
+    {
+      "day": "2026-12-04",
+      "count": 308,
+      "avg": 5.4188,
+      "pick_rate": 0.001028
+    },
+    {
+      "day": "2026-12-05",
+      "count": 894,
+      "avg": 5.3098,
+      "pick_rate": 0.001647
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1711,
+      "avg": 5.2028,
+      "pick_rate": 0.0021
+    },
+    {
+      "day": "2026-12-07",
+      "count": 287,
+      "avg": 5.3484,
+      "pick_rate": 0.002211
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.059,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430058",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "离子火花",
+            "振奋盔甲",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蔚",
+          "champion_id": "DA_Vi19",
+          "cost": 5,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "泽丽",
+          "champion_id": "DA_Zeri19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "最后的轻语",
+            "朔极之矛"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "凯南",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "凯南 收到后排，紧贴 贾克斯 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "离子火花",
+            "振奋盔甲",
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

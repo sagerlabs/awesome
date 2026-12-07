@@ -2,92 +2,36 @@
   "name": "灭世者的死亡之帽",
   "priority_list": [
     {
-      "cluster_id": "426008",
-      "comp_name": "DA_18_Vanguard, DA_18_Morgana",
-      "comp_tier": "S",
-      "comp_avg": 4.207,
-      "carry": "莫甘娜",
+      "cluster_id": "430019",
+      "comp_name": "DA_Lillia19_HeroAugment",
+      "comp_tier": "A",
+      "comp_avg": 4.3481,
+      "carry": "妮蔻",
       "priority_score": 85
     },
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430037",
+      "comp_name": "DA_Renegade19, DA_Qiyana19",
       "comp_tier": "A",
-      "comp_avg": 4.3346,
-      "carry": "莫甘娜",
+      "comp_avg": 4.4085,
+      "carry": "伊芙琳",
       "priority_score": 85
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "阿狸",
+      "comp_avg": 4.5004,
+      "carry": "玛尔扎哈",
       "priority_score": 85
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430011",
+      "comp_name": "DA_Prodigy19, DA_Malzahar19",
       "comp_tier": "A",
-      "comp_avg": 4.3357,
-      "carry": "索拉卡",
-      "priority_score": 85
-    },
-    {
-      "cluster_id": "426003",
-      "comp_name": "DA_18_Sprykin, DA_18_Azir",
-      "comp_tier": "S",
-      "comp_avg": 4.1276,
-      "carry": "阿兹尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
-      "comp_tier": "S",
-      "comp_avg": 4.1565,
-      "carry": "苍蓝哨戒",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426021",
-      "comp_name": "DA_18_Rapidfire, DA_18_Kayle",
-      "comp_tier": "A",
-      "comp_avg": 4.3168,
-      "carry": "凯尔",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
-      "comp_tier": "A",
-      "comp_avg": 4.3346,
-      "carry": "阿狸",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426012",
-      "comp_name": "DA_18_Elderwood, DA_18_KhaZix",
-      "comp_tier": "A",
-      "comp_avg": 4.3675,
-      "carry": "卡兹克",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426013",
-      "comp_name": "DA_18_Invoker, DA_18_Teemo",
-      "comp_tier": "A",
-      "comp_avg": 4.3827,
-      "carry": "提莫",
-      "priority_score": 72
-    },
-    {
-      "cluster_id": "426009",
-      "comp_name": "DA_18_Invoker, DA_18_Morgana",
-      "comp_tier": "A",
-      "comp_avg": 4.4227,
+      "comp_avg": 4.5004,
       "carry": "拉露恩",
-      "priority_score": 72
+      "priority_score": 85
     }
   ]
 }

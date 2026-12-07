@@ -1,0 +1,109 @@
+{
+  "name": "内瑟斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
+      "tier": "S",
+      "avg_placement": 4.24
+    },
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "tier": "B",
+      "avg_placement": 4.6024
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6251
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "tier": "D",
+      "avg_placement": 5.1809
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "tier": "D",
+      "avg_placement": 5.3656
+    },
+    {
+      "cluster_id": "430061",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Swain19",
+      "tier": "D",
+      "avg_placement": 5.8089
+    },
+    {
+      "cluster_id": "430057",
+      "comp_name": "DA_Virtuosos19, DA_Thresh19",
+      "tier": "D",
+      "avg_placement": 5.815
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430010",
+      "comp_name": "DA_Bodyguard19, DA_RenataGlasc19",
+      "items": [
+        "冕卫",
+        "振奋盔甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.8691,
+      "count": 1085,
+      "priority_scores": {
+        "冕卫": 100,
+        "振奋盔甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430035",
+      "comp_name": "DA_Kennen19_HeroAugment",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.7143,
+      "count": 14,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 4.7604,
+      "count": 676,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    }
+  ]
+}

@@ -95,8 +95,8 @@ func main() {
 	for _, e := range c.errors {
 		fmt.Printf("❌ ERROR %s%s %s\n", e.File, fieldSuffix(e.Field), e.Msg)
 	}
-	fmt.Printf("—— 计数：comps=%d units=%d cn_to_id=%d id_to_cn=%d profiles=%d patch_notes=%d plans=%d anti_assassin=%d\n",
-		c.counts["team_comps"], c.counts["comp_units"], c.counts["cn_to_id"],
+	fmt.Printf("—— 计数：comps=%d(qq=%d) units=%d cn_to_id=%d id_to_cn=%d profiles=%d patch_notes=%d plans=%d anti_assassin=%d\n",
+		c.counts["team_comps"], c.counts["qq_comps"], c.counts["comp_units"], c.counts["cn_to_id"],
 		c.counts["id_to_cn"], c.counts["unit_profiles"], c.counts["patch_notes"],
 		c.counts["comp_plans"], c.counts["comp_anti_assassin"])
 
@@ -203,6 +203,8 @@ type compFile struct {
 	// Phase 1 扩展：标签与分阶段棋盘（均可缺省，缺省=旧数据，不报错）
 	Tags           []string      `json:"tags"`
 	PositionSource string        `json:"position_source"`
+	Author         string        `json:"author"`
+	SourceURL      string        `json:"source_url"`
 	Plan           *compPlanFile `json:"plan"`
 }
 
@@ -258,12 +260,21 @@ func (c *checker) checkCompPlan(path string, comp compFile) {
 		members[u] = true
 	}
 
+	// 国服数据源（qq）的前期/中期是作者给出的过渡名单，允许出现不在最终成型里的打工弈子，
+	// 但这些弈子必须能在 localization 里解析（缺实体的名字画不出卡片）。
+	fromQQ := comp.PositionSource == "qq"
 	checkStage := func(stage string, units []compBoardUnitFile) {
 		used := map[[2]int]string{}
 		for i, u := range units {
 			field := fmt.Sprintf("plan.%s.units[%d]", stage, i)
 			if !members[u.Name] {
-				c.errf(path, field, "弈子 %q 不在本阵容 units 里", u.Name)
+				if fromQQ && stage != "final" {
+					if _, known := c.cnToID[u.Name]; !known {
+						c.errf(path, field, "过渡弈子 %q 无法解析（localization.cn_to_id 未命中）", u.Name)
+					}
+				} else {
+					c.errf(path, field, "弈子 %q 不在本阵容 units 里", u.Name)
+				}
 			}
 			if u.Row == nil || u.Col == nil {
 				c.errf(path, field+".row", "%s 缺站位坐标", u.Name)
@@ -331,6 +342,15 @@ func (c *checker) checkCompPlan(path string, comp compFile) {
 			c.errf(path, fmt.Sprintf("tags[%d]", i), "为空")
 		}
 	}
+	// 官网阵容是署名作者的作品：来源为国服官网时必须保留作者与出处。
+	if fromQQ {
+		if strings.TrimSpace(comp.Author) == "" {
+			c.errf(path, "author", "国服数据源阵容缺少作者署名")
+		}
+		if strings.TrimSpace(comp.SourceURL) == "" {
+			c.errf(path, "source_url", "国服数据源阵容缺少出处链接")
+		}
+	}
 	c.counts["comp_plans"]++
 	if len(comp.Plan.AntiAssassinBoard) > 0 {
 		c.counts["comp_anti_assassin"]++
@@ -390,6 +410,9 @@ func (c *checker) checkTeamComps() {
 		}
 		if comp.Tier == "" {
 			c.warnf(path, "tier", "为空（降级展示）")
+		}
+		if comp.PositionSource == "qq" {
+			c.counts["qq_comps"]++
 		}
 		c.checkCompPlan(path, comp)
 	}

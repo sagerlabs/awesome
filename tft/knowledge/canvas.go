@@ -29,7 +29,9 @@ const (
 	derivedStageMinUnits = 4
 )
 
-var tierRank = map[string]int{"S": 0, "A": 1, "B": 2, "C": 3, "D": 4}
+// tierRank 梯队排序权重。SS 只出现在国服作者推荐阵容的评级里（与 MetaTFT 按
+// 胜率统计划分的 S/A/B/C/D 不是同一把尺子），所以只在作者推荐阵容内部比较。
+var tierRank = map[string]int{"SS": -1, "S": 0, "A": 1, "B": 2, "C": 3, "D": 4}
 
 func tierOrder(tier string) int {
 	if rank, ok := tierRank[strings.ToUpper(strings.TrimSpace(tier))]; ok {
@@ -233,7 +235,12 @@ func BuildCompCanvas(s *Store, clusterID string) (*contracts.CompCanvas, bool) {
 		Board: contracts.BoardSpec{
 			Rows: boardRows, Cols: boardCols, PositionSource: "unavailable",
 		},
-		Metadata: metadataFromMetaComp(mc),
+		Metadata:  metadataFromMetaComp(mc),
+		Author:    strings.TrimSpace(mc.Author),
+		SourceURL: strings.TrimSpace(mc.SourceURL),
+		// 运营文案：plan 的阶段提示之外，国服作者写的整体思路
+		DifficultyLabel: strings.TrimSpace(mc.DifficultyLabel),
+		Notes:           strings.TrimSpace(mc.Description),
 	}
 	canvas.DataNotes = []string{
 		contracts.NotePositionUnavailable,
@@ -419,7 +426,8 @@ func removeNote(notes []string, note string) []string {
 	return out
 }
 
-// BuildCompBoard 构建版本梯队：按梯队（S→D）、再按平均排名排序。
+// BuildCompBoard 构建版本梯队：先按梯队（S→D）、再按平均排名排序；没有胜率统计的
+// 作者推荐阵容整体排在有统计的阵容之后，内部按来源评级（SS→S→A）排序。
 // 低于样本门槛的阵容照常列出，由 SampleFloor 交给前端标注"样本不足"。
 func BuildCompBoard(s *Store) *contracts.CompBoard {
 	if s == nil {
@@ -449,7 +457,7 @@ func BuildCompBoard(s *Store) *contracts.CompBoard {
 				carries = append(carries, name)
 			}
 		}
-		entries = append(entries, contracts.CompBoardEntry{
+		entry := contracts.CompBoardEntry{
 			ClusterID:    mc.ClusterID,
 			Name:         metaCompDisplayName(mc),
 			Tier:         strings.TrimSpace(mc.Tier),
@@ -465,9 +473,22 @@ func BuildCompBoard(s *Store) *contracts.CompBoard {
 			Traits:  traitNames,
 			Carries: carries,
 			Tags:    append([]string(nil), mc.Tags...),
-		})
+		}
+		// 没有胜率统计的作者推荐阵容：带上署名，前端据此把统计显示为"—"
+		if mc.Count == 0 {
+			entry.Author = strings.TrimSpace(mc.Author)
+			entry.DifficultyLabel = strings.TrimSpace(mc.DifficultyLabel)
+		}
+		entries = append(entries, entry)
 	}
+	// 有统计样本的阵容排在前面（按梯队、平均排名）；没有样本的作者推荐阵容
+	// 整体排在后面，再按来源自己的评级排序。两类阵容的评级不是同一把尺子，
+	// 交错排列会暗示"作者推荐的 S 级强于统计出的 A 级"，数据并不支持。
 	sort.SliceStable(entries, func(i, j int) bool {
+		zi, zj := entries[i].Stats.SampleCount == 0, entries[j].Stats.SampleCount == 0
+		if zi != zj {
+			return zj
+		}
 		ri, rj := tierOrder(entries[i].Tier), tierOrder(entries[j].Tier)
 		if ri != rj {
 			return ri < rj

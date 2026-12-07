@@ -1,0 +1,524 @@
+{
+  "cluster_id": "430042",
+  "tft_set": "TFTSet19",
+  "units": [
+    "阿狸",
+    "阿卡丽",
+    "伊芙琳",
+    "古拉加斯",
+    "卡莎",
+    "蕾欧娜",
+    "莉莉娅",
+    "妮蔻"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "K/DA (6)"
+  ],
+  "stars": [
+    "莉莉娅",
+    "古拉加斯",
+    "妮蔻",
+    "伊芙琳",
+    "卡莎",
+    "奇亚娜",
+    "萨勒芬妮",
+    "阿木木",
+    "拉克丝"
+  ],
+  "name_string": "DA_KDA19, DA_19_Ahri",
+  "display_names": [
+    {
+      "name": "K/DA",
+      "type": "trait",
+      "score": 5.0959132610508755
+    },
+    {
+      "name": "阿狸",
+      "type": "unit",
+      "score": 2.81073513642321
+    }
+  ],
+  "count": 8543,
+  "avg_placement": 4.8,
+  "top4_rate": 0.4397,
+  "win_rate": 0.1078,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "阿狸",
+      "items": [
+        "巨人杀手",
+        "灭世者的死亡之帽",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.5882,
+      "count": 34,
+      "score": 0.3877,
+      "place_change": -1.217,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "灭世者的死亡之帽": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "unit": "蕾欧娜",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "坚定之心"
+      ],
+      "avg_placement": 3.2692,
+      "count": 26,
+      "score": 0.3732,
+      "place_change": -1.536,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "坚定之心": 72
+      }
+    },
+    {
+      "unit": "伊芙琳",
+      "items": [
+        "正义之手",
+        "纳什之牙",
+        "灭世者的死亡之帽"
+      ],
+      "avg_placement": 3.3947,
+      "count": 38,
+      "score": 0.2646,
+      "place_change": -1.411,
+      "priority_scores": {
+        "正义之手": 100,
+        "纳什之牙": 85,
+        "灭世者的死亡之帽": 72
+      }
+    },
+    {
+      "unit": "阿卡丽",
+      "items": [
+        "夜之锋刃",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 3.8462,
+      "count": 26,
+      "score": 0.1706,
+      "place_change": -0.959,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 7391,
+      "avg": 4.6864,
+      "pcnt": 0.88061
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 4721,
+      "avg": 4.5772,
+      "pcnt": 0.56249
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 3192,
+      "avg": 4.1378,
+      "pcnt": 0.38032
+    },
+    "灭世者的死亡之帽": {
+      "itemNames": "DA_RabadonsDeathcap",
+      "count": 2597,
+      "avg": 4.4012,
+      "pcnt": 0.30942
+    },
+    "夜之锋刃": {
+      "itemNames": "DA_EdgeOfNight",
+      "count": 2576,
+      "avg": 4.1246,
+      "pcnt": 0.30692
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 2379,
+      "avg": 4.2858,
+      "pcnt": 0.28345
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 2121,
+      "avg": 4.2914,
+      "pcnt": 0.25271
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 2094,
+      "avg": 4.7464,
+      "pcnt": 0.24949
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 2088,
+      "avg": 4.2859,
+      "pcnt": 0.24878
+    },
+    "纳什之牙": {
+      "itemNames": "DA_NashorsTooth",
+      "count": 1780,
+      "avg": 4.3725,
+      "pcnt": 0.21208
+    },
+    "坚定之心": {
+      "itemNames": "DA_SteadfastHeart",
+      "count": 998,
+      "avg": 4.3477,
+      "pcnt": 0.11891
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 48,
+      "avg": 4.375,
+      "pick_rate": 0.005773
+    },
+    {
+      "day": "2026-12-03",
+      "count": 565,
+      "avg": 4.8212,
+      "pick_rate": 0.006142
+    },
+    {
+      "day": "2026-12-04",
+      "count": 1422,
+      "avg": 4.8383,
+      "pick_rate": 0.004745
+    },
+    {
+      "day": "2026-12-05",
+      "count": 2588,
+      "avg": 4.8026,
+      "pick_rate": 0.004767
+    },
+    {
+      "day": "2026-12-06",
+      "count": 3929,
+      "avg": 4.8007,
+      "pick_rate": 0.004821
+    },
+    {
+      "day": "2026-12-07",
+      "count": 599,
+      "avg": 4.7462,
+      "pick_rate": 0.004615
+    }
+  ],
+  "levelling": "Standard",
+  "difficulty": -0.163,
+  "tags": [
+    "hybrid_items"
+  ],
+  "plan": {
+    "cluster_id": "430042",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "阿卡丽",
+          "champion_id": "DA_AkaliKDA19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "无尽之刃",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "纳什之牙",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "古拉加斯",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "古拉加斯 收到后排，紧贴 伊芙琳 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "纳什之牙",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿狸",
+          "champion_id": "DA_19_Ahri",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "灭世者的死亡之帽",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "伊芙琳",
+          "champion_id": "DA_Evelynn19",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "纳什之牙",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "古拉加斯",
+          "champion_id": "DA_Gragas19",
+          "cost": 2,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡莎",
+          "champion_id": "DA_Kaisa19",
+          "cost": 3,
+          "star": 3,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "妮蔻",
+          "champion_id": "DA_Neeko19",
+          "cost": 1,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

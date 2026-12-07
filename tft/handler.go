@@ -7,6 +7,7 @@ import (
 	"io"
 	"net/http"
 	"os"
+	"path/filepath"
 	"strings"
 	"time"
 
@@ -16,6 +17,7 @@ import (
 
 	"github.com/sagerlabs/awesome/tft/agent"
 	"github.com/sagerlabs/awesome/tft/data"
+	"github.com/sagerlabs/awesome/tft/knowledge"
 	"github.com/sagerlabs/awesome/tft/knowledge/contracts"
 	"github.com/sagerlabs/awesome/tft/session"
 	"github.com/sagerlabs/awesome/tft/sse"
@@ -53,6 +55,15 @@ func NewHandler(ctx context.Context, logger *logrus.Logger) (*Handler, error) {
 		return nil, fmt.Errorf("load tft data: %w", err)
 	}
 	logger.WithField("comp_count", len(store.AllComps())).Info("数据加载完成")
+
+	// 国服官网阵容（作者推荐阵容：真实站位 + 运营文案，没有胜率统计）追加进检索索引；
+	// 没有这个文件时按"未接入该数据源"处理，不报错。
+	qqComps, err := data.LoadExtraCompsFile(filepath.Join(knowledge.GetKnowledgeDir(), "comps_qq_for_agent.json"))
+	if err != nil {
+		logger.WithError(err).Warn("国服官网阵容索引加载失败，跳过")
+	} else if n := store.AddComps(qqComps); n > 0 {
+		logger.WithField("qq_comp_count", n).Info("已追加国服官网阵容")
+	}
 
 	// 2. 初始化 Agent
 	logger.Info("初始化 Eino Agent（编译 Graph + 加载 LLM）")

@@ -1,0 +1,35 @@
+{
+  "name": "贝蕾亚",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "tier": "A",
+      "avg_placement": 4.4059
+    },
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
+      "items": [
+        "无尽之刃",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3.59,
+      "count": 461,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    }
+  ]
+}

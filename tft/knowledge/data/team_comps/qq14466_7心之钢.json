@@ -1,0 +1,494 @@
+{
+  "cluster_id": "qq14466",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14466/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "凯隐",
+    "奎桑提",
+    "瑟提",
+    "蕾欧娜",
+    "蒙多医生",
+    "伊泽瑞尔",
+    "永恩",
+    "拉露恩",
+    "厄斐琉斯"
+  ],
+  "traits": [
+    "唱片大亨 (1)",
+    "心之钢 (7)",
+    "经纪人 (3)",
+    "舞者 (2)",
+    "护卫 (2)"
+  ],
+  "stars": [
+    "拉露恩"
+  ],
+  "name_string": "DA_Kayn19, DA_KSante19, DA_Sett19, DA_Leona19, DA_DrMundo19, DA_Ezreal19, DA_Yone19, DA_Alune19, DA_Aphelios19",
+  "display_names": [
+    {
+      "name": "7心之钢",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "S",
+  "builds": [
+    {
+      "unit": "蒙多医生",
+      "items": [
+        "振奋盔甲",
+        "狂徒铠甲",
+        "石像鬼石板甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "狂徒铠甲": 90,
+        "石像鬼石板甲": 80
+      }
+    },
+    {
+      "unit": "拉露恩",
+      "items": [
+        "蓝霸符",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "莫雷洛秘典": 90,
+        "虚空之杖": 80
+      }
+    },
+    {
+      "unit": "厄斐琉斯",
+      "items": [
+        "鬼索的狂暴之刃",
+        "最后的轻语",
+        "海妖之怒"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "最后的轻语": 90,
+        "海妖之怒": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14466",
+    "name": "7心之钢",
+    "tier": "S",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蒙多医生",
+          "champion_id": "DA_DrMundo19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "row": 3,
+          "col": 5,
+          "star": 3,
+          "cost": 4,
+          "items": [
+            "蓝霸符",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_Aphelios19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "鬼索的狂暴之刃",
+            "最后的轻语",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "唱片大亨",
+          "count": 1,
+          "id": "DA_DrMundo19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "心之钢",
+          "count": 7,
+          "id": "DA_Heartsteel19",
+          "tier": "gold"
+        },
+        {
+          "name": "经纪人",
+          "count": 3,
+          "id": "DA_Manager19",
+          "tier": "silver"
+        },
+        {
+          "name": "舞者",
+          "count": 2,
+          "id": "DA_Mosher19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "站位不动，需要吃经纪人格子"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "卡特琳娜",
+          "champion_id": "DA_Katarina19",
+          "row": 1,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 2,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "心之钢",
+          "count": 3,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "舞者",
+          "count": 2,
+          "id": "DA_Mosher19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "2星凯隐吃装备过度，挂3钢和防御羁绊即可"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "8",
+      "units": [
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "振奋盔甲",
+            "狂徒铠甲",
+            "石像鬼石板甲"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "永恩",
+          "champion_id": "DA_Yone19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "拉露恩",
+          "champion_id": "DA_Alune19",
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "蓝霸符",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_Aphelios19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "鬼索的狂暴之刃",
+            "最后的轻语",
+            "海妖之怒"
+          ],
+          "is_core": true,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "心之钢",
+          "count": 7,
+          "id": "DA_Heartsteel19",
+          "tier": "gold"
+        },
+        {
+          "name": "舞者",
+          "count": 2,
+          "id": "DA_Mosher19",
+          "tier": "bronze"
+        },
+        {
+          "name": "经纪人",
+          "count": 2,
+          "id": "DA_Manager19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "8人口搜两星拉露恩永恩和前排蕾欧娜，可以兼用牛头，开厄斐琉斯立刻上9找两星厄斐琉斯，阵容缺点就是比较吃5费卡，4费强度目前数值不足。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "凯隐",
+        "row": 3,
+        "col": 3,
+        "from_row": 0,
+        "from_col": 0,
+        "note": "凯隐 收到后排，紧贴 拉露恩 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】2星凯隐吃装备过度，挂3钢和防御羁绊即可\n【D牌节奏】8人口搜两星拉露恩永恩和前排蕾欧娜，可以兼用牛头，开厄斐琉斯立刻上9找两星厄斐琉斯，阵容缺点就是比较吃5费卡，4费强度目前数值不足。\n【装备思路】厄斐琉斯羊刀必备，羊刀起手连胜玩，阵容本质是心之钢九五，拉露恩和凯隐谁两星谁吃装备\n【站位思路】站位不动，需要吃经纪人格子\n【强化符文】保证一个金色以上经济强化，能搜两星拉露恩永恩，能上九"
+}

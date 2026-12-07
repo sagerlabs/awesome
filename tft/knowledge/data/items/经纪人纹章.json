@@ -1,0 +1,13 @@
+{
+  "name": "经纪人纹章",
+  "priority_list": [
+    {
+      "cluster_id": "430024",
+      "comp_name": "DA_KDA19, DA_19_Ahri, DA_Bodyguard19",
+      "comp_tier": "A",
+      "comp_avg": 4.4949,
+      "carry": "梅尔",
+      "priority_score": 100
+    }
+  ]
+}

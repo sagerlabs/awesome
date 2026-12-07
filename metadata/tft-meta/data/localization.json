@@ -1,6 +1,10 @@
 {
   "source": "MetaTFT",
   "id_to_cn": {
+    "DA_ChaliceOfPower": "能量圣杯",
+    "DA_RanduinsOmen": "兰顿之兆",
+    "DA_ZekesHerald": "基克的先驱",
+    "DA_ZZRotPortal": "兹若特传送门",
     "DA_AdaptiveHelm": "适应性头盔",
     "DA_AdaptiveHelm_Radiant": "光明版适应性头盔",
     "DA_ArchangelsStaff": "大天使之杖",
@@ -30,6 +34,7 @@
     "DA_Artifact_RapidFireCannon": "疾射火炮",
     "DA_Artifact_SeekersArmguard": "探索者的护臂",
     "DA_Artifact_SilvermereDawn": "密银黎明",
+    "DA_Artifact_SnipersFocus": "狙击手的专注",
     "DA_Artifact_StatikkShiv": "斯塔缇克电刃",
     "DA_Item_Artifact_TalismanOfAscension": "飞升护符",
     "DA_Artifact_TheIndomitable": "顽强不屈",
@@ -54,7 +59,7 @@
     "DA_Component_Spatula": "金铲铲",
     "DA_Component_TearOfTheGoddess": "女神之泪",
     "DA_Crownguard": "冕卫",
-    "DA_CrownguardRadiant": "光明版冕卫",
+    "DA_CrownguardRadiant": "棱彩版冕卫",
     "DA_Deathblade": "死亡之刃",
     "DA_DeathbladeRadiant": "光明版死亡之刃",
     "DA_DragonsClaw": "巨龙之爪",
@@ -98,6 +103,7 @@
     "DA_RabadonsDeathcap_Radiant": "光明版灭世者的死亡之帽",
     "DA_RedBuff": "红霸符",
     "DA_RedBuffRadiant": "光明版红霸符",
+    "DA_ScissorSalvager": "打捞术",
     "DA_SpearOfShojin": "朔极之矛",
     "DA_SpearOfShojinRadiant": "光明版朔极之矛",
     "DA_SpiritVisage": "振奋盔甲",
@@ -121,582 +127,713 @@
     "DA_VoidStaffRadiant": "光明版虚空之杖",
     "DA_WarmogsArmor": "狂徒铠甲",
     "DA_WarmogsArmorRadiant": "光明版狂徒铠甲",
-    "DA_BlastPotion18": "爆炸药水",
-    "DA_BlastPotion18_Radiant": "光明版爆炸药水",
-    "DA_HealthPotion18": "生命药水",
-    "DA_HealthPotion18_Radiant": "光明版生命药水",
-    "DA_ManaPotion18": "法力药水",
-    "DA_ManaPotion18_Radiant": "光明版法力药水",
-    "DA_18_EmblemBlackthorn": "黑荆棘纹章",
-    "DA_18_EmblemBlossom": "灵魂莲华纹章",
-    "DA_18_EmblemBrawler": "斗士纹章",
-    "DA_18_EmblemCoven": "魔女纹章",
-    "DA_18_EmblemDefender": "护卫纹章",
-    "DA_18_EmblemElderwood": "永恒之森纹章",
-    "DA_18_EmblemExecutioner": "裁决使纹章",
-    "DA_18_EmblemFae": "花仙子纹章",
-    "DA_18_EmblemFloraFatalisAugment": "绝命花妖纹章",
-    "DA_18_EmblemFloraFatalis": "绝命花妖纹章",
-    "DA_18_EmblemHunter": "猎人纹章",
-    "DA_18_EmblemInferno": "地狱火纹章",
-    "DA_18_EmblemInvoker": "神谕纹章",
-    "DA_18_EmblemJuggernaut": "主宰纹章",
-    "DA_18_EmblemLunar": "月蚀骑士纹章",
-    "DA_18_EmblemPrimal": "野兽之灵纹章",
-    "DA_18_EmblemRapidfire": "迅捷射手纹章",
-    "TFTSet18_Item_RiftbeastSelector_TwoAlphaAugment": "阿尔法印记",
-    "TFTSet18_Item_RiftbeastSelector": "阿尔法印记",
-    "DA_18_EmblemSlayer": "狂战士纹章",
-    "DA_18_EmblemSpellweaver": "法师纹章",
-    "DA_18_EmblemSprykin": "约德尔人和朋友纹章",
-    "DA_18_EmblemVanguard": "重装战士纹章",
+    "DA_Bard19_UniqueItem": "巴德的旅者号角",
+    "TFT19_MundoUnique_Contract": "蒙多医生的唱片合约",
+    "DA_Arcanist19_Emblem": "法师纹章",
+    "DA_Bodyguard19_Emblem": "护卫纹章",
+    "DA_Choreographer19_Emblem": "编舞师纹章",
+    "DA_DemonVision19_Emblem": "摇滚恶魔纹章",
+    "DA_Frontman19_Emblem": "主唱纹章",
+    "DA_GlitterBomb19_Emblem": "高能流行纹章",
+    "DA_Heartsteel19_Emblem": "心之钢纹章",
+    "DA_Heartsteel19_PrismaticQuestItem": "【心之钢】棱彩任务",
+    "TFT19_Heartsteel19_Selector1": "本命选择器#1",
+    "TFT19_Heartsteel19_Selector2": "本命选择器#2",
+    "DA_Heavenscale19_DangerousItem": "异兽绘卷",
+    "DA_Heavenscale19_HeavenlyPrayer": "天祈绘卷",
+    "DA_Hitmaker19_Emblem": "音乐制作人纹章",
+    "DA_IllBeats19_Emblem": "大触打击乐纹章",
+    "DA_IonicSpark19_Emblem": "离子火花纹章",
+    "DA_IonicSpark19_PrismaticQuestItem": "【离子火花】棱彩任务",
+    "DA_Jazz19_Emblem": "爵士乐纹章",
+    "DA_Juggernaut19_Emblem": "主宰纹章",
+    "DA_KDA19_Emblem": "K/DA纹章",
+    "DA_KDA19_PrismaticQuestItem": "【KDA】棱彩任务",
+    "DA_Manager19_Emblem": "经纪人纹章",
+    "DA_Mosher19_Emblem": "舞者纹章",
+    "DA_Oceansong19_Emblem": "海之歌纹章",
+    "DA_Pentakill19_Emblem": "五杀乐队纹章",
+    "DA_Pentakill19_PrismaticQuestItem": "【五杀乐队】棱彩任务",
+    "TFT_Emblem_CHANGEME": "天才纹章",
+    "DA_Renegade19_Emblem": "非主流纹章",
+    "DA_Swiftstriker19_Emblem": "迅击鼓手纹章",
+    "DA_TrueDamage19_Emblem": "真实伤害纹章",
+    "DA_TrueDamage19_PrismaticQuestItem": "【真实伤害】棱彩任务",
+    "DA_Virtuosos19_Emblem": "古典乐纹章",
     "TFT_GoldenEgg": "金蛋",
     "DA_GoldenEggCharacter": "金蛋",
     "DA_MagicEggCharacter": "金蛋",
-    "TFT_TrainingDummy": "高塔",
     "DA_TheTower_TrainingDummy": "高塔",
-    "DA_TrainingDummy": "高塔",
     "TFT_BlueGolem": "魔像",
     "DA_Golem": "魔像",
-    "TFT18_Ahri": "阿狸",
-    "DA_18_Ahri": "阿狸",
-    "TFT18_Akali": "阿卡丽",
-    "DA_18_Akali_AD": "阿卡丽",
-    "DA_18_Akali_AP": "阿卡丽",
-    "TFT18_Alistar": "阿利斯塔",
-    "DA_18_Alistar": "阿利斯塔",
-    "TFT18_Alune": "拉露恩",
-    "DA_18_Alune": "拉露恩",
-    "TFT18_Amumu": "阿木木",
-    "DA_Amumu18": "阿木木",
-    "TFT18_Aphelios": "厄斐琉斯",
-    "DA_18_Aphelios": "厄斐琉斯",
-    "TFT18_Ashe": "艾希",
-    "DA_18_Ashe": "艾希",
-    "TFT18_AzirSoldier": "阿兹尔",
-    "DA_18_AzirSoldier": "阿兹尔",
-    "TFT18_Azir": "阿兹尔",
-    "DA_18_Azir": "阿兹尔",
-    "TFT18_Brambleback": "绯红印记树怪",
-    "DA_Brambleback18": "绯红印记树怪",
-    "TFT18_Caitlyn": "凯特琳",
-    "DA_18_Caitlyn": "凯特琳",
-    "TFT18_Camille": "卡蜜尔",
-    "DA_18_Camille": "卡蜜尔",
-    "TFT18_Cassiopeia": "卡西奥佩娅",
-    "DA_18_Cassiopeia": "卡西奥佩娅",
-    "TFT18_Cinderling": "绯红树怪",
-    "DA_Cinderling18": "绯红树怪",
-    "TFT18_MamaBeak": "深红锋喙鸟",
-    "DA_CrimsonRaptor18": "深红锋喙鸟",
-    "TFT18_CrimsonRaptor_Mini": "小锋喙鸟",
-    "DA_18_CrimsonRaptor_Mini": "小锋喙鸟",
-    "TFT18_Diana": "黛安娜",
-    "DA_18_Diana": "黛安娜",
-    "TFT18_Draven": "德莱文",
-    "DA_Draven18": "德莱文",
-    "TFT18_ElderDragon": "远古巨龙",
-    "DA_18_ElderDragon": "远古巨龙",
-    "TFT18_Elise": "伊莉丝",
-    "DA_18_Elise": "伊莉丝",
-    "TFT18_EliseSpider": "伊莉丝",
-    "DA_18_EliseSpider": "伊莉丝",
-    "TFT18_Ezreal": "伊泽瑞尔",
-    "DA_18_Ezreal": "伊泽瑞尔",
-    "TFT18_Fiddlesticks": "费德提克",
-    "DA_Fiddlesticks18": "费德提克",
-    "TFT18_GnarBig": "纳尔",
-    "DA_18_GnarBig": "纳尔",
-    "TFT18_Gnar": "纳尔",
-    "DA_18_GnarSmall": "纳尔",
-    "TFT18_Gromp": "魔沼蛙",
-    "DA_Gromp18_AP": "魔沼蛙",
-    "DA_Gromp18_AD": "魔沼蛙",
-    "TFT18_Hecarim": "赫卡里姆",
-    "DA_18_Hecarim": "赫卡里姆",
-    "TFT18_Ivern": "艾翁",
-    "DA_18_Ivern": "艾翁",
-    "TFT18_Karma": "卡尔玛",
-    "DA_Karma18": "卡尔玛",
-    "TFT18_Kayle": "凯尔",
-    "DA_18_Kayle": "凯尔",
-    "TFT18_Kennen": "凯南",
-    "DA_18_Kennen": "凯南",
-    "TFT18_KhaZix": "卡兹克",
-    "DA_18_KhaZix": "卡兹克",
-    "TFT18_Kobuko": "可酷伯",
-    "DA_18_Kobuko": "可酷伯",
-    "TFT18_KogMaw": "克格莫",
-    "DA_KogMaw18_AD": "克格莫",
-    "DA_KogMaw18_AP": "克格莫",
-    "TFT18_KrugMini": "小型石甲虫",
-    "DA_Krug18_MiniKrug": "小型石甲虫",
-    "TFT18_Krug": "远古石甲虫",
-    "DA_Krug18": "远古石甲虫",
-    "TFT18_LeBlanc": "乐芙兰",
-    "DA_18_LeBlanc": "乐芙兰",
-    "TFT18_Leona": "蕾欧娜",
-    "DA_18_Leona": "蕾欧娜",
-    "TFT18_Lillia": "莉莉娅",
-    "DA_18_Lillia": "莉莉娅",
-    "TFT18_Lux_Base": "拉克丝",
-    "DA_Lux18_Base": "拉克丝",
-    "DA_Lux18_Blackthorn": "拉克丝",
-    "DA_Lux18_Blossom": "拉克丝",
-    "DA_18_Lux_Coven": "拉克丝",
-    "DA_18_Lux_Elderwood": "拉克丝",
-    "DA_18_Lux_Fae": "拉克丝",
-    "DA_18_Lux_Inferno": "拉克丝",
-    "DA_18_Lux_Moonbeam": "拉克丝",
-    "DA_18_Lux_Primal": "拉克丝",
-    "DA_18_Lux_Sunbeam": "拉克丝",
-    "TFT18_Malphite": "墨菲特",
-    "DA_18_Malphite": "墨菲特",
-    "TFT18_Maokai": "茂凯",
-    "DA_18_Maokai": "茂凯",
-    "TFT18_MasterYi": "易",
-    "DA_18_MasterYi_AD": "易",
-    "DA_18_MasterYi_AP": "易",
-    "TFT18_Morgana": "莫甘娜",
-    "DA_18_Morgana": "莫甘娜",
-    "TFT18_Murkwolf": "暗影狼",
-    "DA_Murkwolf18": "暗影狼",
-    "TFT18_Nidalee": "奈德丽",
-    "DA_Nidalee18_AP": "奈德丽",
-    "DA_NidaleeCougar18_AD": "奈德丽",
-    "TFT18_NunuWillump": "努努和威朗普",
-    "DA_18_NunuWillump": "努努和威朗普",
-    "TFT18_Ornn": "奥恩",
-    "DA_18_Ornn": "奥恩",
-    "TFT18_Rakan": "洛",
-    "DA_18_Rakan": "洛",
-    "TFT18_Rammus": "拉莫斯",
-    "DA_18_Rammus": "拉莫斯",
-    "TFT18_RekSai": "雷克塞",
-    "DA_18_RekSai": "雷克塞",
-    "TFT18_Rengar": "雷恩加尔",
-    "DA_18_Rengar": "雷恩加尔",
-    "TFT18_Scuttlecrab": "峡谷迅捷蟹",
-    "DA_Scuttlecrab18": "峡谷迅捷蟹",
-    "TFT18_Sejuani": "瑟庄妮",
-    "DA_18_Sejuani": "瑟庄妮",
-    "TFT18_Sentinel": "苍蓝雕纹魔像",
-    "DA_Sentinel18": "苍蓝雕纹魔像",
-    "TFT18_Pebbles": "苍蓝哨戒",
-    "DA_18_Sentry": "苍蓝哨戒",
-    "TFT18_Sett": "瑟提",
-    "DA_18_Sett": "瑟提",
-    "TFT18_Shen": "慎",
-    "DA_18_Shen": "慎",
-    "TFT18_Sivir": "希维尔",
-    "DA_18_Sivir": "希维尔",
-    "TFT18_Soraka": "索拉卡",
-    "DA_18_Soraka": "索拉卡",
-    "TFT18_Taric": "塔里克",
-    "DA_Taric18": "塔里克",
-    "TFT18_Teemo": "提莫",
-    "DA_18_Teemo": "提莫",
-    "TFT18_Tristana": "崔丝塔娜",
-    "DA_18_Tristana": "崔丝塔娜",
-    "TFT18_Varus": "韦鲁斯",
-    "DA_18_Varus": "韦鲁斯",
-    "TFT18_Veigar": "维迦",
-    "DA_18_Veigar": "维迦",
-    "TFT18_Vi": "蔚",
-    "DA_Vi18": "蔚",
-    "TFT18_Warwick": "沃里克",
-    "DA_18_Warwick": "沃里克",
-    "TFT18_Xayah": "霞",
-    "DA_18_Xayah": "霞",
-    "TFT18_Yorick": "约里克",
-    "DA_18_Yorick": "约里克",
-    "TFT18_Yorick_Spirit": "夜幽游灵",
-    "DA_18_Yorick_Spirit": "夜幽游灵",
-    "TFT18_Yunara": "芸阿娜",
-    "DA_18_Yunara": "芸阿娜",
-    "TFT18_Zyra": "婕拉",
-    "DA_18_Zyra": "婕拉",
-    "TFT18_Elderwood_TreeSummon": "生命花",
-    "DA_Elderwood18_Lifeblossom": "生命花",
-    "DA_Elderwood18_StonebarkTree": "生命花",
-    "TFT18_Elderwood_GolemSummon": "深林守卫",
-    "DA_Elderwood18_Protector": "深林守卫",
-    "TFT18_SprykinSummonMelee": "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。",
-    "DA_18_SprykinAugmentSummonMelee": "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。",
-    "TFT18_SprykinSummonRanged": "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。",
-    "DA_18_SprykinAugmentSummonRanged": "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。",
-    "DA_AluneUniqueTrait18": "月华神女",
-    "DA_AluneUniqueTrait18_1": "月华神女 (1)",
-    "DA_AluneUniqueTrait18_2": "月华神女 (2)",
-    "DA_AluneUniqueTrait18_3": "月华神女 (3)",
-    "DA_AluneUniqueTrait18_4": "月华神女 (4)",
-    "DA_AluneUniqueTrait18_5": "月华神女 (5)",
-    "DA_AluneUniqueTrait18_6": "月华神女 (6)",
-    "DA_AluneUniqueTrait18_7": "月华神女 (7)",
-    "DA_AluneUniqueTrait18_8": "月华神女 (8)",
-    "DA_AluneUniqueTrait18_9": "月华神女 (9)",
-    "DA_DravenUniqueTrait18": "赏金猎人",
-    "DA_DravenUniqueTrait18_1": "赏金猎人 (1)",
-    "DA_DravenUniqueTrait18_2": "赏金猎人 (2)",
-    "DA_DravenUniqueTrait18_3": "赏金猎人 (3)",
-    "DA_DravenUniqueTrait18_4": "赏金猎人 (4)",
-    "DA_DravenUniqueTrait18_5": "赏金猎人 (5)",
-    "DA_DravenUniqueTrait18_6": "赏金猎人 (6)",
-    "DA_DravenUniqueTrait18_7": "赏金猎人 (7)",
-    "DA_DravenUniqueTrait18_8": "赏金猎人 (8)",
-    "DA_DravenUniqueTrait18_9": "赏金猎人 (9)",
-    "DA_18_ApexPredator": "顶级掠食者",
-    "DA_18_ApexPredator_1": "顶级掠食者 (1)",
-    "DA_18_ApexPredator_2": "顶级掠食者 (2)",
-    "DA_18_ApexPredator_3": "顶级掠食者 (3)",
-    "DA_18_ApexPredator_4": "顶级掠食者 (4)",
-    "DA_18_ApexPredator_5": "顶级掠食者 (5)",
-    "DA_18_ApexPredator_6": "顶级掠食者 (6)",
-    "DA_18_ApexPredator_7": "顶级掠食者 (7)",
-    "DA_18_ApexPredator_8": "顶级掠食者 (8)",
-    "DA_18_ApexPredator_9": "顶级掠食者 (9)",
-    "DA_18_Greenfather": "翠神",
-    "DA_18_Greenfather_1": "翠神 (1)",
-    "DA_18_Greenfather_2": "翠神 (2)",
-    "DA_18_Greenfather_3": "翠神 (3)",
-    "DA_18_Greenfather_4": "翠神 (4)",
-    "DA_18_Greenfather_5": "翠神 (5)",
-    "DA_18_Greenfather_6": "翠神 (6)",
-    "DA_18_Greenfather_7": "翠神 (7)",
-    "DA_18_Greenfather_8": "翠神 (8)",
-    "DA_18_Greenfather_9": "翠神 (9)",
-    "DA_18_LuxUniqueTrait": "自然之力！大元素使",
-    "DA_18_LuxUniqueTrait_1": "自然之力！大元素使 (1)",
-    "DA_18_LuxUniqueTrait_2": "自然之力！大元素使 (2)",
-    "DA_18_LuxUniqueTrait_3": "自然之力！大元素使 (3)",
-    "DA_18_LuxUniqueTrait_4": "自然之力！大元素使 (4)",
-    "DA_18_LuxUniqueTrait_5": "自然之力！大元素使 (5)",
-    "DA_18_LuxUniqueTrait_6": "自然之力！大元素使 (6)",
-    "DA_18_LuxUniqueTrait_7": "自然之力！大元素使 (7)",
-    "DA_18_LuxUniqueTrait_8": "自然之力！大元素使 (8)",
-    "DA_18_LuxUniqueTrait_9": "自然之力！大元素使 (9)",
-    "DA_18_Maokai_UniqueTrait": "远古树精",
-    "DA_18_Maokai_UniqueTrait_1": "远古树精 (1)",
-    "DA_18_Maokai_UniqueTrait_2": "远古树精 (2)",
-    "DA_18_Maokai_UniqueTrait_3": "远古树精 (3)",
-    "DA_18_Maokai_UniqueTrait_4": "远古树精 (4)",
-    "DA_18_Maokai_UniqueTrait_5": "远古树精 (5)",
-    "DA_18_Maokai_UniqueTrait_6": "远古树精 (6)",
-    "DA_18_Maokai_UniqueTrait_7": "远古树精 (7)",
-    "DA_18_Maokai_UniqueTrait_8": "远古树精 (8)",
-    "DA_18_Maokai_UniqueTrait_9": "远古树精 (9)",
-    "TFT18_Prowler": "狂野女猎手",
-    "TFT18_Prowler_1": "狂野女猎手 (1)",
-    "TFT18_Prowler_2": "狂野女猎手 (2)",
-    "TFT18_Prowler_3": "狂野女猎手 (3)",
-    "TFT18_Prowler_4": "狂野女猎手 (4)",
-    "TFT18_Prowler_5": "狂野女猎手 (5)",
-    "TFT18_Prowler_6": "狂野女猎手 (6)",
-    "TFT18_Prowler_7": "狂野女猎手 (7)",
-    "TFT18_Prowler_8": "狂野女猎手 (8)",
-    "TFT18_Prowler_9": "狂野女猎手 (9)",
-    "DA_18_ZyraUniqueTrait": "荆棘之兴",
-    "DA_18_ZyraUniqueTrait_1": "荆棘之兴 (1)",
-    "DA_18_ZyraUniqueTrait_2": "荆棘之兴 (2)",
-    "DA_18_ZyraUniqueTrait_3": "荆棘之兴 (3)",
-    "DA_18_ZyraUniqueTrait_4": "荆棘之兴 (4)",
-    "DA_18_ZyraUniqueTrait_5": "荆棘之兴 (5)",
-    "DA_18_ZyraUniqueTrait_6": "荆棘之兴 (6)",
-    "DA_18_ZyraUniqueTrait_7": "荆棘之兴 (7)",
-    "DA_18_ZyraUniqueTrait_8": "荆棘之兴 (8)",
-    "DA_18_ZyraUniqueTrait_9": "荆棘之兴 (9)",
-    "DA_18_Adaptor": "魔战士",
-    "DA_18_Adaptor_1": "魔战士 (1)",
-    "DA_18_Adaptor_2": "魔战士 (2)",
-    "DA_18_Adaptor_3": "魔战士 (3)",
-    "DA_18_Adaptor_4": "魔战士 (4)",
-    "DA_18_Adaptor_5": "魔战士 (5)",
-    "DA_18_Adaptor_6": "魔战士 (6)",
-    "DA_18_Adaptor_7": "魔战士 (7)",
-    "DA_18_Adaptor_8": "魔战士 (8)",
-    "DA_18_Adaptor_9": "魔战士 (9)",
-    "DA_18_Battlemage": "魔岩巨兽",
-    "DA_18_Battlemage_1": "魔岩巨兽 (1)",
-    "DA_18_Battlemage_2": "魔岩巨兽 (2)",
-    "DA_18_Battlemage_3": "魔岩巨兽 (3)",
-    "DA_18_Battlemage_4": "魔岩巨兽 (4)",
-    "DA_18_Battlemage_5": "魔岩巨兽 (5)",
-    "DA_18_Battlemage_6": "魔岩巨兽 (6)",
-    "DA_18_Battlemage_7": "魔岩巨兽 (7)",
-    "DA_18_Battlemage_8": "魔岩巨兽 (8)",
-    "DA_18_Battlemage_9": "魔岩巨兽 (9)",
-    "DA_18_Blackthorn": "黑荆棘",
-    "DA_18_Blackthorn_1": "黑荆棘 (1)",
-    "DA_18_Blackthorn_2": "黑荆棘 (2)",
-    "DA_18_Blackthorn_3": "黑荆棘 (3)",
-    "DA_18_Blackthorn_4": "黑荆棘 (4)",
-    "DA_18_Blackthorn_5": "黑荆棘 (5)",
-    "DA_18_Blackthorn_6": "黑荆棘 (6)",
-    "DA_18_Blackthorn_7": "黑荆棘 (7)",
-    "DA_18_Blackthorn_8": "黑荆棘 (8)",
-    "DA_18_Blackthorn_9": "黑荆棘 (9)",
-    "DA_18_Blossom": "灵魂莲华",
-    "DA_18_Blossom_1": "灵魂莲华 (1)",
-    "DA_18_Blossom_2": "灵魂莲华 (2)",
-    "DA_18_Blossom_3": "灵魂莲华 (3)",
-    "DA_18_Blossom_4": "灵魂莲华 (4)",
-    "DA_18_Blossom_5": "灵魂莲华 (5)",
-    "DA_18_Blossom_6": "灵魂莲华 (6)",
-    "DA_18_Blossom_7": "灵魂莲华 (7)",
-    "DA_18_Blossom_8": "灵魂莲华 (8)",
-    "DA_18_Blossom_9": "灵魂莲华 (9)",
-    "DA_18_Brawler": "斗士",
-    "DA_18_Brawler_1": "斗士 (1)",
-    "DA_18_Brawler_2": "斗士 (2)",
-    "DA_18_Brawler_3": "斗士 (3)",
-    "DA_18_Brawler_4": "斗士 (4)",
-    "DA_18_Brawler_5": "斗士 (5)",
-    "DA_18_Brawler_6": "斗士 (6)",
-    "DA_18_Brawler_7": "斗士 (7)",
-    "DA_18_Brawler_8": "斗士 (8)",
-    "DA_18_Brawler_9": "斗士 (9)",
-    "DA_18_Caustic": "帝王斑蝶",
-    "DA_18_Caustic_1": "帝王斑蝶 (1)",
-    "DA_18_Caustic_2": "帝王斑蝶 (2)",
-    "DA_18_Caustic_3": "帝王斑蝶 (3)",
-    "DA_18_Caustic_4": "帝王斑蝶 (4)",
-    "DA_18_Caustic_5": "帝王斑蝶 (5)",
-    "DA_18_Caustic_6": "帝王斑蝶 (6)",
-    "DA_18_Caustic_7": "帝王斑蝶 (7)",
-    "DA_18_Caustic_8": "帝王斑蝶 (8)",
-    "DA_18_Caustic_9": "帝王斑蝶 (9)",
-    "DA_18_Coven": "魔女",
-    "DA_18_Coven_1": "魔女 (1)",
-    "DA_18_Coven_2": "魔女 (2)",
-    "DA_18_Coven_3": "魔女 (3)",
-    "DA_18_Coven_4": "魔女 (4)",
-    "DA_18_Coven_5": "魔女 (5)",
-    "DA_18_Coven_6": "魔女 (6)",
-    "DA_18_Coven_7": "魔女 (7)",
-    "DA_18_Coven_8": "魔女 (8)",
-    "DA_18_Coven_9": "魔女 (9)",
-    "DA_18_Defender": "护卫",
-    "DA_18_Defender_1": "护卫 (1)",
-    "DA_18_Defender_2": "护卫 (2)",
-    "DA_18_Defender_3": "护卫 (3)",
-    "DA_18_Defender_4": "护卫 (4)",
-    "DA_18_Defender_5": "护卫 (5)",
-    "DA_18_Defender_6": "护卫 (6)",
-    "DA_18_Defender_7": "护卫 (7)",
-    "DA_18_Defender_8": "护卫 (8)",
-    "DA_18_Defender_9": "护卫 (9)",
-    "DA_18_Eclipse": "日月双蚀",
-    "DA_18_Eclipse_1": "日月双蚀 (1)",
-    "DA_18_Eclipse_2": "日月双蚀 (2)",
-    "DA_18_Eclipse_3": "日月双蚀 (3)",
-    "DA_18_Eclipse_4": "日月双蚀 (4)",
-    "DA_18_Eclipse_5": "日月双蚀 (5)",
-    "DA_18_Eclipse_6": "日月双蚀 (6)",
-    "DA_18_Eclipse_7": "日月双蚀 (7)",
-    "DA_18_Eclipse_8": "日月双蚀 (8)",
-    "DA_18_Eclipse_9": "日月双蚀 (9)",
-    "DA_18_Elderwood": "永恒之森",
-    "DA_18_Elderwood_1": "永恒之森 (1)",
-    "DA_18_Elderwood_2": "永恒之森 (2)",
-    "DA_18_Elderwood_3": "永恒之森 (3)",
-    "DA_18_Elderwood_4": "永恒之森 (4)",
-    "DA_18_Elderwood_5": "永恒之森 (5)",
-    "DA_18_Elderwood_6": "永恒之森 (6)",
-    "DA_18_Elderwood_7": "永恒之森 (7)",
-    "DA_18_Elderwood_8": "永恒之森 (8)",
-    "DA_18_Elderwood_9": "永恒之森 (9)",
-    "DA_Emerald18": "宝石骑士",
-    "DA_Emerald18_1": "宝石骑士 (1)",
-    "DA_Emerald18_2": "宝石骑士 (2)",
-    "DA_Emerald18_3": "宝石骑士 (3)",
-    "DA_Emerald18_4": "宝石骑士 (4)",
-    "DA_Emerald18_5": "宝石骑士 (5)",
-    "DA_Emerald18_6": "宝石骑士 (6)",
-    "DA_Emerald18_7": "宝石骑士 (7)",
-    "DA_Emerald18_8": "宝石骑士 (8)",
-    "DA_Emerald18_9": "宝石骑士 (9)",
-    "DA_18_Executioner": "裁决使",
-    "DA_18_Executioner_1": "裁决使 (1)",
-    "DA_18_Executioner_2": "裁决使 (2)",
-    "DA_18_Executioner_3": "裁决使 (3)",
-    "DA_18_Executioner_4": "裁决使 (4)",
-    "DA_18_Executioner_5": "裁决使 (5)",
-    "DA_18_Executioner_6": "裁决使 (6)",
-    "DA_18_Executioner_7": "裁决使 (7)",
-    "DA_18_Executioner_8": "裁决使 (8)",
-    "DA_18_Executioner_9": "裁决使 (9)",
-    "DA_18_Fae": "花仙子",
-    "DA_18_Fae_1": "花仙子 (1)",
-    "DA_18_Fae_2": "花仙子 (2)",
-    "DA_18_Fae_3": "花仙子 (3)",
-    "DA_18_Fae_4": "花仙子 (4)",
-    "DA_18_Fae_5": "花仙子 (5)",
-    "DA_18_Fae_6": "花仙子 (6)",
-    "DA_18_Fae_7": "花仙子 (7)",
-    "DA_18_Fae_8": "花仙子 (8)",
-    "DA_18_Fae_9": "花仙子 (9)",
-    "DA_FloraFatalis18": "绝命花妖",
-    "DA_FloraFatalis18_1": "绝命花妖 (1)",
-    "DA_FloraFatalis18_2": "绝命花妖 (2)",
-    "DA_FloraFatalis18_3": "绝命花妖 (3)",
-    "DA_FloraFatalis18_4": "绝命花妖 (4)",
-    "DA_FloraFatalis18_5": "绝命花妖 (5)",
-    "DA_FloraFatalis18_6": "绝命花妖 (6)",
-    "DA_FloraFatalis18_7": "绝命花妖 (7)",
-    "DA_FloraFatalis18_8": "绝命花妖 (8)",
-    "DA_FloraFatalis18_9": "绝命花妖 (9)",
-    "DA_18_Hunter": "猎人",
-    "DA_18_Hunter_1": "猎人 (1)",
-    "DA_18_Hunter_2": "猎人 (2)",
-    "DA_18_Hunter_3": "猎人 (3)",
-    "DA_18_Hunter_4": "猎人 (4)",
-    "DA_18_Hunter_5": "猎人 (5)",
-    "DA_18_Hunter_6": "猎人 (6)",
-    "DA_18_Hunter_7": "猎人 (7)",
-    "DA_18_Hunter_8": "猎人 (8)",
-    "DA_18_Hunter_9": "猎人 (9)",
-    "DA_18_Inferno": "地狱火",
-    "DA_18_Inferno_1": "地狱火 (1)",
-    "DA_18_Inferno_2": "地狱火 (2)",
-    "DA_18_Inferno_3": "地狱火 (3)",
-    "DA_18_Inferno_4": "地狱火 (4)",
-    "DA_18_Inferno_5": "地狱火 (5)",
-    "DA_18_Inferno_6": "地狱火 (6)",
-    "DA_18_Inferno_7": "地狱火 (7)",
-    "DA_18_Inferno_8": "地狱火 (8)",
-    "DA_18_Inferno_9": "地狱火 (9)",
-    "DA_18_Invoker": "神谕",
-    "DA_18_Invoker_1": "神谕 (1)",
-    "DA_18_Invoker_2": "神谕 (2)",
-    "DA_18_Invoker_3": "神谕 (3)",
-    "DA_18_Invoker_4": "神谕 (4)",
-    "DA_18_Invoker_5": "神谕 (5)",
-    "DA_18_Invoker_6": "神谕 (6)",
-    "DA_18_Invoker_7": "神谕 (7)",
-    "DA_18_Invoker_8": "神谕 (8)",
-    "DA_18_Invoker_9": "神谕 (9)",
-    "DA_Juggernaut18": "主宰",
-    "DA_Juggernaut18_1": "主宰 (1)",
-    "DA_Juggernaut18_2": "主宰 (2)",
-    "DA_Juggernaut18_3": "主宰 (3)",
-    "DA_Juggernaut18_4": "主宰 (4)",
-    "DA_Juggernaut18_5": "主宰 (5)",
-    "DA_Juggernaut18_6": "主宰 (6)",
-    "DA_Juggernaut18_7": "主宰 (7)",
-    "DA_Juggernaut18_8": "主宰 (8)",
-    "DA_Juggernaut18_9": "主宰 (9)",
-    "DA_18_Lunar": "月蚀骑士",
-    "DA_18_Lunar_1": "月蚀骑士 (1)",
-    "DA_18_Lunar_2": "月蚀骑士 (2)",
-    "DA_18_Lunar_3": "月蚀骑士 (3)",
-    "DA_18_Lunar_4": "月蚀骑士 (4)",
-    "DA_18_Lunar_5": "月蚀骑士 (5)",
-    "DA_18_Lunar_6": "月蚀骑士 (6)",
-    "DA_18_Lunar_7": "月蚀骑士 (7)",
-    "DA_18_Lunar_8": "月蚀骑士 (8)",
-    "DA_18_Lunar_9": "月蚀骑士 (9)",
-    "DA_Primal18": "野兽之灵",
-    "DA_Primal18_1": "野兽之灵 (1)",
-    "DA_Primal18_2": "野兽之灵 (2)",
-    "DA_Primal18_3": "野兽之灵 (3)",
-    "DA_Primal18_4": "野兽之灵 (4)",
-    "DA_Primal18_5": "野兽之灵 (5)",
-    "DA_Primal18_6": "野兽之灵 (6)",
-    "DA_Primal18_7": "野兽之灵 (7)",
-    "DA_Primal18_8": "野兽之灵 (8)",
-    "DA_Primal18_9": "野兽之灵 (9)",
-    "DA_18_Rapidfire": "迅捷射手",
-    "DA_18_Rapidfire_1": "迅捷射手 (1)",
-    "DA_18_Rapidfire_2": "迅捷射手 (2)",
-    "DA_18_Rapidfire_3": "迅捷射手 (3)",
-    "DA_18_Rapidfire_4": "迅捷射手 (4)",
-    "DA_18_Rapidfire_5": "迅捷射手 (5)",
-    "DA_18_Rapidfire_6": "迅捷射手 (6)",
-    "DA_18_Rapidfire_7": "迅捷射手 (7)",
-    "DA_18_Rapidfire_8": "迅捷射手 (8)",
-    "DA_18_Rapidfire_9": "迅捷射手 (9)",
-    "DA_Riftbeast18": "峡谷野怪",
-    "DA_Riftbeast18_1": "峡谷野怪 (1)",
-    "DA_Riftbeast18_2": "峡谷野怪 (2)",
-    "DA_Riftbeast18_3": "峡谷野怪 (3)",
-    "DA_Riftbeast18_4": "峡谷野怪 (4)",
-    "DA_Riftbeast18_5": "峡谷野怪 (5)",
-    "DA_Riftbeast18_6": "峡谷野怪 (6)",
-    "DA_Riftbeast18_7": "峡谷野怪 (7)",
-    "DA_Riftbeast18_8": "峡谷野怪 (8)",
-    "DA_Riftbeast18_9": "峡谷野怪 (9)",
-    "DA_18_Rival": "宿敌",
-    "DA_18_Rival_1": "宿敌 (1)",
-    "DA_18_Rival_2": "宿敌 (2)",
-    "DA_18_Rival_3": "宿敌 (3)",
-    "DA_18_Rival_4": "宿敌 (4)",
-    "DA_18_Rival_5": "宿敌 (5)",
-    "DA_18_Rival_6": "宿敌 (6)",
-    "DA_18_Rival_7": "宿敌 (7)",
-    "DA_18_Rival_8": "宿敌 (8)",
-    "DA_18_Rival_9": "宿敌 (9)",
-    "DA_18_Slayer": "狂战士",
-    "DA_18_Slayer_1": "狂战士 (1)",
-    "DA_18_Slayer_2": "狂战士 (2)",
-    "DA_18_Slayer_3": "狂战士 (3)",
-    "DA_18_Slayer_4": "狂战士 (4)",
-    "DA_18_Slayer_5": "狂战士 (5)",
-    "DA_18_Slayer_6": "狂战士 (6)",
-    "DA_18_Slayer_7": "狂战士 (7)",
-    "DA_18_Slayer_8": "狂战士 (8)",
-    "DA_18_Slayer_9": "狂战士 (9)",
-    "DA_18_Solar": "日蚀骑士",
-    "DA_18_Solar_1": "日蚀骑士 (1)",
-    "DA_18_Solar_2": "日蚀骑士 (2)",
-    "DA_18_Solar_3": "日蚀骑士 (3)",
-    "DA_18_Solar_4": "日蚀骑士 (4)",
-    "DA_18_Solar_5": "日蚀骑士 (5)",
-    "DA_18_Solar_6": "日蚀骑士 (6)",
-    "DA_18_Solar_7": "日蚀骑士 (7)",
-    "DA_18_Solar_8": "日蚀骑士 (8)",
-    "DA_18_Solar_9": "日蚀骑士 (9)",
-    "DA_18_Spellweaver": "法师",
-    "DA_18_Spellweaver_1": "法师 (1)",
-    "DA_18_Spellweaver_2": "法师 (2)",
-    "DA_18_Spellweaver_3": "法师 (3)",
-    "DA_18_Spellweaver_4": "法师 (4)",
-    "DA_18_Spellweaver_5": "法师 (5)",
-    "DA_18_Spellweaver_6": "法师 (6)",
-    "DA_18_Spellweaver_7": "法师 (7)",
-    "DA_18_Spellweaver_8": "法师 (8)",
-    "DA_18_Spellweaver_9": "法师 (9)",
-    "DA_18_Sprykin": "约德尔人和朋友",
-    "DA_18_Sprykin_1": "约德尔人和朋友 (1)",
-    "DA_18_Sprykin_2": "约德尔人和朋友 (2)",
-    "DA_18_Sprykin_3": "约德尔人和朋友 (3)",
-    "DA_18_Sprykin_4": "约德尔人和朋友 (4)",
-    "DA_18_Sprykin_5": "约德尔人和朋友 (5)",
-    "DA_18_Sprykin_6": "约德尔人和朋友 (6)",
-    "DA_18_Sprykin_7": "约德尔人和朋友 (7)",
-    "DA_18_Sprykin_8": "约德尔人和朋友 (8)",
-    "DA_18_Sprykin_9": "约德尔人和朋友 (9)",
-    "DA_18_Summoner": "召唤师",
-    "DA_18_Summoner_1": "召唤师 (1)",
-    "DA_18_Summoner_2": "召唤师 (2)",
-    "DA_18_Summoner_3": "召唤师 (3)",
-    "DA_18_Summoner_4": "召唤师 (4)",
-    "DA_18_Summoner_5": "召唤师 (5)",
-    "DA_18_Summoner_6": "召唤师 (6)",
-    "DA_18_Summoner_7": "召唤师 (7)",
-    "DA_18_Summoner_8": "召唤师 (8)",
-    "DA_18_Summoner_9": "召唤师 (9)",
-    "DA_18_Vanguard": "重装战士",
-    "DA_18_Vanguard_1": "重装战士 (1)",
-    "DA_18_Vanguard_2": "重装战士 (2)",
-    "DA_18_Vanguard_3": "重装战士 (3)",
-    "DA_18_Vanguard_4": "重装战士 (4)",
-    "DA_18_Vanguard_5": "重装战士 (5)",
-    "DA_18_Vanguard_6": "重装战士 (6)",
-    "DA_18_Vanguard_7": "重装战士 (7)",
-    "DA_18_Vanguard_8": "重装战士 (8)",
-    "DA_18_Vanguard_9": "重装战士 (9)"
+    "DA_TrainingDummy": "训练假人",
+    "DA_19_Ahri": "阿狸",
+    "DA_Ahri19": "阿狸",
+    "DA_AkaliKDA19": "阿卡丽",
+    "DA_Akali_TrueDamage19": "阿卡丽",
+    "DA_Akali_TrueDamage19_3StarCopy": "阿卡丽",
+    "DA_Alistar19": "阿利斯塔",
+    "DA_Alune19": "拉露恩",
+    "DA_Amumu19": "阿木木",
+    "DA_Annie19": "安妮",
+    "DA_Annie19_HeroAugment_Override": "安妮",
+    "DA_Aphelios19": "厄斐琉斯",
+    "DA_Ashe19": "艾希",
+    "DA_Aurora19": "阿萝拉",
+    "DA_Bard19": "巴德",
+    "Meep": "木灵！(卖掉我们换取经验！)",
+    "DA_Bard19_Meeps": "木灵！(卖掉我们换取经验！)",
+    "DA_BaronNashor19_Accordian": "手风琴",
+    "TFT19_BaronNashor_Accordion": "手风琴",
+    "DA_BaronNashor19_AccordianCombat": "手风琴",
+    "DA_BaronNashor19_Banjo": "大提琴",
+    "TFT19_BaronNashor_Banjo": "大提琴",
+    "DA_BaronNashor19_BanjoCombat": "大提琴",
+    "DA_BaronNashor19": "纳什男爵",
+    "DA_BaronNashor19_Drum": "鼓",
+    "TFT19_BaronNashor_Drum": "鼓",
+    "DA_BaronNashor19_DrumCombat": "鼓",
+    "DA_BaronNashor19_RiftHerald": "即兴先锋",
+    "TFT19_BaronNashor_RiftHerald": "即兴先锋",
+    "DA_BaronNashor19_RiftHeraldCombat": "即兴先锋",
+    "DA_BaronNashor19_Trumpet": "小号",
+    "TFT19_BaronNashor_Trumpet": "小号",
+    "DA_BaronNashor19_TrumpetCombat": "小号",
+    "DA_Braum19": "布隆",
+    "DA_Briar19": "贝蕾亚",
+    "DA_Camille19": "卡蜜尔",
+    "TFT19_Chogath": "吞噬万曲之兽",
+    "DA_Chogath19": "吞噬万曲之兽",
+    "DA_Draven19": "德莱文",
+    "DA_DrMundo19": "蒙多医生",
+    "DA_Ekko19": "艾克",
+    "TFT19_Elise": "伊莉丝",
+    "DA_Elise19_HeroAugment_Override": "伊莉丝",
+    "DA_Elise19_Spider": "伊莉丝",
+    "DA_Elise19": "伊莉丝",
+    "DA_Evelynn19": "伊芙琳",
+    "DA_Ezreal19": "伊泽瑞尔",
+    "DA_Galio19": "加里奥",
+    "DA_Garen19": "盖伦",
+    "DA_Gnar19": "纳尔",
+    "DA_Gragas19": "古拉加斯",
+    "DA_Graves19": "格雷福斯",
+    "DA_Gwen19": "格温",
+    "DA_Illaoi19": "俄洛伊",
+    "DA_Janna19": "迦娜",
+    "DA_Jax19": "贾克斯",
+    "DA_Jhin19": "烬",
+    "DA_Jinx19": "金克丝",
+    "DA_Kaisa19": "卡莎",
+    "DA_Karthus19": "卡尔萨斯",
+    "DA_Katarina19": "卡特琳娜",
+    "DA_Kayle19": "凯尔",
+    "DA_Kayn19": "凯隐",
+    "DA_Kennen19": "凯南",
+    "DA_Kennen19_HeroAugment_Override": "凯南",
+    "DA_Kobuko19": "可酷伯",
+    "DA_KSante19": "奎桑提",
+    "DA_LeeSin19": "李青",
+    "DA_Leona19": "蕾欧娜",
+    "DA_Lillia19": "莉莉娅",
+    "DA_Lillia19_HeroAugmentOverride": "莉莉娅",
+    "DA_Locke19": "洛克",
+    "DA_Lucian19": "卢锡安",
+    "DA_Lulu19": "璐璐",
+    "DA_Lux19": "拉克丝",
+    "DA_Malzahar19": "玛尔扎哈",
+    "DA_Mel19": "梅尔",
+    "DA_MissFortune19": "厄运小姐",
+    "DA_Mordekaiser19": "莫德凯撒",
+    "DA_Nasus19": "内瑟斯",
+    "DA_Neeko19": "妮蔻",
+    "DA_Nidalee19": "奈德丽",
+    "TFT19_Nidalee_Cougar": "奈德丽",
+    "DA_Nidalee19_Cougar": "奈德丽",
+    "DA_Nunu19": "努努和威朗普",
+    "DA_Olaf19": "奥拉夫",
+    "DA_Olaf19_HeroAugment_Override": "奥拉夫",
+    "TFT19_Demonvision_InfernalIdol": "地狱偶像",
+    "DA_3StarPyke_InfernalIdol": "地狱偶像",
+    "DA_Demonvision19_InfernalIdol": "地狱偶像",
+    "DA_Pyke19": "派克",
+    "DA_Qiyana19": "奇亚娜",
+    "DA_Rakan19": "洛",
+    "DA_Rell19": "芮尔",
+    "DA_Rell19_3StarHorse": "芮尔",
+    "DA_RenataGlasc19": "烈娜塔·戈拉斯克",
+    "DA_Renekton19": "雷克顿",
+    "DA_Renekton19_HeroAugment_Override": "雷克顿",
+    "DA_Samira19": "莎弥拉",
+    "DA_Senna19": "赛娜",
+    "DA_Seraphine19_Indie": "萨勒芬妮",
+    "DA_SeraphineIndie19": "萨勒芬妮",
+    "TFT19_Seraphine": "萨勒芬妮",
+    "DA_SeraphineRisingStar19": "萨勒芬妮",
+    "DA_SeraphineSuperstar19": "萨勒芬妮",
+    "DA_Sett19": "瑟提",
+    "DA_Sett19_HeroAugment_Override": "瑟提",
+    "DA_Shyvana19": "希瓦娜",
+    "TFT_Shyvana19": "希瓦娜",
+    "DA_Shyvana19_Dragon": "希瓦娜",
+    "DA_Smeech19": "史密奇",
+    "DA_Sona19": "娑娜",
+    "DA_Sona19_Heartsteel": "娑娜",
+    "DA_Sona19_IonicSpark": "娑娜",
+    "DA_Sona19_KDA": "娑娜",
+    "DA_Sona19_Pentakill": "娑娜",
+    "DA_Sona19_TrueDamage": "娑娜",
+    "DA_Swain19": "斯维因",
+    "DA_Syndra19": "辛德拉",
+    "DA_Taliyah19": "塔莉垭",
+    "DA_Taric19": "塔里克",
+    "DA_Teemo19": "提莫",
+    "DA_Thresh19": "锤石",
+    "DA_Tibbers19": "提伯斯",
+    "DA_Tristana19": "崔丝塔娜",
+    "DA_TwistedFate19": "崔斯特",
+    "DA_Varus19": "韦鲁斯",
+    "DA_Vayne19": "薇恩",
+    "DA_Vi19": "蔚",
+    "DA_Viego19": "佛耶戈",
+    "DA_Vladimir19": "弗拉基米尔",
+    "DA_Wukong19": "孙悟空",
+    "DA_Xayah19": "霞",
+    "DA_Yasuo19": "亚索",
+    "DA_Yone19": "永恩",
+    "DA_Yorick19": "约里克",
+    "DA_Yunara19": "芸阿娜",
+    "DA_Yuumi19": "悠米",
+    "DA_Zac19": "扎克",
+    "DA_Zeri19": "泽丽",
+    "DA_Ziggs19": "吉格斯",
+    "DA_Zoe19": "佐伊",
+    "DA_19_IonicSparkFan": "离子火花粉丝",
+    "DA_IonicSpark19_FanBase_B": "离子火花粉丝",
+    "TFT19_Bongos": "邦戈鼓",
+    "DA_OceanSong19_Bongos": "邦戈鼓",
+    "TFT19_Maracas": "砂槌",
+    "DA_OceanSong19_Maracas": "砂槌",
+    "TFT19_Panflute": "排箫",
+    "DA_OceanSong19_Panflute": "排箫",
+    "TFT19_Rainstick": "雨棍",
+    "DA_OceanSong19_Rainstick": "雨棍",
+    "TFT19_Steeldrum": "钢鼓",
+    "DA_OceanSong19_Steeldrum": "钢鼓",
+    "TFT19_Ukelele": "尤克里里",
+    "DA_OceanSong19_Ukelele": "尤克里里",
+    "DA_19_Pentakill_Ghoul": "五杀乐队恶鬼",
+    "DA_Pentakill19_Ghoul": "五杀乐队恶鬼",
+    "DA_Pentakill19_Ghoul_Moshpit": "五杀乐队恶鬼",
+    "DA_19_Pentakill_Maiden": "铁娘子",
+    "DA_Pentakill19_Maiden": "铁娘子",
+    "DA_Pentakill19_Maiden_Moshpit": "铁娘子",
+    "DA_Akali_TrueDamage19_UniqueTrait": "说唱女王",
+    "DA_Akali_TrueDamage19_UniqueTrait_1": "说唱女王 (1)",
+    "DA_Akali_TrueDamage19_UniqueTrait_2": "说唱女王 (2)",
+    "DA_Akali_TrueDamage19_UniqueTrait_3": "说唱女王 (3)",
+    "DA_Akali_TrueDamage19_UniqueTrait_4": "说唱女王 (4)",
+    "DA_Akali_TrueDamage19_UniqueTrait_5": "说唱女王 (5)",
+    "DA_Akali_TrueDamage19_UniqueTrait_6": "说唱女王 (6)",
+    "DA_Akali_TrueDamage19_UniqueTrait_7": "说唱女王 (7)",
+    "DA_Akali_TrueDamage19_UniqueTrait_8": "说唱女王 (8)",
+    "DA_Akali_TrueDamage19_UniqueTrait_9": "说唱女王 (9)",
+    "DA_Alistar19_UniqueTrait": "乡村音乐",
+    "DA_Alistar19_UniqueTrait_1": "乡村音乐 (1)",
+    "DA_Alistar19_UniqueTrait_2": "乡村音乐 (2)",
+    "DA_Alistar19_UniqueTrait_3": "乡村音乐 (3)",
+    "DA_Alistar19_UniqueTrait_4": "乡村音乐 (4)",
+    "DA_Alistar19_UniqueTrait_5": "乡村音乐 (5)",
+    "DA_Alistar19_UniqueTrait_6": "乡村音乐 (6)",
+    "DA_Alistar19_UniqueTrait_7": "乡村音乐 (7)",
+    "DA_Alistar19_UniqueTrait_8": "乡村音乐 (8)",
+    "DA_Alistar19_UniqueTrait_9": "乡村音乐 (9)",
+    "DA_Amumu19_UniqueTrait": "EMO",
+    "DA_Amumu19_UniqueTrait_1": "EMO (1)",
+    "DA_Amumu19_UniqueTrait_2": "EMO (2)",
+    "DA_Amumu19_UniqueTrait_3": "EMO (3)",
+    "DA_Amumu19_UniqueTrait_4": "EMO (4)",
+    "DA_Amumu19_UniqueTrait_5": "EMO (5)",
+    "DA_Amumu19_UniqueTrait_6": "EMO (6)",
+    "DA_Amumu19_UniqueTrait_7": "EMO (7)",
+    "DA_Amumu19_UniqueTrait_8": "EMO (8)",
+    "DA_Amumu19_UniqueTrait_9": "EMO (9)",
+    "DA_BaronNashor19_UniqueTrait": "一只怪乐团",
+    "DA_BaronNashor19_UniqueTrait_1": "一只怪乐团 (1)",
+    "DA_BaronNashor19_UniqueTrait_2": "一只怪乐团 (2)",
+    "DA_BaronNashor19_UniqueTrait_3": "一只怪乐团 (3)",
+    "DA_BaronNashor19_UniqueTrait_4": "一只怪乐团 (4)",
+    "DA_BaronNashor19_UniqueTrait_5": "一只怪乐团 (5)",
+    "DA_BaronNashor19_UniqueTrait_6": "一只怪乐团 (6)",
+    "DA_BaronNashor19_UniqueTrait_7": "一只怪乐团 (7)",
+    "DA_BaronNashor19_UniqueTrait_8": "一只怪乐团 (8)",
+    "DA_BaronNashor19_UniqueTrait_9": "一只怪乐团 (9)",
+    "DA_DrMundo19_UniqueTrait": "唱片大亨",
+    "DA_DrMundo19_UniqueTrait_1": "唱片大亨 (1)",
+    "DA_DrMundo19_UniqueTrait_2": "唱片大亨 (2)",
+    "DA_DrMundo19_UniqueTrait_3": "唱片大亨 (3)",
+    "DA_DrMundo19_UniqueTrait_4": "唱片大亨 (4)",
+    "DA_DrMundo19_UniqueTrait_5": "唱片大亨 (5)",
+    "DA_DrMundo19_UniqueTrait_6": "唱片大亨 (6)",
+    "DA_DrMundo19_UniqueTrait_7": "唱片大亨 (7)",
+    "DA_DrMundo19_UniqueTrait_8": "唱片大亨 (8)",
+    "DA_DrMundo19_UniqueTrait_9": "唱片大亨 (9)",
+    "DA_Garen19_UniqueTrait": "合成器浪潮",
+    "DA_Garen19_UniqueTrait_1": "合成器浪潮 (1)",
+    "DA_Garen19_UniqueTrait_2": "合成器浪潮 (2)",
+    "DA_Garen19_UniqueTrait_3": "合成器浪潮 (3)",
+    "DA_Garen19_UniqueTrait_4": "合成器浪潮 (4)",
+    "DA_Garen19_UniqueTrait_5": "合成器浪潮 (5)",
+    "DA_Garen19_UniqueTrait_6": "合成器浪潮 (6)",
+    "DA_Garen19_UniqueTrait_7": "合成器浪潮 (7)",
+    "DA_Garen19_UniqueTrait_8": "合成器浪潮 (8)",
+    "DA_Garen19_UniqueTrait_9": "合成器浪潮 (9)",
+    "DA_Gwen19_UniqueTrait": "灵罗吉他",
+    "DA_Gwen19_UniqueTrait_1": "灵罗吉他 (1)",
+    "DA_Gwen19_UniqueTrait_2": "灵罗吉他 (2)",
+    "DA_Gwen19_UniqueTrait_3": "灵罗吉他 (3)",
+    "DA_Gwen19_UniqueTrait_4": "灵罗吉他 (4)",
+    "DA_Gwen19_UniqueTrait_5": "灵罗吉他 (5)",
+    "DA_Gwen19_UniqueTrait_6": "灵罗吉他 (6)",
+    "DA_Gwen19_UniqueTrait_7": "灵罗吉他 (7)",
+    "DA_Gwen19_UniqueTrait_8": "灵罗吉他 (8)",
+    "DA_Gwen19_UniqueTrait_9": "灵罗吉他 (9)",
+    "DA_Janna19_UniqueTrait": "乐风仙子",
+    "DA_Janna19_UniqueTrait_1": "乐风仙子 (1)",
+    "DA_Janna19_UniqueTrait_2": "乐风仙子 (2)",
+    "DA_Janna19_UniqueTrait_3": "乐风仙子 (3)",
+    "DA_Janna19_UniqueTrait_4": "乐风仙子 (4)",
+    "DA_Janna19_UniqueTrait_5": "乐风仙子 (5)",
+    "DA_Janna19_UniqueTrait_6": "乐风仙子 (6)",
+    "DA_Janna19_UniqueTrait_7": "乐风仙子 (7)",
+    "DA_Janna19_UniqueTrait_8": "乐风仙子 (8)",
+    "DA_Janna19_UniqueTrait_9": "乐风仙子 (9)",
+    "DA_Malzahar19_UniqueTrait": "作曲家",
+    "DA_Malzahar19_UniqueTrait_1": "作曲家 (1)",
+    "DA_Malzahar19_UniqueTrait_2": "作曲家 (2)",
+    "DA_Malzahar19_UniqueTrait_3": "作曲家 (3)",
+    "DA_Malzahar19_UniqueTrait_4": "作曲家 (4)",
+    "DA_Malzahar19_UniqueTrait_5": "作曲家 (5)",
+    "DA_Malzahar19_UniqueTrait_6": "作曲家 (6)",
+    "DA_Malzahar19_UniqueTrait_7": "作曲家 (7)",
+    "DA_Malzahar19_UniqueTrait_8": "作曲家 (8)",
+    "DA_Malzahar19_UniqueTrait_9": "作曲家 (9)",
+    "DA_MissFortune19_UniqueTrait": "8比特音乐",
+    "DA_MissFortune19_UniqueTrait_1": "8比特音乐 (1)",
+    "DA_MissFortune19_UniqueTrait_2": "8比特音乐 (2)",
+    "DA_MissFortune19_UniqueTrait_3": "8比特音乐 (3)",
+    "DA_MissFortune19_UniqueTrait_4": "8比特音乐 (4)",
+    "DA_MissFortune19_UniqueTrait_5": "8比特音乐 (5)",
+    "DA_MissFortune19_UniqueTrait_6": "8比特音乐 (6)",
+    "DA_MissFortune19_UniqueTrait_7": "8比特音乐 (7)",
+    "DA_MissFortune19_UniqueTrait_8": "8比特音乐 (8)",
+    "DA_MissFortune19_UniqueTrait_9": "8比特音乐 (9)",
+    "DA_Nidalee19_UniqueTrait": "马里亚奇",
+    "DA_Nidalee19_UniqueTrait_1": "马里亚奇 (1)",
+    "DA_Nidalee19_UniqueTrait_2": "马里亚奇 (2)",
+    "DA_Nidalee19_UniqueTrait_3": "马里亚奇 (3)",
+    "DA_Nidalee19_UniqueTrait_4": "马里亚奇 (4)",
+    "DA_Nidalee19_UniqueTrait_5": "马里亚奇 (5)",
+    "DA_Nidalee19_UniqueTrait_6": "马里亚奇 (6)",
+    "DA_Nidalee19_UniqueTrait_7": "马里亚奇 (7)",
+    "DA_Nidalee19_UniqueTrait_8": "马里亚奇 (8)",
+    "DA_Nidalee19_UniqueTrait_9": "马里亚奇 (9)",
+    "DA_Nunu19_UniqueTrait": "迪斯科",
+    "DA_Nunu19_UniqueTrait_1": "迪斯科 (1)",
+    "DA_Nunu19_UniqueTrait_2": "迪斯科 (2)",
+    "DA_Nunu19_UniqueTrait_3": "迪斯科 (3)",
+    "DA_Nunu19_UniqueTrait_4": "迪斯科 (4)",
+    "DA_Nunu19_UniqueTrait_5": "迪斯科 (5)",
+    "DA_Nunu19_UniqueTrait_6": "迪斯科 (6)",
+    "DA_Nunu19_UniqueTrait_7": "迪斯科 (7)",
+    "DA_Nunu19_UniqueTrait_8": "迪斯科 (8)",
+    "DA_Nunu19_UniqueTrait_9": "迪斯科 (9)",
+    "DA_Rakan19_UniqueTrait": "幻翎BOYS",
+    "DA_Rakan19_UniqueTrait_1": "幻翎BOYS (1)",
+    "DA_Rakan19_UniqueTrait_2": "幻翎BOYS (2)",
+    "DA_Rakan19_UniqueTrait_3": "幻翎BOYS (3)",
+    "DA_Rakan19_UniqueTrait_4": "幻翎BOYS (4)",
+    "DA_Rakan19_UniqueTrait_5": "幻翎BOYS (5)",
+    "DA_Rakan19_UniqueTrait_6": "幻翎BOYS (6)",
+    "DA_Rakan19_UniqueTrait_7": "幻翎BOYS (7)",
+    "DA_Rakan19_UniqueTrait_8": "幻翎BOYS (8)",
+    "DA_Rakan19_UniqueTrait_9": "幻翎BOYS (9)",
+    "DA_Rell19_UniqueTrait": "节奏大师",
+    "DA_Rell19_UniqueTrait_1": "节奏大师 (1)",
+    "DA_Rell19_UniqueTrait_2": "节奏大师 (2)",
+    "DA_Rell19_UniqueTrait_3": "节奏大师 (3)",
+    "DA_Rell19_UniqueTrait_4": "节奏大师 (4)",
+    "DA_Rell19_UniqueTrait_5": "节奏大师 (5)",
+    "DA_Rell19_UniqueTrait_6": "节奏大师 (6)",
+    "DA_Rell19_UniqueTrait_7": "节奏大师 (7)",
+    "DA_Rell19_UniqueTrait_8": "节奏大师 (8)",
+    "DA_Rell19_UniqueTrait_9": "节奏大师 (9)",
+    "DA_Seraphine19_IndieTrait": "独立音乐人",
+    "DA_Seraphine19_IndieTrait_1": "独立音乐人 (1)",
+    "DA_Seraphine19_IndieTrait_2": "独立音乐人 (2)",
+    "DA_Seraphine19_IndieTrait_3": "独立音乐人 (3)",
+    "DA_Seraphine19_IndieTrait_4": "独立音乐人 (4)",
+    "DA_Seraphine19_IndieTrait_5": "独立音乐人 (5)",
+    "DA_Seraphine19_IndieTrait_6": "独立音乐人 (6)",
+    "DA_Seraphine19_IndieTrait_7": "独立音乐人 (7)",
+    "DA_Seraphine19_IndieTrait_8": "独立音乐人 (8)",
+    "DA_Seraphine19_IndieTrait_9": "独立音乐人 (9)",
+    "DA_Seraphine19_RisingStarTrait": "明日新星",
+    "DA_Seraphine19_RisingStarTrait_1": "明日新星 (1)",
+    "DA_Seraphine19_RisingStarTrait_2": "明日新星 (2)",
+    "DA_Seraphine19_RisingStarTrait_3": "明日新星 (3)",
+    "DA_Seraphine19_RisingStarTrait_4": "明日新星 (4)",
+    "DA_Seraphine19_RisingStarTrait_5": "明日新星 (5)",
+    "DA_Seraphine19_RisingStarTrait_6": "明日新星 (6)",
+    "DA_Seraphine19_RisingStarTrait_7": "明日新星 (7)",
+    "DA_Seraphine19_RisingStarTrait_8": "明日新星 (8)",
+    "DA_Seraphine19_RisingStarTrait_9": "明日新星 (9)",
+    "DA_Seraphine19_SuperstarTrait": "超级巨星",
+    "DA_Seraphine19_SuperstarTrait_1": "超级巨星 (1)",
+    "DA_Seraphine19_SuperstarTrait_2": "超级巨星 (2)",
+    "DA_Seraphine19_SuperstarTrait_3": "超级巨星 (3)",
+    "DA_Seraphine19_SuperstarTrait_4": "超级巨星 (4)",
+    "DA_Seraphine19_SuperstarTrait_5": "超级巨星 (5)",
+    "DA_Seraphine19_SuperstarTrait_6": "超级巨星 (6)",
+    "DA_Seraphine19_SuperstarTrait_7": "超级巨星 (7)",
+    "DA_Seraphine19_SuperstarTrait_8": "超级巨星 (8)",
+    "DA_Seraphine19_SuperstarTrait_9": "超级巨星 (9)",
+    "DA_Sona19_UniqueTrait": "音乐总监",
+    "DA_Sona19_UniqueTrait_1": "音乐总监 (1)",
+    "DA_Sona19_UniqueTrait_2": "音乐总监 (2)",
+    "DA_Sona19_UniqueTrait_3": "音乐总监 (3)",
+    "DA_Sona19_UniqueTrait_4": "音乐总监 (4)",
+    "DA_Sona19_UniqueTrait_5": "音乐总监 (5)",
+    "DA_Sona19_UniqueTrait_6": "音乐总监 (6)",
+    "DA_Sona19_UniqueTrait_7": "音乐总监 (7)",
+    "DA_Sona19_UniqueTrait_8": "音乐总监 (8)",
+    "DA_Sona19_UniqueTrait_9": "音乐总监 (9)",
+    "DA_Teemo19_UniqueTrait": "气氛大王",
+    "DA_Teemo19_UniqueTrait_1": "气氛大王 (1)",
+    "DA_Teemo19_UniqueTrait_2": "气氛大王 (2)",
+    "DA_Teemo19_UniqueTrait_3": "气氛大王 (3)",
+    "DA_Teemo19_UniqueTrait_4": "气氛大王 (4)",
+    "DA_Teemo19_UniqueTrait_5": "气氛大王 (5)",
+    "DA_Teemo19_UniqueTrait_6": "气氛大王 (6)",
+    "DA_Teemo19_UniqueTrait_7": "气氛大王 (7)",
+    "DA_Teemo19_UniqueTrait_8": "气氛大王 (8)",
+    "DA_Teemo19_UniqueTrait_9": "气氛大王 (9)",
+    "DA_TwistedFate19_UniqueTrait": "探戈",
+    "DA_TwistedFate19_UniqueTrait_1": "探戈 (1)",
+    "DA_TwistedFate19_UniqueTrait_2": "探戈 (2)",
+    "DA_TwistedFate19_UniqueTrait_3": "探戈 (3)",
+    "DA_TwistedFate19_UniqueTrait_4": "探戈 (4)",
+    "DA_TwistedFate19_UniqueTrait_5": "探戈 (5)",
+    "DA_TwistedFate19_UniqueTrait_6": "探戈 (6)",
+    "DA_TwistedFate19_UniqueTrait_7": "探戈 (7)",
+    "DA_TwistedFate19_UniqueTrait_8": "探戈 (8)",
+    "DA_TwistedFate19_UniqueTrait_9": "探戈 (9)",
+    "DA_Zeri19_UniqueTrait": "哥特",
+    "DA_Zeri19_UniqueTrait_1": "哥特 (1)",
+    "DA_Zeri19_UniqueTrait_2": "哥特 (2)",
+    "DA_Zeri19_UniqueTrait_3": "哥特 (3)",
+    "DA_Zeri19_UniqueTrait_4": "哥特 (4)",
+    "DA_Zeri19_UniqueTrait_5": "哥特 (5)",
+    "DA_Zeri19_UniqueTrait_6": "哥特 (6)",
+    "DA_Zeri19_UniqueTrait_7": "哥特 (7)",
+    "DA_Zeri19_UniqueTrait_8": "哥特 (8)",
+    "DA_Zeri19_UniqueTrait_9": "哥特 (9)",
+    "DA_Arcanist19": "法师",
+    "DA_Arcanist19_1": "法师 (1)",
+    "DA_Arcanist19_2": "法师 (2)",
+    "DA_Arcanist19_3": "法师 (3)",
+    "DA_Arcanist19_4": "法师 (4)",
+    "DA_Arcanist19_5": "法师 (5)",
+    "DA_Arcanist19_6": "法师 (6)",
+    "DA_Arcanist19_7": "法师 (7)",
+    "DA_Arcanist19_8": "法师 (8)",
+    "DA_Arcanist19_9": "法师 (9)",
+    "DA_Bodyguard19": "护卫",
+    "DA_Bodyguard19_1": "护卫 (1)",
+    "DA_Bodyguard19_2": "护卫 (2)",
+    "DA_Bodyguard19_3": "护卫 (3)",
+    "DA_Bodyguard19_4": "护卫 (4)",
+    "DA_Bodyguard19_5": "护卫 (5)",
+    "DA_Bodyguard19_6": "护卫 (6)",
+    "DA_Bodyguard19_7": "护卫 (7)",
+    "DA_Bodyguard19_8": "护卫 (8)",
+    "DA_Bodyguard19_9": "护卫 (9)",
+    "DA_Choreographer19": "编舞师",
+    "DA_Choreographer19_1": "编舞师 (1)",
+    "DA_Choreographer19_2": "编舞师 (2)",
+    "DA_Choreographer19_3": "编舞师 (3)",
+    "DA_Choreographer19_4": "编舞师 (4)",
+    "DA_Choreographer19_5": "编舞师 (5)",
+    "DA_Choreographer19_6": "编舞师 (6)",
+    "DA_Choreographer19_7": "编舞师 (7)",
+    "DA_Choreographer19_8": "编舞师 (8)",
+    "DA_Choreographer19_9": "编舞师 (9)",
+    "DA_Collab19": "合奏",
+    "DA_Collab19_1": "合奏 (1)",
+    "DA_Collab19_2": "合奏 (2)",
+    "DA_Collab19_3": "合奏 (3)",
+    "DA_Collab19_4": "合奏 (4)",
+    "DA_Collab19_5": "合奏 (5)",
+    "DA_Collab19_6": "合奏 (6)",
+    "DA_Collab19_7": "合奏 (7)",
+    "DA_Collab19_8": "合奏 (8)",
+    "DA_Collab19_9": "合奏 (9)",
+    "DA_DemonVision19": "摇滚恶魔",
+    "DA_DemonVision19_1": "摇滚恶魔 (1)",
+    "DA_DemonVision19_2": "摇滚恶魔 (2)",
+    "DA_DemonVision19_3": "摇滚恶魔 (3)",
+    "DA_DemonVision19_4": "摇滚恶魔 (4)",
+    "DA_DemonVision19_5": "摇滚恶魔 (5)",
+    "DA_DemonVision19_6": "摇滚恶魔 (6)",
+    "DA_DemonVision19_7": "摇滚恶魔 (7)",
+    "DA_DemonVision19_8": "摇滚恶魔 (8)",
+    "DA_DemonVision19_9": "摇滚恶魔 (9)",
+    "DA_EDM19": "电子舞曲",
+    "DA_EDM19_1": "电子舞曲 (1)",
+    "DA_EDM19_2": "电子舞曲 (2)",
+    "DA_EDM19_3": "电子舞曲 (3)",
+    "DA_EDM19_4": "电子舞曲 (4)",
+    "DA_EDM19_5": "电子舞曲 (5)",
+    "DA_EDM19_6": "电子舞曲 (6)",
+    "DA_EDM19_7": "电子舞曲 (7)",
+    "DA_EDM19_8": "电子舞曲 (8)",
+    "DA_EDM19_9": "电子舞曲 (9)",
+    "DA_Encore19": "安可",
+    "DA_Encore19_1": "安可 (1)",
+    "DA_Encore19_2": "安可 (2)",
+    "DA_Encore19_3": "安可 (3)",
+    "DA_Encore19_4": "安可 (4)",
+    "DA_Encore19_5": "安可 (5)",
+    "DA_Encore19_6": "安可 (6)",
+    "DA_Encore19_7": "安可 (7)",
+    "DA_Encore19_8": "安可 (8)",
+    "DA_Encore19_9": "安可 (9)",
+    "DA_Frontman19": "主唱",
+    "DA_Frontman19_1": "主唱 (1)",
+    "DA_Frontman19_2": "主唱 (2)",
+    "DA_Frontman19_3": "主唱 (3)",
+    "DA_Frontman19_4": "主唱 (4)",
+    "DA_Frontman19_5": "主唱 (5)",
+    "DA_Frontman19_6": "主唱 (6)",
+    "DA_Frontman19_7": "主唱 (7)",
+    "DA_Frontman19_8": "主唱 (8)",
+    "DA_Frontman19_9": "主唱 (9)",
+    "DA_GlitterBomb19": "高能流行",
+    "DA_GlitterBomb19_1": "高能流行 (1)",
+    "DA_GlitterBomb19_2": "高能流行 (2)",
+    "DA_GlitterBomb19_3": "高能流行 (3)",
+    "DA_GlitterBomb19_4": "高能流行 (4)",
+    "DA_GlitterBomb19_5": "高能流行 (5)",
+    "DA_GlitterBomb19_6": "高能流行 (6)",
+    "DA_GlitterBomb19_7": "高能流行 (7)",
+    "DA_GlitterBomb19_8": "高能流行 (8)",
+    "DA_GlitterBomb19_9": "高能流行 (9)",
+    "DA_Heartsteel19": "心之钢",
+    "DA_Heartsteel19_1": "心之钢 (1)",
+    "DA_Heartsteel19_2": "心之钢 (2)",
+    "DA_Heartsteel19_3": "心之钢 (3)",
+    "DA_Heartsteel19_4": "心之钢 (4)",
+    "DA_Heartsteel19_5": "心之钢 (5)",
+    "DA_Heartsteel19_6": "心之钢 (6)",
+    "DA_Heartsteel19_7": "心之钢 (7)",
+    "DA_Heartsteel19_8": "心之钢 (8)",
+    "DA_Heartsteel19_9": "心之钢 (9)",
+    "DA_Heavenscale19": "国风",
+    "DA_Heavenscale19_1": "国风 (1)",
+    "DA_Heavenscale19_2": "国风 (2)",
+    "DA_Heavenscale19_3": "国风 (3)",
+    "DA_Heavenscale19_4": "国风 (4)",
+    "DA_Heavenscale19_5": "国风 (5)",
+    "DA_Heavenscale19_6": "国风 (6)",
+    "DA_Heavenscale19_7": "国风 (7)",
+    "DA_Heavenscale19_8": "国风 (8)",
+    "DA_Heavenscale19_9": "国风 (9)",
+    "DA_Hitmaker19": "音乐制作人",
+    "DA_Hitmaker19_1": "音乐制作人 (1)",
+    "DA_Hitmaker19_2": "音乐制作人 (2)",
+    "DA_Hitmaker19_3": "音乐制作人 (3)",
+    "DA_Hitmaker19_4": "音乐制作人 (4)",
+    "DA_Hitmaker19_5": "音乐制作人 (5)",
+    "DA_Hitmaker19_6": "音乐制作人 (6)",
+    "DA_Hitmaker19_7": "音乐制作人 (7)",
+    "DA_Hitmaker19_8": "音乐制作人 (8)",
+    "DA_Hitmaker19_9": "音乐制作人 (9)",
+    "DA_Illbeats19": "大触打击乐",
+    "DA_Illbeats19_1": "大触打击乐 (1)",
+    "DA_Illbeats19_2": "大触打击乐 (2)",
+    "DA_Illbeats19_3": "大触打击乐 (3)",
+    "DA_Illbeats19_4": "大触打击乐 (4)",
+    "DA_Illbeats19_5": "大触打击乐 (5)",
+    "DA_Illbeats19_6": "大触打击乐 (6)",
+    "DA_Illbeats19_7": "大触打击乐 (7)",
+    "DA_Illbeats19_8": "大触打击乐 (8)",
+    "DA_Illbeats19_9": "大触打击乐 (9)",
+    "DA_IonicSpark19": "离子火花",
+    "DA_IonicSpark19_1": "离子火花 (1)",
+    "DA_IonicSpark19_2": "离子火花 (2)",
+    "DA_IonicSpark19_3": "离子火花 (3)",
+    "DA_IonicSpark19_4": "离子火花 (4)",
+    "DA_IonicSpark19_5": "离子火花 (5)",
+    "DA_IonicSpark19_6": "离子火花 (6)",
+    "DA_IonicSpark19_7": "离子火花 (7)",
+    "DA_IonicSpark19_8": "离子火花 (8)",
+    "DA_IonicSpark19_9": "离子火花 (9)",
+    "DA_Jazz19": "爵士乐",
+    "DA_Jazz19_1": "爵士乐 (1)",
+    "DA_Jazz19_2": "爵士乐 (2)",
+    "DA_Jazz19_3": "爵士乐 (3)",
+    "DA_Jazz19_4": "爵士乐 (4)",
+    "DA_Jazz19_5": "爵士乐 (5)",
+    "DA_Jazz19_6": "爵士乐 (6)",
+    "DA_Jazz19_7": "爵士乐 (7)",
+    "DA_Jazz19_8": "爵士乐 (8)",
+    "DA_Jazz19_9": "爵士乐 (9)",
+    "DA_Juggernaut19": "主宰",
+    "DA_Juggernaut19_1": "主宰 (1)",
+    "DA_Juggernaut19_2": "主宰 (2)",
+    "DA_Juggernaut19_3": "主宰 (3)",
+    "DA_Juggernaut19_4": "主宰 (4)",
+    "DA_Juggernaut19_5": "主宰 (5)",
+    "DA_Juggernaut19_6": "主宰 (6)",
+    "DA_Juggernaut19_7": "主宰 (7)",
+    "DA_Juggernaut19_8": "主宰 (8)",
+    "DA_Juggernaut19_9": "主宰 (9)",
+    "DA_KDA19": "K/DA",
+    "DA_KDA19_1": "K/DA (1)",
+    "DA_KDA19_2": "K/DA (2)",
+    "DA_KDA19_3": "K/DA (3)",
+    "DA_KDA19_4": "K/DA (4)",
+    "DA_KDA19_5": "K/DA (5)",
+    "DA_KDA19_6": "K/DA (6)",
+    "DA_KDA19_7": "K/DA (7)",
+    "DA_KDA19_8": "K/DA (8)",
+    "DA_KDA19_9": "K/DA (9)",
+    "DA_Manager19": "经纪人",
+    "DA_Manager19_1": "经纪人 (1)",
+    "DA_Manager19_2": "经纪人 (2)",
+    "DA_Manager19_3": "经纪人 (3)",
+    "DA_Manager19_4": "经纪人 (4)",
+    "DA_Manager19_5": "经纪人 (5)",
+    "DA_Manager19_6": "经纪人 (6)",
+    "DA_Manager19_7": "经纪人 (7)",
+    "DA_Manager19_8": "经纪人 (8)",
+    "DA_Manager19_9": "经纪人 (9)",
+    "DA_Mosher19": "舞者",
+    "DA_Mosher19_1": "舞者 (1)",
+    "DA_Mosher19_2": "舞者 (2)",
+    "DA_Mosher19_3": "舞者 (3)",
+    "DA_Mosher19_4": "舞者 (4)",
+    "DA_Mosher19_5": "舞者 (5)",
+    "DA_Mosher19_6": "舞者 (6)",
+    "DA_Mosher19_7": "舞者 (7)",
+    "DA_Mosher19_8": "舞者 (8)",
+    "DA_Mosher19_9": "舞者 (9)",
+    "DA_MysticInstrument19": "神秘乐器",
+    "DA_MysticInstrument19_1": "神秘乐器 (1)",
+    "DA_MysticInstrument19_2": "神秘乐器 (2)",
+    "DA_MysticInstrument19_3": "神秘乐器 (3)",
+    "DA_MysticInstrument19_4": "神秘乐器 (4)",
+    "DA_MysticInstrument19_5": "神秘乐器 (5)",
+    "DA_MysticInstrument19_6": "神秘乐器 (6)",
+    "DA_MysticInstrument19_7": "神秘乐器 (7)",
+    "DA_MysticInstrument19_8": "神秘乐器 (8)",
+    "DA_MysticInstrument19_9": "神秘乐器 (9)",
+    "DA_OceanSong19": "海之歌",
+    "DA_OceanSong19_1": "海之歌 (1)",
+    "DA_OceanSong19_2": "海之歌 (2)",
+    "DA_OceanSong19_3": "海之歌 (3)",
+    "DA_OceanSong19_4": "海之歌 (4)",
+    "DA_OceanSong19_5": "海之歌 (5)",
+    "DA_OceanSong19_6": "海之歌 (6)",
+    "DA_OceanSong19_7": "海之歌 (7)",
+    "DA_OceanSong19_8": "海之歌 (8)",
+    "DA_OceanSong19_9": "海之歌 (9)",
+    "DA_Pentakill19": "五杀乐队",
+    "DA_Pentakill19_1": "五杀乐队 (1)",
+    "DA_Pentakill19_2": "五杀乐队 (2)",
+    "DA_Pentakill19_3": "五杀乐队 (3)",
+    "DA_Pentakill19_4": "五杀乐队 (4)",
+    "DA_Pentakill19_5": "五杀乐队 (5)",
+    "DA_Pentakill19_6": "五杀乐队 (6)",
+    "DA_Pentakill19_7": "五杀乐队 (7)",
+    "DA_Pentakill19_8": "五杀乐队 (8)",
+    "DA_Pentakill19_9": "五杀乐队 (9)",
+    "DA_Prodigy19": "天才",
+    "DA_Prodigy19_1": "天才 (1)",
+    "DA_Prodigy19_2": "天才 (2)",
+    "DA_Prodigy19_3": "天才 (3)",
+    "DA_Prodigy19_4": "天才 (4)",
+    "DA_Prodigy19_5": "天才 (5)",
+    "DA_Prodigy19_6": "天才 (6)",
+    "DA_Prodigy19_7": "天才 (7)",
+    "DA_Prodigy19_8": "天才 (8)",
+    "DA_Prodigy19_9": "天才 (9)",
+    "DA_Renegade19": "非主流",
+    "DA_Renegade19_1": "非主流 (1)",
+    "DA_Renegade19_2": "非主流 (2)",
+    "DA_Renegade19_3": "非主流 (3)",
+    "DA_Renegade19_4": "非主流 (4)",
+    "DA_Renegade19_5": "非主流 (5)",
+    "DA_Renegade19_6": "非主流 (6)",
+    "DA_Renegade19_7": "非主流 (7)",
+    "DA_Renegade19_8": "非主流 (8)",
+    "DA_Renegade19_9": "非主流 (9)",
+    "DA_RnB19": "R&B",
+    "DA_RnB19_1": "R&B (1)",
+    "DA_RnB19_2": "R&B (2)",
+    "DA_RnB19_3": "R&B (3)",
+    "DA_RnB19_4": "R&B (4)",
+    "DA_RnB19_5": "R&B (5)",
+    "DA_RnB19_6": "R&B (6)",
+    "DA_RnB19_7": "R&B (7)",
+    "DA_RnB19_8": "R&B (8)",
+    "DA_RnB19_9": "R&B (9)",
+    "DA_Swiftstriker19": "迅击鼓手",
+    "DA_Swiftstriker19_1": "迅击鼓手 (1)",
+    "DA_Swiftstriker19_2": "迅击鼓手 (2)",
+    "DA_Swiftstriker19_3": "迅击鼓手 (3)",
+    "DA_Swiftstriker19_4": "迅击鼓手 (4)",
+    "DA_Swiftstriker19_5": "迅击鼓手 (5)",
+    "DA_Swiftstriker19_6": "迅击鼓手 (6)",
+    "DA_Swiftstriker19_7": "迅击鼓手 (7)",
+    "DA_Swiftstriker19_8": "迅击鼓手 (8)",
+    "DA_Swiftstriker19_9": "迅击鼓手 (9)",
+    "DA_Trickshot19": "花式射手",
+    "DA_Trickshot19_1": "花式射手 (1)",
+    "DA_Trickshot19_2": "花式射手 (2)",
+    "DA_Trickshot19_3": "花式射手 (3)",
+    "DA_Trickshot19_4": "花式射手 (4)",
+    "DA_Trickshot19_5": "花式射手 (5)",
+    "DA_Trickshot19_6": "花式射手 (6)",
+    "DA_Trickshot19_7": "花式射手 (7)",
+    "DA_Trickshot19_8": "花式射手 (8)",
+    "DA_Trickshot19_9": "花式射手 (9)",
+    "DA_TrueDamage19": "真实伤害",
+    "DA_TrueDamage19_1": "真实伤害 (1)",
+    "DA_TrueDamage19_2": "真实伤害 (2)",
+    "DA_TrueDamage19_3": "真实伤害 (3)",
+    "DA_TrueDamage19_4": "真实伤害 (4)",
+    "DA_TrueDamage19_5": "真实伤害 (5)",
+    "DA_TrueDamage19_6": "真实伤害 (6)",
+    "DA_TrueDamage19_7": "真实伤害 (7)",
+    "DA_TrueDamage19_8": "真实伤害 (8)",
+    "DA_TrueDamage19_9": "真实伤害 (9)",
+    "DA_Virtuosos19": "古典乐",
+    "DA_Virtuosos19_1": "古典乐 (1)",
+    "DA_Virtuosos19_2": "古典乐 (2)",
+    "DA_Virtuosos19_3": "古典乐 (3)",
+    "DA_Virtuosos19_4": "古典乐 (4)",
+    "DA_Virtuosos19_5": "古典乐 (5)",
+    "DA_Virtuosos19_6": "古典乐 (6)",
+    "DA_Virtuosos19_7": "古典乐 (7)",
+    "DA_Virtuosos19_8": "古典乐 (8)",
+    "DA_Virtuosos19_9": "古典乐 (9)"
   },
   "cn_to_id": {
+    "能量圣杯": "DA_ChaliceOfPower",
+    "兰顿之兆": "DA_RanduinsOmen",
+    "基克的先驱": "DA_ZekesHerald",
+    "兹若特传送门": "DA_ZZRotPortal",
     "适应性头盔": "DA_AdaptiveHelm",
     "光明版适应性头盔": "DA_AdaptiveHelm_Radiant",
     "大天使之杖": "DA_ArchangelsStaff",
@@ -726,6 +863,7 @@
     "疾射火炮": "DA_Artifact_RapidFireCannon",
     "探索者的护臂": "DA_Artifact_SeekersArmguard",
     "密银黎明": "DA_Artifact_SilvermereDawn",
+    "狙击手的专注": "DA_Artifact_SnipersFocus",
     "斯塔缇克电刃": "DA_Artifact_StatikkShiv",
     "飞升护符": "DA_Item_Artifact_TalismanOfAscension",
     "顽强不屈": "DA_Artifact_TheIndomitable",
@@ -750,7 +888,7 @@
     "金铲铲": "DA_Component_Spatula",
     "女神之泪": "DA_Component_TearOfTheGoddess",
     "冕卫": "DA_Crownguard",
-    "光明版冕卫": "DA_CrownguardRadiant",
+    "棱彩版冕卫": "DA_CrownguardRadiant",
     "死亡之刃": "DA_Deathblade",
     "光明版死亡之刃": "DA_DeathbladeRadiant",
     "巨龙之爪": "DA_DragonsClaw",
@@ -771,7 +909,7 @@
     "光明版海克斯科技枪刃": "DA_HextechGunbladeRadiant",
     "无尽之刃": "DA_InfinityEdge",
     "光明版无尽之刃": "DA_InfinityEdgeRadiant",
-    "离子火花": "DA_IonicSpark",
+    "离子火花": "DA_IonicSpark19",
     "光明版离子火花": "DA_IonicSparkRadiant",
     "珠光护手": "DA_JeweledGauntlet",
     "光明版珠光护手": "DA_JeweledGauntletRadiant",
@@ -794,6 +932,7 @@
     "光明版灭世者的死亡之帽": "DA_RabadonsDeathcap_Radiant",
     "红霸符": "DA_RedBuff",
     "光明版红霸符": "DA_RedBuffRadiant",
+    "打捞术": "DA_ScissorSalvager",
     "朔极之矛": "DA_SpearOfShojin",
     "光明版朔极之矛": "DA_SpearOfShojinRadiant",
     "振奋盔甲": "DA_SpiritVisage",
@@ -817,145 +956,202 @@
     "光明版虚空之杖": "DA_VoidStaffRadiant",
     "狂徒铠甲": "DA_WarmogsArmor",
     "光明版狂徒铠甲": "DA_WarmogsArmorRadiant",
-    "爆炸药水": "DA_BlastPotion18",
-    "光明版爆炸药水": "DA_BlastPotion18_Radiant",
-    "生命药水": "DA_HealthPotion18",
-    "光明版生命药水": "DA_HealthPotion18_Radiant",
-    "法力药水": "DA_ManaPotion18",
-    "光明版法力药水": "DA_ManaPotion18_Radiant",
-    "黑荆棘纹章": "DA_18_EmblemBlackthorn",
-    "灵魂莲华纹章": "DA_18_EmblemBlossom",
-    "斗士纹章": "DA_18_EmblemBrawler",
-    "魔女纹章": "DA_18_EmblemCoven",
-    "护卫纹章": "DA_18_EmblemDefender",
-    "永恒之森纹章": "DA_18_EmblemElderwood",
-    "裁决使纹章": "DA_18_EmblemExecutioner",
-    "花仙子纹章": "DA_18_EmblemFae",
-    "绝命花妖纹章": "DA_18_EmblemFloraFatalis",
-    "猎人纹章": "DA_18_EmblemHunter",
-    "地狱火纹章": "DA_18_EmblemInferno",
-    "神谕纹章": "DA_18_EmblemInvoker",
-    "主宰纹章": "DA_18_EmblemJuggernaut",
-    "月蚀骑士纹章": "DA_18_EmblemLunar",
-    "野兽之灵纹章": "DA_18_EmblemPrimal",
-    "迅捷射手纹章": "DA_18_EmblemRapidfire",
-    "阿尔法印记": "TFTSet18_Item_RiftbeastSelector",
-    "狂战士纹章": "DA_18_EmblemSlayer",
-    "法师纹章": "DA_18_EmblemSpellweaver",
-    "约德尔人和朋友纹章": "DA_18_EmblemSprykin",
-    "重装战士纹章": "DA_18_EmblemVanguard",
+    "巴德的旅者号角": "DA_Bard19_UniqueItem",
+    "蒙多医生的唱片合约": "TFT19_MundoUnique_Contract",
+    "法师纹章": "DA_Arcanist19_Emblem",
+    "护卫纹章": "DA_Bodyguard19_Emblem",
+    "编舞师纹章": "DA_Choreographer19_Emblem",
+    "摇滚恶魔纹章": "DA_DemonVision19_Emblem",
+    "主唱纹章": "DA_Frontman19_Emblem",
+    "高能流行纹章": "DA_GlitterBomb19_Emblem",
+    "心之钢纹章": "DA_Heartsteel19_Emblem",
+    "【心之钢】棱彩任务": "DA_Heartsteel19_PrismaticQuestItem",
+    "本命选择器#1": "TFT19_Heartsteel19_Selector1",
+    "本命选择器#2": "TFT19_Heartsteel19_Selector2",
+    "异兽绘卷": "DA_Heavenscale19_DangerousItem",
+    "天祈绘卷": "DA_Heavenscale19_HeavenlyPrayer",
+    "音乐制作人纹章": "DA_Hitmaker19_Emblem",
+    "大触打击乐纹章": "DA_IllBeats19_Emblem",
+    "离子火花纹章": "DA_IonicSpark19_Emblem",
+    "【离子火花】棱彩任务": "DA_IonicSpark19_PrismaticQuestItem",
+    "爵士乐纹章": "DA_Jazz19_Emblem",
+    "主宰纹章": "DA_Juggernaut19_Emblem",
+    "K/DA纹章": "DA_KDA19_Emblem",
+    "【KDA】棱彩任务": "DA_KDA19_PrismaticQuestItem",
+    "经纪人纹章": "DA_Manager19_Emblem",
+    "舞者纹章": "DA_Mosher19_Emblem",
+    "海之歌纹章": "DA_Oceansong19_Emblem",
+    "五杀乐队纹章": "DA_Pentakill19_Emblem",
+    "【五杀乐队】棱彩任务": "DA_Pentakill19_PrismaticQuestItem",
+    "天才纹章": "TFT_Emblem_CHANGEME",
+    "非主流纹章": "DA_Renegade19_Emblem",
+    "迅击鼓手纹章": "DA_Swiftstriker19_Emblem",
+    "真实伤害纹章": "DA_TrueDamage19_Emblem",
+    "【真实伤害】棱彩任务": "DA_TrueDamage19_PrismaticQuestItem",
+    "古典乐纹章": "DA_Virtuosos19_Emblem",
     "金蛋": "TFT_GoldenEgg",
-    "高塔": "TFT_TrainingDummy",
+    "高塔": "DA_TheTower_TrainingDummy",
     "魔像": "TFT_BlueGolem",
-    "阿狸": "DA_18_Ahri",
-    "阿卡丽": "DA_18_Akali_AD",
-    "阿利斯塔": "DA_18_Alistar",
-    "拉露恩": "DA_18_Alune",
-    "阿木木": "DA_Amumu18",
-    "厄斐琉斯": "DA_18_Aphelios",
-    "艾希": "DA_18_Ashe",
-    "阿兹尔": "DA_18_Azir",
-    "绯红印记树怪": "DA_Brambleback18",
-    "凯特琳": "DA_18_Caitlyn",
-    "卡蜜尔": "DA_18_Camille",
-    "卡西奥佩娅": "DA_18_Cassiopeia",
-    "绯红树怪": "DA_Cinderling18",
-    "深红锋喙鸟": "DA_CrimsonRaptor18",
-    "小锋喙鸟": "TFT18_CrimsonRaptor_Mini",
-    "黛安娜": "DA_18_Diana",
-    "德莱文": "DA_Draven18",
-    "远古巨龙": "DA_18_ElderDragon",
-    "伊莉丝": "DA_18_Elise",
-    "伊泽瑞尔": "DA_18_Ezreal",
-    "费德提克": "DA_Fiddlesticks18",
-    "纳尔": "DA_18_GnarSmall",
-    "魔沼蛙": "DA_Gromp18_AP",
-    "赫卡里姆": "DA_18_Hecarim",
-    "艾翁": "DA_18_Ivern",
-    "卡尔玛": "DA_Karma18",
-    "凯尔": "DA_18_Kayle",
-    "凯南": "DA_18_Kennen",
-    "卡兹克": "DA_18_KhaZix",
-    "可酷伯": "DA_18_Kobuko",
-    "克格莫": "DA_KogMaw18_AD",
-    "小型石甲虫": "TFT18_KrugMini",
-    "远古石甲虫": "DA_Krug18",
-    "乐芙兰": "DA_18_LeBlanc",
-    "蕾欧娜": "DA_18_Leona",
-    "莉莉娅": "DA_18_Lillia",
-    "拉克丝": "TFT18_Lux_Base",
-    "墨菲特": "DA_18_Malphite",
-    "茂凯": "DA_18_Maokai",
-    "易": "DA_18_MasterYi_AD",
-    "莫甘娜": "DA_18_Morgana",
-    "暗影狼": "DA_Murkwolf18",
-    "奈德丽": "DA_Nidalee18_AP",
-    "努努和威朗普": "TFT18_NunuWillump",
-    "奥恩": "DA_18_Ornn",
-    "洛": "DA_18_Rakan",
-    "拉莫斯": "DA_18_Rammus",
-    "雷克塞": "DA_18_RekSai",
-    "雷恩加尔": "DA_18_Rengar",
-    "峡谷迅捷蟹": "DA_Scuttlecrab18",
-    "瑟庄妮": "DA_18_Sejuani",
-    "苍蓝雕纹魔像": "DA_Sentinel18",
-    "苍蓝哨戒": "DA_18_Sentry",
-    "瑟提": "DA_18_Sett",
-    "慎": "DA_18_Shen",
-    "希维尔": "DA_18_Sivir",
-    "索拉卡": "DA_18_Soraka",
-    "塔里克": "DA_Taric18",
-    "提莫": "DA_18_Teemo",
-    "崔丝塔娜": "DA_18_Tristana",
-    "韦鲁斯": "DA_18_Varus",
-    "维迦": "DA_18_Veigar",
-    "蔚": "DA_Vi18",
-    "沃里克": "DA_18_Warwick",
-    "霞": "DA_18_Xayah",
-    "约里克": "DA_18_Yorick",
-    "夜幽游灵": "TFT18_Yorick_Spirit",
-    "芸阿娜": "DA_18_Yunara",
-    "婕拉": "DA_18_Zyra",
-    "生命花": "TFT18_Elderwood_TreeSummon",
-    "深林守卫": "TFT18_Elderwood_GolemSummon",
-    "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。": "TFT18_SprykinSummonMelee",
-    "月华神女": "DA_AluneUniqueTrait18",
-    "赏金猎人": "DA_DravenUniqueTrait18",
-    "顶级掠食者": "DA_18_ApexPredator",
-    "翠神": "DA_18_Greenfather",
-    "自然之力！大元素使": "DA_18_LuxUniqueTrait",
-    "远古树精": "DA_18_Maokai_UniqueTrait",
-    "狂野女猎手": "TFT18_Prowler",
-    "荆棘之兴": "DA_18_ZyraUniqueTrait",
-    "魔战士": "DA_18_Adaptor",
-    "魔岩巨兽": "DA_18_Battlemage",
-    "黑荆棘": "DA_18_Blackthorn",
-    "灵魂莲华": "DA_18_Blossom",
-    "斗士": "DA_18_Brawler",
-    "帝王斑蝶": "DA_18_Caustic",
-    "魔女": "DA_18_Coven",
-    "护卫": "DA_18_Defender",
-    "日月双蚀": "DA_18_Eclipse",
-    "永恒之森": "DA_18_Elderwood",
-    "宝石骑士": "DA_Emerald18",
-    "裁决使": "DA_18_Executioner",
-    "花仙子": "DA_18_Fae",
-    "绝命花妖": "DA_FloraFatalis18",
-    "猎人": "DA_18_Hunter",
-    "地狱火": "DA_18_Inferno",
-    "神谕": "DA_18_Invoker",
-    "主宰": "DA_Juggernaut18",
-    "月蚀骑士": "DA_18_Lunar",
-    "野兽之灵": "DA_Primal18",
-    "迅捷射手": "DA_18_Rapidfire",
-    "峡谷野怪": "DA_Riftbeast18",
-    "宿敌": "DA_18_Rival",
-    "狂战士": "DA_18_Slayer",
-    "日蚀骑士": "DA_18_Solar",
-    "法师": "DA_18_Spellweaver",
-    "约德尔人和朋友": "DA_18_Sprykin",
-    "召唤师": "DA_18_Summoner",
-    "重装战士": "DA_18_Vanguard"
+    "训练假人": "DA_TrainingDummy",
+    "阿狸": "DA_19_Ahri",
+    "阿卡丽": "DA_AkaliKDA19",
+    "阿利斯塔": "DA_Alistar19",
+    "拉露恩": "DA_Alune19",
+    "阿木木": "DA_Amumu19",
+    "安妮": "DA_Annie19",
+    "厄斐琉斯": "DA_Aphelios19",
+    "艾希": "DA_Ashe19",
+    "阿萝拉": "DA_Aurora19",
+    "巴德": "DA_Bard19",
+    "木灵！(卖掉我们换取经验！)": "Meep",
+    "手风琴": "DA_BaronNashor19_Accordian",
+    "大提琴": "DA_BaronNashor19_Banjo",
+    "纳什男爵": "DA_BaronNashor19",
+    "鼓": "DA_BaronNashor19_Drum",
+    "即兴先锋": "DA_BaronNashor19_RiftHerald",
+    "小号": "DA_BaronNashor19_Trumpet",
+    "布隆": "DA_Braum19",
+    "贝蕾亚": "DA_Briar19",
+    "卡蜜尔": "DA_Camille19",
+    "吞噬万曲之兽": "TFT19_Chogath",
+    "德莱文": "DA_Draven19",
+    "蒙多医生": "DA_DrMundo19",
+    "艾克": "DA_Ekko19",
+    "伊莉丝": "DA_Elise19",
+    "伊芙琳": "DA_Evelynn19",
+    "伊泽瑞尔": "DA_Ezreal19",
+    "加里奥": "DA_Galio19",
+    "盖伦": "DA_Garen19",
+    "纳尔": "DA_Gnar19",
+    "古拉加斯": "DA_Gragas19",
+    "格雷福斯": "DA_Graves19",
+    "格温": "DA_Gwen19",
+    "俄洛伊": "DA_Illaoi19",
+    "迦娜": "DA_Janna19",
+    "贾克斯": "DA_Jax19",
+    "烬": "DA_Jhin19",
+    "金克丝": "DA_Jinx19",
+    "卡莎": "DA_Kaisa19",
+    "卡尔萨斯": "DA_Karthus19",
+    "卡特琳娜": "DA_Katarina19",
+    "凯尔": "DA_Kayle19",
+    "凯隐": "DA_Kayn19",
+    "凯南": "DA_Kennen19",
+    "可酷伯": "DA_Kobuko19",
+    "奎桑提": "DA_KSante19",
+    "李青": "DA_LeeSin19",
+    "蕾欧娜": "DA_Leona19",
+    "莉莉娅": "DA_Lillia19",
+    "洛克": "DA_Locke19",
+    "卢锡安": "DA_Lucian19",
+    "璐璐": "DA_Lulu19",
+    "拉克丝": "DA_Lux19",
+    "玛尔扎哈": "DA_Malzahar19",
+    "梅尔": "DA_Mel19",
+    "厄运小姐": "DA_MissFortune19",
+    "莫德凯撒": "DA_Mordekaiser19",
+    "内瑟斯": "DA_Nasus19",
+    "妮蔻": "DA_Neeko19",
+    "奈德丽": "DA_Nidalee19",
+    "努努和威朗普": "DA_Nunu19",
+    "奥拉夫": "DA_Olaf19",
+    "地狱偶像": "TFT19_Demonvision_InfernalIdol",
+    "派克": "DA_Pyke19",
+    "奇亚娜": "DA_Qiyana19",
+    "洛": "DA_Rakan19",
+    "芮尔": "DA_Rell19",
+    "烈娜塔·戈拉斯克": "DA_RenataGlasc19",
+    "雷克顿": "DA_Renekton19",
+    "莎弥拉": "DA_Samira19",
+    "赛娜": "DA_Senna19",
+    "萨勒芬妮": "DA_Seraphine19_Indie",
+    "瑟提": "DA_Sett19",
+    "希瓦娜": "DA_Shyvana19",
+    "史密奇": "DA_Smeech19",
+    "娑娜": "DA_Sona19",
+    "斯维因": "DA_Swain19",
+    "辛德拉": "DA_Syndra19",
+    "塔莉垭": "DA_Taliyah19",
+    "塔里克": "DA_Taric19",
+    "提莫": "DA_Teemo19",
+    "锤石": "DA_Thresh19",
+    "提伯斯": "DA_Tibbers19",
+    "崔丝塔娜": "DA_Tristana19",
+    "崔斯特": "DA_TwistedFate19",
+    "韦鲁斯": "DA_Varus19",
+    "薇恩": "DA_Vayne19",
+    "蔚": "DA_Vi19",
+    "佛耶戈": "DA_Viego19",
+    "弗拉基米尔": "DA_Vladimir19",
+    "孙悟空": "DA_Wukong19",
+    "霞": "DA_Xayah19",
+    "亚索": "DA_Yasuo19",
+    "永恩": "DA_Yone19",
+    "约里克": "DA_Yorick19",
+    "芸阿娜": "DA_Yunara19",
+    "悠米": "DA_Yuumi19",
+    "扎克": "DA_Zac19",
+    "泽丽": "DA_Zeri19",
+    "吉格斯": "DA_Ziggs19",
+    "佐伊": "DA_Zoe19",
+    "离子火花粉丝": "DA_19_IonicSparkFan",
+    "邦戈鼓": "TFT19_Bongos",
+    "砂槌": "TFT19_Maracas",
+    "排箫": "TFT19_Panflute",
+    "雨棍": "TFT19_Rainstick",
+    "钢鼓": "TFT19_Steeldrum",
+    "尤克里里": "TFT19_Ukelele",
+    "五杀乐队恶鬼": "DA_19_Pentakill_Ghoul",
+    "铁娘子": "DA_19_Pentakill_Maiden",
+    "说唱女王": "DA_Akali_TrueDamage19_UniqueTrait",
+    "乡村音乐": "DA_Alistar19_UniqueTrait",
+    "EMO": "DA_Amumu19_UniqueTrait",
+    "一只怪乐团": "DA_BaronNashor19_UniqueTrait",
+    "唱片大亨": "DA_DrMundo19_UniqueTrait",
+    "合成器浪潮": "DA_Garen19_UniqueTrait",
+    "灵罗吉他": "DA_Gwen19_UniqueTrait",
+    "乐风仙子": "DA_Janna19_UniqueTrait",
+    "作曲家": "DA_Malzahar19_UniqueTrait",
+    "8比特音乐": "DA_MissFortune19_UniqueTrait",
+    "马里亚奇": "DA_Nidalee19_UniqueTrait",
+    "迪斯科": "DA_Nunu19_UniqueTrait",
+    "幻翎BOYS": "DA_Rakan19_UniqueTrait",
+    "节奏大师": "DA_Rell19_UniqueTrait",
+    "独立音乐人": "DA_Seraphine19_IndieTrait",
+    "明日新星": "DA_Seraphine19_RisingStarTrait",
+    "超级巨星": "DA_Seraphine19_SuperstarTrait",
+    "音乐总监": "DA_Sona19_UniqueTrait",
+    "气氛大王": "DA_Teemo19_UniqueTrait",
+    "探戈": "DA_TwistedFate19_UniqueTrait",
+    "哥特": "DA_Zeri19_UniqueTrait",
+    "法师": "DA_Arcanist19",
+    "护卫": "DA_Bodyguard19",
+    "编舞师": "DA_Choreographer19",
+    "合奏": "DA_Collab19",
+    "摇滚恶魔": "DA_DemonVision19",
+    "电子舞曲": "DA_EDM19",
+    "安可": "DA_Encore19",
+    "主唱": "DA_Frontman19",
+    "高能流行": "DA_GlitterBomb19",
+    "心之钢": "DA_Heartsteel19",
+    "国风": "DA_Heavenscale19",
+    "音乐制作人": "DA_Hitmaker19",
+    "大触打击乐": "DA_Illbeats19",
+    "爵士乐": "DA_Jazz19",
+    "主宰": "DA_Juggernaut19",
+    "K/DA": "DA_KDA19",
+    "经纪人": "DA_Manager19",
+    "舞者": "DA_Mosher19",
+    "神秘乐器": "DA_MysticInstrument19",
+    "海之歌": "DA_OceanSong19",
+    "五杀乐队": "DA_Pentakill19",
+    "天才": "DA_Prodigy19",
+    "非主流": "DA_Renegade19",
+    "R&B": "DA_RnB19",
+    "迅击鼓手": "DA_Swiftstriker19",
+    "花式射手": "DA_Trickshot19",
+    "真实伤害": "DA_TrueDamage19",
+    "古典乐": "DA_Virtuosos19"
   },
   "unit_profiles": {
     "TFT_GoldenEgg": {
@@ -964,8 +1160,8 @@
       "cost": 0,
       "traits": []
     },
-    "TFT_TrainingDummy": {
-      "api_name": "TFT_TrainingDummy",
+    "DA_TheTower_TrainingDummy": {
+      "api_name": "DA_TheTower_TrainingDummy",
       "name": "高塔",
       "cost": 0,
       "traits": []
@@ -976,635 +1172,955 @@
       "cost": 1,
       "traits": []
     },
-    "DA_18_Ahri": {
-      "api_name": "DA_18_Ahri",
+    "DA_TrainingDummy": {
+      "api_name": "DA_TrainingDummy",
+      "name": "训练假人",
+      "cost": 0,
+      "traits": []
+    },
+    "DA_19_Ahri": {
+      "api_name": "DA_19_Ahri",
       "name": "阿狸",
       "cost": 4,
       "traits": [
-        "灵魂莲华",
-        "法师"
+        "K/DA",
+        "编舞师"
       ]
     },
-    "DA_18_Akali_AD": {
-      "api_name": "DA_18_Akali_AD",
+    "DA_AkaliKDA19": {
+      "api_name": "DA_AkaliKDA19",
       "name": "阿卡丽",
-      "cost": 1,
-      "traits": [
-        "地狱火",
-        "魔战士",
-        "狂战士"
-      ]
-    },
-    "DA_18_Alistar": {
-      "api_name": "DA_18_Alistar",
-      "name": "阿利斯塔",
-      "cost": 2,
-      "traits": [
-        "永恒之森",
-        "斗士"
-      ]
-    },
-    "DA_18_Alune": {
-      "api_name": "DA_18_Alune",
-      "name": "拉露恩",
       "cost": 5,
       "traits": [
-        "月华神女",
-        "月蚀骑士",
-        "法师"
+        "K/DA"
       ]
     },
-    "DA_Amumu18": {
-      "api_name": "DA_Amumu18",
-      "name": "阿木木",
+    "DA_Alistar19": {
+      "api_name": "DA_Alistar19",
+      "name": "阿利斯塔",
       "cost": 4,
       "traits": [
-        "地狱火",
+        "乡村音乐"
+      ]
+    },
+    "DA_Alune19": {
+      "api_name": "DA_Alune19",
+      "name": "拉露恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "经纪人",
+        "天才"
+      ]
+    },
+    "DA_Amumu19": {
+      "api_name": "DA_Amumu19",
+      "name": "阿木木",
+      "cost": 3,
+      "traits": [
+        "EMO"
+      ]
+    },
+    "DA_Annie19": {
+      "api_name": "DA_Annie19",
+      "name": "安妮",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "法师",
         "主宰"
       ]
     },
-    "DA_18_Aphelios": {
-      "api_name": "DA_18_Aphelios",
+    "DA_Aphelios19": {
+      "api_name": "DA_Aphelios19",
       "name": "厄斐琉斯",
-      "cost": 4,
+      "cost": 5,
       "traits": [
-        "月蚀骑士",
-        "迅捷射手"
+        "心之钢"
       ]
     },
-    "DA_18_Ashe": {
-      "api_name": "DA_18_Ashe",
+    "DA_Ashe19": {
+      "api_name": "DA_Ashe19",
       "name": "艾希",
-      "cost": 5,
-      "traits": [
-        "灵魂莲华",
-        "猎人"
-      ]
-    },
-    "DA_18_Azir": {
-      "api_name": "DA_18_Azir",
-      "name": "阿兹尔",
-      "cost": 1,
-      "traits": []
-    },
-    "DA_Brambleback18": {
-      "api_name": "DA_Brambleback18",
-      "name": "绯红印记树怪",
-      "cost": 4,
-      "traits": [
-        "峡谷野怪",
-        "狂战士"
-      ]
-    },
-    "DA_18_Caitlyn": {
-      "api_name": "DA_18_Caitlyn",
-      "name": "凯特琳",
       "cost": 2,
       "traits": [
-        "魔女",
-        "猎人"
+        "海之歌",
+        "迅击鼓手"
       ]
     },
-    "DA_18_Camille": {
-      "api_name": "DA_18_Camille",
-      "name": "卡蜜尔",
-      "cost": 1,
+    "DA_Aurora19": {
+      "api_name": "DA_Aurora19",
+      "name": "阿萝拉",
+      "cost": 4,
       "traits": [
-        "魔女",
-        "狂战士"
+        "离子火花",
+        "非主流"
       ]
     },
-    "DA_18_Cassiopeia": {
-      "api_name": "DA_18_Cassiopeia",
-      "name": "卡西奥佩娅",
+    "DA_Bard19": {
+      "api_name": "DA_Bard19",
+      "name": "巴德",
       "cost": 3,
       "traits": [
-        "魔女",
-        "法师"
+        "爵士乐",
+        "迅击鼓手"
       ]
     },
-    "DA_Cinderling18": {
-      "api_name": "DA_Cinderling18",
-      "name": "绯红树怪",
-      "cost": 1,
-      "traits": [
-        "峡谷野怪",
-        "猎人"
-      ]
-    },
-    "DA_CrimsonRaptor18": {
-      "api_name": "DA_CrimsonRaptor18",
-      "name": "深红锋喙鸟",
-      "cost": 3,
-      "traits": [
-        "峡谷野怪",
-        "召唤师",
-        "迅捷射手"
-      ]
-    },
-    "TFT18_CrimsonRaptor_Mini": {
-      "api_name": "TFT18_CrimsonRaptor_Mini",
-      "name": "小锋喙鸟",
+    "Meep": {
+      "api_name": "Meep",
+      "name": "木灵！(卖掉我们换取经验！)",
       "cost": 0,
+      "traits": [
+        "爵士乐",
+        "迅击鼓手"
+      ]
+    },
+    "DA_BaronNashor19_Accordian": {
+      "api_name": "DA_BaronNashor19_Accordian",
+      "name": "手风琴",
+      "cost": 2,
       "traits": []
     },
-    "DA_18_Diana": {
-      "api_name": "DA_18_Diana",
-      "name": "黛安娜",
+    "DA_BaronNashor19_Banjo": {
+      "api_name": "DA_BaronNashor19_Banjo",
+      "name": "大提琴",
       "cost": 3,
+      "traits": []
+    },
+    "DA_BaronNashor19": {
+      "api_name": "DA_BaronNashor19",
+      "name": "纳什男爵",
+      "cost": 7,
       "traits": [
-        "月蚀骑士",
-        "狂战士",
-        "重装战士"
+        "一只怪乐团"
       ]
     },
-    "DA_Draven18": {
-      "api_name": "DA_Draven18",
-      "name": "德莱文",
+    "DA_BaronNashor19_Drum": {
+      "api_name": "DA_BaronNashor19_Drum",
+      "name": "鼓",
+      "cost": 1,
+      "traits": []
+    },
+    "DA_BaronNashor19_RiftHerald": {
+      "api_name": "DA_BaronNashor19_RiftHerald",
+      "name": "即兴先锋",
       "cost": 5,
-      "traits": [
-        "赏金猎人"
-      ]
+      "traits": []
     },
-    "DA_18_ElderDragon": {
-      "api_name": "DA_18_ElderDragon",
-      "name": "远古巨龙",
-      "cost": 5,
-      "traits": [
-        "顶级掠食者",
-        "峡谷野怪"
-      ]
-    },
-    "DA_18_Elise": {
-      "api_name": "DA_18_Elise",
-      "name": "伊莉丝",
-      "cost": 2,
-      "traits": [
-        "魔女",
-        "重装战士"
-      ]
-    },
-    "DA_18_Ezreal": {
-      "api_name": "DA_18_Ezreal",
-      "name": "伊泽瑞尔",
+    "DA_BaronNashor19_Trumpet": {
+      "api_name": "DA_BaronNashor19_Trumpet",
+      "name": "小号",
       "cost": 4,
-      "traits": [
-        "永恒之森",
-        "裁决使"
-      ]
+      "traits": []
     },
-    "DA_Fiddlesticks18": {
-      "api_name": "DA_Fiddlesticks18",
-      "name": "费德提克",
+    "DA_Braum19": {
+      "api_name": "DA_Braum19",
+      "name": "布隆",
       "cost": 3,
       "traits": [
-        "绝命花妖",
-        "护卫",
-        "法师"
+        "大触打击乐",
+        "主宰"
       ]
     },
-    "DA_18_GnarSmall": {
-      "api_name": "DA_18_GnarSmall",
-      "name": "纳尔",
-      "cost": 5,
+    "DA_Briar19": {
+      "api_name": "DA_Briar19",
+      "name": "贝蕾亚",
+      "cost": 3,
       "traits": [
-        "永恒之森",
-        "约德尔人和朋友",
-        "斗士"
+        "离子火花",
+        "舞者"
       ]
     },
-    "DA_Gromp18_AP": {
-      "api_name": "DA_Gromp18_AP",
-      "name": "魔沼蛙",
+    "DA_Camille19": {
+      "api_name": "DA_Camille19",
+      "name": "卡蜜尔",
       "cost": 2,
       "traits": [
-        "峡谷野怪",
-        "魔战士"
+        "摇滚恶魔",
+        "舞者"
       ]
     },
-    "DA_18_Hecarim": {
-      "api_name": "DA_18_Hecarim",
-      "name": "赫卡里姆",
+    "TFT19_Chogath": {
+      "api_name": "TFT19_Chogath",
+      "name": "吞噬万曲之兽",
+      "cost": 5,
+      "traits": []
+    },
+    "DA_Draven19": {
+      "api_name": "DA_Draven19",
+      "name": "德莱文",
       "cost": 3,
       "traits": [
-        "永恒之森",
-        "重装战士"
+        "大触打击乐",
+        "花式射手"
       ]
     },
-    "DA_18_Ivern": {
-      "api_name": "DA_18_Ivern",
-      "name": "艾翁",
+    "DA_DrMundo19": {
+      "api_name": "DA_DrMundo19",
+      "name": "蒙多医生",
       "cost": 5,
       "traits": [
-        "翠神"
+        "唱片大亨",
+        "经纪人"
       ]
     },
-    "DA_Karma18": {
-      "api_name": "DA_Karma18",
-      "name": "卡尔玛",
+    "DA_Ekko19": {
+      "api_name": "DA_Ekko19",
+      "name": "艾克",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "主宰",
+        "天才"
+      ]
+    },
+    "DA_Elise19": {
+      "api_name": "DA_Elise19",
+      "name": "伊莉丝",
       "cost": 1,
       "traits": [
-        "灵魂莲华",
+        "离子火花",
+        "主唱"
+      ]
+    },
+    "DA_Evelynn19": {
+      "api_name": "DA_Evelynn19",
+      "name": "伊芙琳",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "非主流"
+      ]
+    },
+    "DA_Ezreal19": {
+      "api_name": "DA_Ezreal19",
+      "name": "伊泽瑞尔",
+      "cost": 2,
+      "traits": [
+        "心之钢",
+        "安可"
+      ]
+    },
+    "DA_Galio19": {
+      "api_name": "DA_Galio19",
+      "name": "加里奥",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "主唱"
+      ]
+    },
+    "DA_Garen19": {
+      "api_name": "DA_Garen19",
+      "name": "盖伦",
+      "cost": 4,
+      "traits": [
+        "合成器浪潮",
+        "编舞师"
+      ]
+    },
+    "DA_Gnar19": {
+      "api_name": "DA_Gnar19",
+      "name": "纳尔",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "花式射手"
+      ]
+    },
+    "DA_Gragas19": {
+      "api_name": "DA_Gragas19",
+      "name": "古拉加斯",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "主宰"
+      ]
+    },
+    "DA_Graves19": {
+      "api_name": "DA_Graves19",
+      "name": "格雷福斯",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "非主流"
+      ]
+    },
+    "DA_Gwen19": {
+      "api_name": "DA_Gwen19",
+      "name": "格温",
+      "cost": 5,
+      "traits": [
+        "离子火花",
+        "灵罗吉他"
+      ]
+    },
+    "DA_Illaoi19": {
+      "api_name": "DA_Illaoi19",
+      "name": "俄洛伊",
+      "cost": 2,
+      "traits": [
+        "大触打击乐",
+        "主唱"
+      ]
+    },
+    "DA_Janna19": {
+      "api_name": "DA_Janna19",
+      "name": "迦娜",
+      "cost": 5,
+      "traits": [
+        "乐风仙子",
+        "国风",
+        "天才"
+      ]
+    },
+    "DA_Jax19": {
+      "api_name": "DA_Jax19",
+      "name": "贾克斯",
+      "cost": 2,
+      "traits": [
+        "电子舞曲",
+        "护卫",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Jhin19": {
+      "api_name": "DA_Jhin19",
+      "name": "烬",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "安可"
+      ]
+    },
+    "DA_Jinx19": {
+      "api_name": "DA_Jinx19",
+      "name": "金克丝",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "音乐制作人"
+      ]
+    },
+    "DA_Kaisa19": {
+      "api_name": "DA_Kaisa19",
+      "name": "卡莎",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "花式射手"
+      ]
+    },
+    "DA_Karthus19": {
+      "api_name": "DA_Karthus19",
+      "name": "卡尔萨斯",
+      "cost": 2,
+      "traits": [
+        "五杀乐队",
         "法师"
       ]
     },
-    "DA_18_Kayle": {
-      "api_name": "DA_18_Kayle",
+    "DA_Katarina19": {
+      "api_name": "DA_Katarina19",
+      "name": "卡特琳娜",
+      "cost": 1,
+      "traits": [
+        "古典乐",
+        "舞者"
+      ]
+    },
+    "DA_Kayle19": {
+      "api_name": "DA_Kayle19",
       "name": "凯尔",
-      "cost": 2,
+      "cost": 4,
       "traits": [
-        "日蚀骑士",
-        "迅捷射手"
+        "五杀乐队",
+        "迅击鼓手"
       ]
     },
-    "DA_18_Kennen": {
-      "api_name": "DA_18_Kennen",
+    "DA_Kayn19": {
+      "api_name": "DA_Kayn19",
+      "name": "凯隐",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "DA_Kennen19": {
+      "api_name": "DA_Kennen19",
       "name": "凯南",
-      "cost": 5,
+      "cost": 1,
       "traits": [
-        "地狱火",
-        "裁决使"
+        "真实伤害",
+        "护卫"
       ]
     },
-    "DA_18_KhaZix": {
-      "api_name": "DA_18_KhaZix",
-      "name": "卡兹克",
-      "cost": 3,
-      "traits": [
-        "宿敌"
-      ]
-    },
-    "DA_18_Kobuko": {
-      "api_name": "DA_18_Kobuko",
+    "DA_Kobuko19": {
+      "api_name": "DA_Kobuko19",
       "name": "可酷伯",
       "cost": 1,
       "traits": [
-        "约德尔人和朋友",
-        "斗士"
+        "高能流行",
+        "主唱"
       ]
     },
-    "DA_KogMaw18_AD": {
-      "api_name": "DA_KogMaw18_AD",
-      "name": "克格莫",
+    "DA_KSante19": {
+      "api_name": "DA_KSante19",
+      "name": "奎桑提",
       "cost": 3,
       "traits": [
-        "帝王斑蝶",
-        "魔战士",
-        "神谕"
+        "心之钢",
+        "护卫"
       ]
     },
-    "TFT18_KrugMini": {
-      "api_name": "TFT18_KrugMini",
-      "name": "小型石甲虫",
-      "cost": 3,
-      "traits": []
-    },
-    "DA_Krug18": {
-      "api_name": "DA_Krug18",
-      "name": "远古石甲虫",
-      "cost": 3,
+    "DA_LeeSin19": {
+      "api_name": "DA_LeeSin19",
+      "name": "李青",
+      "cost": 5,
       "traits": [
-        "峡谷野怪",
-        "斗士"
+        "国风"
       ]
     },
-    "DA_18_LeBlanc": {
-      "api_name": "DA_18_LeBlanc",
-      "name": "乐芙兰",
+    "DA_Leona19": {
+      "api_name": "DA_Leona19",
+      "name": "蕾欧娜",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "护卫",
+        "经纪人"
+      ]
+    },
+    "DA_Lillia19": {
+      "api_name": "DA_Lillia19",
+      "name": "莉莉娅",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "护卫"
+      ]
+    },
+    "DA_Locke19": {
+      "api_name": "DA_Locke19",
+      "name": "洛克",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Lucian19": {
+      "api_name": "DA_Lucian19",
+      "name": "卢锡安",
       "cost": 2,
       "traits": [
-        "永恒之森",
+        "爵士乐",
+        "音乐制作人",
+        "安可"
+      ]
+    },
+    "DA_Lulu19": {
+      "api_name": "DA_Lulu19",
+      "name": "璐璐",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "编舞师"
+      ]
+    },
+    "DA_Lux19": {
+      "api_name": "DA_Lux19",
+      "name": "拉克丝",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "天才"
+      ]
+    },
+    "DA_Malzahar19": {
+      "api_name": "DA_Malzahar19",
+      "name": "玛尔扎哈",
+      "cost": 3,
+      "traits": [
+        "作曲家",
+        "天才"
+      ]
+    },
+    "DA_Mel19": {
+      "api_name": "DA_Mel19",
+      "name": "梅尔",
+      "cost": 4,
+      "traits": [
+        "R&B",
         "法师"
       ]
     },
-    "DA_18_Leona": {
-      "api_name": "DA_18_Leona",
-      "name": "蕾欧娜",
+    "DA_MissFortune19": {
+      "api_name": "DA_MissFortune19",
+      "name": "厄运小姐",
+      "cost": 5,
+      "traits": [
+        "8比特音乐",
+        "音乐制作人"
+      ]
+    },
+    "DA_Mordekaiser19": {
+      "api_name": "DA_Mordekaiser19",
+      "name": "莫德凯撒",
+      "cost": 5,
+      "traits": [
+        "五杀乐队"
+      ]
+    },
+    "DA_Nasus19": {
+      "api_name": "DA_Nasus19",
+      "name": "内瑟斯",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "护卫"
+      ]
+    },
+    "DA_Neeko19": {
+      "api_name": "DA_Neeko19",
+      "name": "妮蔻",
       "cost": 1,
       "traits": [
-        "日蚀骑士",
-        "护卫"
+        "K/DA",
+        "安可",
+        "天才"
       ]
     },
-    "DA_18_Lillia": {
-      "api_name": "DA_18_Lillia",
-      "name": "莉莉娅",
-      "cost": 4,
-      "traits": [
-        "花仙子",
-        "护卫"
-      ]
-    },
-    "TFT18_Lux_Base": {
-      "api_name": "TFT18_Lux_Base",
-      "name": "拉克丝",
+    "DA_Nidalee19": {
+      "api_name": "DA_Nidalee19",
+      "name": "奈德丽",
       "cost": 5,
       "traits": [
-        "自然之力！大元素使"
+        "马里亚奇",
+        "编舞师"
       ]
     },
-    "DA_18_Malphite": {
-      "api_name": "DA_18_Malphite",
-      "name": "墨菲特",
-      "cost": 4,
-      "traits": [
-        "黑荆棘",
-        "魔岩巨兽"
-      ]
-    },
-    "DA_18_Maokai": {
-      "api_name": "DA_18_Maokai",
-      "name": "茂凯",
+    "DA_Nunu19": {
+      "api_name": "DA_Nunu19",
+      "name": "努努和威朗普",
       "cost": 5,
       "traits": [
-        "远古树精",
+        "迪斯科",
+        "主唱"
+      ]
+    },
+    "DA_Olaf19": {
+      "api_name": "DA_Olaf19",
+      "name": "奥拉夫",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "摇滚恶魔",
         "主宰"
       ]
     },
-    "DA_18_MasterYi_AD": {
-      "api_name": "DA_18_MasterYi_AD",
-      "name": "易",
-      "cost": 3,
-      "traits": [
-        "灵魂莲华",
-        "魔战士"
-      ]
-    },
-    "DA_18_Morgana": {
-      "api_name": "DA_18_Morgana",
-      "name": "莫甘娜",
-      "cost": 4,
-      "traits": [
-        "魔女",
-        "神谕"
-      ]
-    },
-    "DA_Murkwolf18": {
-      "api_name": "DA_Murkwolf18",
-      "name": "暗影狼",
-      "cost": 2,
-      "traits": [
-        "峡谷野怪",
-        "狂战士"
-      ]
-    },
-    "DA_Nidalee18_AP": {
-      "api_name": "DA_Nidalee18_AP",
-      "name": "奈德丽",
-      "cost": 4,
-      "traits": [
-        "野兽之灵",
-        "魔战士"
-      ]
-    },
-    "TFT18_NunuWillump": {
-      "api_name": "TFT18_NunuWillump",
-      "name": "努努和威朗普",
-      "cost": 1,
+    "TFT19_Demonvision_InfernalIdol": {
+      "api_name": "TFT19_Demonvision_InfernalIdol",
+      "name": "地狱偶像",
+      "cost": 0,
       "traits": []
     },
-    "DA_18_Ornn": {
-      "api_name": "DA_18_Ornn",
-      "name": "奥恩",
-      "cost": 1,
-      "traits": [
-        "永恒之森",
-        "护卫"
-      ]
-    },
-    "DA_18_Rakan": {
-      "api_name": "DA_18_Rakan",
-      "name": "洛",
-      "cost": 1,
-      "traits": [
-        "花仙子",
-        "主宰",
-        "重装战士"
-      ]
-    },
-    "DA_18_Rammus": {
-      "api_name": "DA_18_Rammus",
-      "name": "拉莫斯",
-      "cost": 3,
-      "traits": [
-        "约德尔人和朋友",
-        "护卫"
-      ]
-    },
-    "DA_18_RekSai": {
-      "api_name": "DA_18_RekSai",
-      "name": "雷克塞",
-      "cost": 1,
-      "traits": [
-        "黑荆棘",
-        "斗士"
-      ]
-    },
-    "DA_18_Rengar": {
-      "api_name": "DA_18_Rengar",
-      "name": "雷恩加尔",
-      "cost": 3,
-      "traits": [
-        "宿敌"
-      ]
-    },
-    "DA_Scuttlecrab18": {
-      "api_name": "DA_Scuttlecrab18",
-      "name": "峡谷迅捷蟹",
-      "cost": 2,
-      "traits": [
-        "峡谷野怪",
-        "主宰"
-      ]
-    },
-    "DA_18_Sejuani": {
-      "api_name": "DA_18_Sejuani",
-      "name": "瑟庄妮",
-      "cost": 2,
-      "traits": [
-        "日蚀骑士",
-        "主宰"
-      ]
-    },
-    "DA_Sentinel18": {
-      "api_name": "DA_Sentinel18",
-      "name": "苍蓝雕纹魔像",
-      "cost": 4,
-      "traits": [
-        "峡谷野怪",
-        "重装战士",
-        "神谕"
-      ]
-    },
-    "DA_18_Sentry": {
-      "api_name": "DA_18_Sentry",
-      "name": "苍蓝哨戒",
-      "cost": 1,
-      "traits": [
-        "峡谷野怪",
-        "神谕"
-      ]
-    },
-    "DA_18_Sett": {
-      "api_name": "DA_18_Sett",
-      "name": "瑟提",
-      "cost": 4,
-      "traits": [
-        "灵魂莲华",
-        "斗士"
-      ]
-    },
-    "DA_18_Shen": {
-      "api_name": "DA_18_Shen",
-      "name": "慎",
-      "cost": 2,
-      "traits": [
-        "地狱火",
-        "护卫"
-      ]
-    },
-    "DA_18_Sivir": {
-      "api_name": "DA_18_Sivir",
-      "name": "希维尔",
-      "cost": 4,
-      "traits": [
-        "野兽之灵",
-        "猎人"
-      ]
-    },
-    "DA_18_Soraka": {
-      "api_name": "DA_18_Soraka",
-      "name": "索拉卡",
-      "cost": 4,
-      "traits": [
-        "绝命花妖",
-        "裁决使"
-      ]
-    },
-    "DA_Taric18": {
-      "api_name": "DA_Taric18",
-      "name": "塔里克",
+    "DA_Pyke19": {
+      "api_name": "DA_Pyke19",
+      "name": "派克",
       "cost": 5,
       "traits": [
-        "宝石骑士",
-        "重装战士"
+        "摇滚恶魔",
+        "非主流"
       ]
     },
-    "DA_18_Teemo": {
-      "api_name": "DA_18_Teemo",
-      "name": "提莫",
+    "DA_Qiyana19": {
+      "api_name": "DA_Qiyana19",
+      "name": "奇亚娜",
       "cost": 2,
       "traits": [
-        "约德尔人和朋友",
-        "神谕"
+        "真实伤害",
+        "非主流"
       ]
     },
-    "DA_18_Tristana": {
-      "api_name": "DA_18_Tristana",
-      "name": "崔丝塔娜",
+    "DA_Rakan19": {
+      "api_name": "DA_Rakan19",
+      "name": "洛",
+      "cost": 7,
+      "traits": [
+        "幻翎BOYS",
+        "编舞师"
+      ]
+    },
+    "DA_Rell19": {
+      "api_name": "DA_Rell19",
+      "name": "芮尔",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "节奏大师"
+      ]
+    },
+    "DA_RenataGlasc19": {
+      "api_name": "DA_RenataGlasc19",
+      "name": "烈娜塔·戈拉斯克",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "编舞师"
+      ]
+    },
+    "DA_Renekton19": {
+      "api_name": "DA_Renekton19",
+      "name": "雷克顿",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "主唱"
+      ]
+    },
+    "DA_Samira19": {
+      "api_name": "DA_Samira19",
+      "name": "莎弥拉",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "非主流",
+        "花式射手"
+      ]
+    },
+    "DA_Senna19": {
+      "api_name": "DA_Senna19",
+      "name": "赛娜",
       "cost": 3,
       "traits": [
-        "花仙子",
-        "约德尔人和朋友",
-        "猎人"
+        "真实伤害",
+        "音乐制作人"
       ]
     },
-    "DA_18_Varus": {
-      "api_name": "DA_18_Varus",
+    "DA_Seraphine19_Indie": {
+      "api_name": "DA_Seraphine19_Indie",
+      "name": "萨勒芬妮",
+      "cost": 2,
+      "traits": [
+        "独立音乐人"
+      ]
+    },
+    "DA_Sett19": {
+      "api_name": "DA_Sett19",
+      "name": "瑟提",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "主唱"
+      ]
+    },
+    "DA_Shyvana19": {
+      "api_name": "DA_Shyvana19",
+      "name": "希瓦娜",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "主唱"
+      ]
+    },
+    "DA_Smeech19": {
+      "api_name": "DA_Smeech19",
+      "name": "史密奇",
+      "cost": 7,
+      "traits": [
+        "爵士乐",
+        "舞者"
+      ]
+    },
+    "DA_Sona19": {
+      "api_name": "DA_Sona19",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏"
+      ]
+    },
+    "DA_Swain19": {
+      "api_name": "DA_Swain19",
+      "name": "斯维因",
+      "cost": 3,
+      "traits": [
+        "摇滚恶魔",
+        "法师",
+        "主唱"
+      ]
+    },
+    "DA_Syndra19": {
+      "api_name": "DA_Syndra19",
+      "name": "辛德拉",
+      "cost": 3,
+      "traits": [
+        "海之歌",
+        "编舞师"
+      ]
+    },
+    "DA_Taliyah19": {
+      "api_name": "DA_Taliyah19",
+      "name": "塔莉垭",
+      "cost": 5,
+      "traits": [
+        "海之歌",
+        "安可"
+      ]
+    },
+    "DA_Taric19": {
+      "api_name": "DA_Taric19",
+      "name": "塔里克",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ]
+    },
+    "DA_Teemo19": {
+      "api_name": "DA_Teemo19",
+      "name": "提莫",
+      "cost": 5,
+      "traits": [
+        "高能流行",
+        "气氛大王"
+      ]
+    },
+    "DA_Thresh19": {
+      "api_name": "DA_Thresh19",
+      "name": "锤石",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "主唱"
+      ]
+    },
+    "DA_Tibbers19": {
+      "api_name": "DA_Tibbers19",
+      "name": "提伯斯",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "护卫"
+      ]
+    },
+    "DA_Tristana19": {
+      "api_name": "DA_Tristana19",
+      "name": "崔丝塔娜",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "音乐制作人"
+      ]
+    },
+    "DA_TwistedFate19": {
+      "api_name": "DA_TwistedFate19",
+      "name": "崔斯特",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "花式射手"
+      ]
+    },
+    "DA_Varus19": {
+      "api_name": "DA_Varus19",
       "name": "韦鲁斯",
       "cost": 1,
       "traits": [
-        "地狱火",
-        "迅捷射手"
+        "摇滚恶魔",
+        "安可"
       ]
     },
-    "DA_18_Veigar": {
-      "api_name": "DA_18_Veigar",
-      "name": "维迦",
-      "cost": 1,
+    "DA_Vayne19": {
+      "api_name": "DA_Vayne19",
+      "name": "薇恩",
+      "cost": 4,
       "traits": [
-        "黑荆棘",
-        "约德尔人和朋友",
-        "法师"
+        "摇滚恶魔",
+        "花式射手"
       ]
     },
-    "DA_Vi18": {
-      "api_name": "DA_Vi18",
+    "DA_Vi19": {
+      "api_name": "DA_Vi19",
       "name": "蔚",
-      "cost": 3,
+      "cost": 5,
       "traits": [
-        "野兽之灵",
+        "电子舞曲",
         "主宰"
       ]
     },
-    "DA_18_Warwick": {
-      "api_name": "DA_18_Warwick",
-      "name": "沃里克",
-      "cost": 2,
+    "DA_Viego19": {
+      "api_name": "DA_Viego19",
+      "name": "佛耶戈",
+      "cost": 3,
       "traits": [
-        "黑荆棘",
-        "狂战士"
+        "五杀乐队",
+        "编舞师",
+        "舞者"
       ]
     },
-    "DA_18_Xayah": {
-      "api_name": "DA_18_Xayah",
-      "name": "霞",
-      "cost": 1,
+    "DA_Vladimir19": {
+      "api_name": "DA_Vladimir19",
+      "name": "弗拉基米尔",
+      "cost": 5,
       "traits": [
-        "永恒之森",
-        "花仙子",
-        "迅捷射手"
+        "古典乐",
+        "法师"
       ]
     },
-    "DA_18_Yorick": {
-      "api_name": "DA_18_Yorick",
-      "name": "约里克",
-      "cost": 1,
-      "traits": [
-        "灵魂莲华",
-        "主宰",
-        "召唤师"
-      ]
-    },
-    "TFT18_Yorick_Spirit": {
-      "api_name": "TFT18_Yorick_Spirit",
-      "name": "夜幽游灵",
-      "cost": 0,
-      "traits": []
-    },
-    "DA_18_Yunara": {
-      "api_name": "DA_18_Yunara",
-      "name": "芸阿娜",
-      "cost": 2,
-      "traits": [
-        "灵魂莲华",
-        "裁决使"
-      ]
-    },
-    "DA_18_Zyra": {
-      "api_name": "DA_18_Zyra",
-      "name": "婕拉",
+    "DA_Wukong19": {
+      "api_name": "DA_Wukong19",
+      "name": "孙悟空",
       "cost": 4,
       "traits": [
-        "荆棘之兴",
-        "召唤师"
+        "国风"
       ]
     },
-    "TFT18_Elderwood_TreeSummon": {
-      "api_name": "TFT18_Elderwood_TreeSummon",
-      "name": "生命花",
+    "DA_Xayah19": {
+      "api_name": "DA_Xayah19",
+      "name": "霞",
+      "cost": 4,
+      "traits": [
+        "国风",
+        "音乐制作人"
+      ]
+    },
+    "DA_Yasuo19": {
+      "api_name": "DA_Yasuo19",
+      "name": "亚索",
+      "cost": 4,
+      "traits": [
+        "真实伤害",
+        "舞者"
+      ]
+    },
+    "DA_Yone19": {
+      "api_name": "DA_Yone19",
+      "name": "永恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "DA_Yorick19": {
+      "api_name": "DA_Yorick19",
+      "name": "约里克",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "主宰"
+      ]
+    },
+    "DA_Yunara19": {
+      "api_name": "DA_Yunara19",
+      "name": "芸阿娜",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Yuumi19": {
+      "api_name": "DA_Yuumi19",
+      "name": "悠米",
+      "cost": 4,
+      "traits": [
+        "大触打击乐",
+        "安可"
+      ]
+    },
+    "DA_Zac19": {
+      "api_name": "DA_Zac19",
+      "name": "扎克",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ]
+    },
+    "DA_Zeri19": {
+      "api_name": "DA_Zeri19",
+      "name": "泽丽",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Ziggs19": {
+      "api_name": "DA_Ziggs19",
+      "name": "吉格斯",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "法师",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Zoe19": {
+      "api_name": "DA_Zoe19",
+      "name": "佐伊",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "法师"
+      ]
+    },
+    "DA_19_IonicSparkFan": {
+      "api_name": "DA_19_IonicSparkFan",
+      "name": "离子火花粉丝",
       "cost": 0,
       "traits": []
     },
-    "TFT18_Elderwood_GolemSummon": {
-      "api_name": "TFT18_Elderwood_GolemSummon",
-      "name": "深林守卫",
+    "TFT19_Bongos": {
+      "api_name": "TFT19_Bongos",
+      "name": "邦戈鼓",
       "cost": 0,
       "traits": []
     },
-    "TFT18_SprykinSummonMelee": {
-      "api_name": "TFT18_SprykinSummonMelee",
-      "name": "将1个【约德尔人和朋友】拖至【毛茸茸大朋友】身上以选择其【骑乘者】。",
+    "TFT19_Maracas": {
+      "api_name": "TFT19_Maracas",
+      "name": "砂槌",
+      "cost": 0,
+      "traits": []
+    },
+    "TFT19_Panflute": {
+      "api_name": "TFT19_Panflute",
+      "name": "排箫",
+      "cost": 0,
+      "traits": []
+    },
+    "TFT19_Rainstick": {
+      "api_name": "TFT19_Rainstick",
+      "name": "雨棍",
+      "cost": 0,
+      "traits": []
+    },
+    "TFT19_Steeldrum": {
+      "api_name": "TFT19_Steeldrum",
+      "name": "钢鼓",
+      "cost": 0,
+      "traits": []
+    },
+    "TFT19_Ukelele": {
+      "api_name": "TFT19_Ukelele",
+      "name": "尤克里里",
+      "cost": 0,
+      "traits": []
+    },
+    "DA_19_Pentakill_Ghoul": {
+      "api_name": "DA_19_Pentakill_Ghoul",
+      "name": "五杀乐队恶鬼",
+      "cost": 0,
+      "traits": []
+    },
+    "DA_19_Pentakill_Maiden": {
+      "api_name": "DA_19_Pentakill_Maiden",
+      "name": "铁娘子",
       "cost": 0,
       "traits": []
     }

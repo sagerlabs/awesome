@@ -1,0 +1,536 @@
+{
+  "cluster_id": "430018",
+  "tft_set": "TFTSet19",
+  "units": [
+    "艾希",
+    "加里奥",
+    "俄洛伊",
+    "雷克顿",
+    "斯维因",
+    "塔里克",
+    "扎克",
+    "佐伊"
+  ],
+  "traits": [
+    "法师 (1)",
+    "主唱 (2)",
+    "主宰 (1)",
+    "海之歌 (2)"
+  ],
+  "stars": [
+    "雷克顿",
+    "艾希",
+    "俄洛伊",
+    "安妮",
+    "烈娜塔·戈拉斯克",
+    "卡尔萨斯",
+    "萨勒芬妮"
+  ],
+  "name_string": "DA_Renekton19_HeroAugment, DA_Frontman19",
+  "display_names": [
+    {
+      "name": "海之歌",
+      "type": "trait",
+      "score": 1.8574593796159526
+    },
+    {
+      "name": "雷克顿",
+      "type": "unit",
+      "score": 4.453840472673559
+    }
+  ],
+  "count": 4133,
+  "avg_placement": 4.8386,
+  "top4_rate": 0.4389,
+  "win_rate": 0.0385,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "雷克顿",
+      "items": [
+        "石像鬼石板甲",
+        "斯特拉克的挑战护手",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 3,
+      "count": 11,
+      "score": 0.6625,
+      "place_change": -1.838,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "斯特拉克的挑战护手": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "艾希",
+      "items": [
+        "死亡之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 3.2667,
+      "count": 15,
+      "score": 0.2758,
+      "place_change": -1.571,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "unit": "扎克",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.9121,
+      "count": 91,
+      "score": 0.2143,
+      "place_change": -0.926,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "俄洛伊",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.5455,
+      "count": 11,
+      "score": 0.1239,
+      "place_change": -1.292,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "圣盾使的誓约": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 3442,
+      "avg": 4.7153,
+      "pcnt": 0.84737
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 3350,
+      "avg": 4.6731,
+      "pcnt": 0.82472
+    },
+    "斯特拉克的挑战护手": {
+      "itemNames": "DA_SteraksGage",
+      "count": 2715,
+      "avg": 4.793,
+      "pcnt": 0.66839
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 1778,
+      "avg": 4.6367,
+      "pcnt": 0.43772
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 1621,
+      "avg": 4.6755,
+      "pcnt": 0.39906
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 1427,
+      "avg": 4.6097,
+      "pcnt": 0.3513
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 1116,
+      "avg": 4.6604,
+      "pcnt": 0.27474
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 1094,
+      "avg": 4.3812,
+      "pcnt": 0.26933
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 798,
+      "avg": 4.4474,
+      "pcnt": 0.19645
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 12,
+      "avg": 5,
+      "pick_rate": 0.001443
+    },
+    {
+      "day": "2026-12-03",
+      "count": 174,
+      "avg": 4.8966,
+      "pick_rate": 0.001891
+    },
+    {
+      "day": "2026-12-04",
+      "count": 575,
+      "avg": 4.8539,
+      "pick_rate": 0.001919
+    },
+    {
+      "day": "2026-12-05",
+      "count": 1164,
+      "avg": 4.7904,
+      "pick_rate": 0.002144
+    },
+    {
+      "day": "2026-12-06",
+      "count": 2103,
+      "avg": 4.8764,
+      "pick_rate": 0.002581
+    },
+    {
+      "day": "2026-12-07",
+      "count": 274,
+      "avg": 4.719,
+      "pick_rate": 0.002111
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.223,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430018",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "塔里克",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "塔里克 收到后排，紧贴 扎克 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "石像鬼石板甲",
+            "圣盾使的誓约"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "斯特拉克的挑战护手",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "佐伊",
+          "champion_id": "DA_Zoe19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

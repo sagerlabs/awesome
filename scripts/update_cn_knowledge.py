@@ -561,10 +561,41 @@ def parse_patch_note_page(page_html: str, source_url: str) -> dict[str, Any]:
     time_match = re.search(r'(?is)<span[^>]*class=["\']art-time["\'][^>]*data=["\']([^"\']+)["\'][^>]*>(.*?)</span>', page_html)
     title = html_fragment_to_text(title_match.group(1)) if title_match else "云顶之弈版本更新公告"
     published_at = html_fragment_to_text(time_match.group(2)) if time_match else ""
+    return build_patch_note(title, published_at, extract_article_html(page_html), source_url)
+
+
+# 新版官网公告页（lol.qq.com/news/space-detail.shtml?docid=…）是前端渲染的，
+# 正文要走 cmc 内容接口取：sTitle / sCreated / sContent（HTML 片段）。
+CMC_CONTENT_API = "https://apps.game.qq.com/cmc/zmMcnContentInfo?r0=jsonp&source=web_pc&type=0&docid="
+DOCID_URL_PATTERN = re.compile(r"[?&]docid=(\d+)")
+
+
+def fetch_patch_note_cmc(docid: str) -> dict[str, Any]:
+    request = urllib.request.Request(
+        CMC_CONTENT_API + docid,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+            ),
+            "Referer": "https://lol.qq.com/",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        raw = decode_html(response.read())
+    # jsonp 包装：callback({...});
+    match = re.match(r"^\s*[\w$.]+\((.*)\)\s*;?\s*$", raw, flags=re.S)
+    payload = json.loads(match.group(1) if match else raw)
+    result = (payload.get("data") or {}).get("result") or {}
+    if not result.get("sContent"):
+        raise RuntimeError(f"cmc 内容接口没有返回正文（docid={docid}）")
+    return result
+
+
+def build_patch_note(title: str, published_at: str, article_html: str, source_url: str) -> dict[str, Any]:
     patch_match = re.search(r"(\d+\.\d+)", title)
     patch = patch_match.group(1) if patch_match else "unknown"
 
-    article_html = extract_article_html(page_html)
     tokens = re.split(r"(?is)(<h[34][^>]*>.*?</h[34]>)", article_html)
     sections: list[dict[str, Any]] = []
     current_title = "更新总览"
@@ -626,8 +657,20 @@ def fetch_patch_note_page(url: str) -> str:
 
 def update_patch_notes(url: str, knowledge_dir: Path) -> None:
     print("阶段 4/4: 获取并结构化官方版本公告")
-    page_html = fetch_patch_note_page(url)
-    patch_note = parse_patch_note_page(page_html, url)
+    docid_match = DOCID_URL_PATTERN.search(url)
+    if docid_match:
+        result = fetch_patch_note_cmc(docid_match.group(1))
+        patch_note = build_patch_note(
+            result.get("sTitle") or "云顶之弈版本更新公告",
+            result.get("sCreated") or "",
+            result["sContent"],
+            url,
+        )
+    else:
+        page_html = fetch_patch_note_page(url)
+        patch_note = parse_patch_note_page(page_html, url)
+    if patch_note.get("patch") == "unknown":
+        raise RuntimeError(f"无法从公告标题解析版本号：{patch_note.get('title')}")
     patch = sanitize_filename(patch_note.get("patch") or "unknown")
     output_path = knowledge_dir / "patch_notes" / f"{patch}.json"
     write_json(output_path, patch_note)

@@ -1,0 +1,464 @@
+{
+  "cluster_id": "430028",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "阿萝拉",
+    "伊莉丝",
+    "格温",
+    "金克丝",
+    "蕾欧娜",
+    "厄运小姐",
+    "希瓦娜",
+    "提伯斯"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "主唱 (1)",
+    "灵罗吉他 (1)",
+    "音乐制作人 (1)",
+    "离子火花 (3)",
+    "8比特音乐 (1)"
+  ],
+  "stars": [],
+  "name_string": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+  "display_names": [
+    {
+      "name": "离子火花",
+      "type": "trait",
+      "score": 2.7460415806140714
+    },
+    {
+      "name": "金克丝",
+      "type": "unit",
+      "score": 4.058309238606636
+    }
+  ],
+  "count": 44206,
+  "avg_placement": 4.6555,
+  "top4_rate": 0.4585,
+  "win_rate": 0.111,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.1636,
+      "count": 2787,
+      "score": 0.4202,
+      "place_change": -0.492,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "金克丝",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.5424,
+      "count": 10938,
+      "score": 0.369,
+      "place_change": -0.113,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "unit": "格温",
+      "items": [
+        "正义之手",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.3846,
+      "count": 91,
+      "score": 0.197,
+      "place_change": -1.271,
+      "priority_scores": {
+        "正义之手": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "阿萝拉",
+      "items": [
+        "大天使之杖",
+        "莫雷洛秘典",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.4872,
+      "count": 117,
+      "score": 0.1159,
+      "place_change": -1.168,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "莫雷洛秘典": 85,
+        "朔极之矛": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 39958,
+      "avg": 4.5492,
+      "pcnt": 0.91693
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 38413,
+      "avg": 4.5916,
+      "pcnt": 0.88148
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 33876,
+      "avg": 4.567,
+      "pcnt": 0.77736
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 27036,
+      "avg": 4.4717,
+      "pcnt": 0.6204
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 22708,
+      "avg": 4.478,
+      "pcnt": 0.52109
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 15800,
+      "avg": 4.408,
+      "pcnt": 0.36257
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 13128,
+      "avg": 4.3742,
+      "pcnt": 0.30125
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 12260,
+      "avg": 4.2232,
+      "pcnt": 0.28133
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 10771,
+      "avg": 4.1524,
+      "pcnt": 0.24717
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 8049,
+      "avg": 4.1983,
+      "pcnt": 0.1847
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 4475,
+      "avg": 4.0856,
+      "pcnt": 0.10269
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 180,
+      "avg": 4.4889,
+      "pick_rate": 0.02165
+    },
+    {
+      "day": "2026-12-03",
+      "count": 2242,
+      "avg": 4.5852,
+      "pick_rate": 0.024372
+    },
+    {
+      "day": "2026-12-04",
+      "count": 7613,
+      "avg": 4.6791,
+      "pick_rate": 0.025404
+    },
+    {
+      "day": "2026-12-05",
+      "count": 13460,
+      "avg": 4.6673,
+      "pick_rate": 0.024792
+    },
+    {
+      "day": "2026-12-06",
+      "count": 20215,
+      "avg": 4.6379,
+      "pick_rate": 0.024805
+    },
+    {
+      "day": "2026-12-07",
+      "count": 3059,
+      "avg": 4.6927,
+      "pick_rate": 0.023567
+    }
+  ],
+  "levelling": "Fast 8",
+  "difficulty": -0.255,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast8"
+  ],
+  "plan": {
+    "cluster_id": "430028",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "莫雷洛秘典",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "厄运小姐",
+          "champion_id": "DA_MissFortune19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "安妮",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "安妮 收到后排，紧贴 金克丝 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "莫雷洛秘典",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "鬼索的狂暴之刃",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "孙悟空",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.7741
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "tier": "C",
+      "avg_placement": 4.96
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430022",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Leona19",
+      "items": [
+        "石像鬼石板甲",
+        "天祈绘卷",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.7634,
+      "count": 131,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "天祈绘卷": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "items": [
+        "石像鬼石板甲",
+        "天祈绘卷",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.3939,
+      "count": 33,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "天祈绘卷": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
+}

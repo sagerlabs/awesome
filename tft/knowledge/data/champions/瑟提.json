@@ -2,176 +2,61 @@
   "name": "瑟提",
   "appear_in_comps": [
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "tier": "A",
-      "avg_placement": 4.3346
+      "avg_placement": 4.3688
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
-      "tier": "A",
-      "avg_placement": 4.3357
+      "cluster_id": "430030",
+      "comp_name": "DA_Encore19, DA_Ezreal19",
+      "tier": "D",
+      "avg_placement": 5.1809
     },
     {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
-      "tier": "A",
-      "avg_placement": 4.4939
+      "cluster_id": "430048",
+      "comp_name": "DA_Heartsteel19, DA_Alune19",
+      "tier": "D",
+      "avg_placement": 5.2509
     },
     {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
-      "tier": "A",
-      "avg_placement": 4.5193
-    },
-    {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
-      "tier": "B",
-      "avg_placement": 4.5472
-    },
-    {
-      "cluster_id": "426034",
-      "comp_name": "DA_18_Executioner, DA_18_Azir",
-      "tier": "B",
-      "avg_placement": 4.6172
-    },
-    {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "tier": "B",
-      "avg_placement": 4.7055
-    },
-    {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "tier": "B",
-      "avg_placement": 4.731
-    },
-    {
-      "cluster_id": "426044",
-      "comp_name": "DA_18_Sprykin, DA_18_Veigar",
-      "tier": "C",
-      "avg_placement": 4.8811
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "tier": "C",
-      "avg_placement": 4.9679
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "tier": "D",
+      "avg_placement": 5.3656
     }
   ],
   "builds": [
     {
-      "cluster_id": "426010",
-      "comp_name": "DA_18_Invoker, DA_18_Ahri",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "items": [
-        "石像鬼石板甲",
-        "振奋盔甲",
-        "狂徒铠甲"
+        "正义之手",
+        "无尽之刃",
+        "强袭者的链枷"
       ],
-      "avg_placement": 3.8872,
-      "count": 3147,
+      "avg_placement": 4.1189,
+      "count": 1438,
       "priority_scores": {
-        "石像鬼石板甲": 100,
-        "振奋盔甲": 85,
-        "狂徒铠甲": 72
+        "正义之手": 100,
+        "无尽之刃": 85,
+        "强袭者的链枷": 72
       }
     },
     {
-      "cluster_id": "426005",
-      "comp_name": "DA_18_Executioner, DA_18_Sett",
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
       "items": [
+        "薄暮法袍",
         "石像鬼石板甲",
-        "振奋盔甲",
-        "狂徒铠甲"
+        "日炎斗篷"
       ],
-      "avg_placement": 4.0277,
-      "count": 1409,
+      "avg_placement": 4.3456,
+      "count": 136,
       "priority_scores": {
-        "石像鬼石板甲": 100,
-        "振奋盔甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426020",
-      "comp_name": "DA_18_Blossom, DA_18_Zyra",
-      "items": [
-        "石像鬼石板甲",
-        "振奋盔甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 4.047,
-      "count": 617,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "振奋盔甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426034",
-      "comp_name": "DA_18_Executioner, DA_18_Azir",
-      "items": [
-        "巨龙之爪",
-        "石像鬼石板甲",
-        "石像鬼石板甲"
-      ],
-      "avg_placement": 3.0556,
-      "count": 18,
-      "priority_scores": {
-        "巨龙之爪": 100,
-        "石像鬼石板甲": 72
-      }
-    },
-    {
-      "cluster_id": "426038",
-      "comp_name": "DA_18_Blossom, DA_18_Ahri",
-      "items": [
-        "适应性头盔",
-        "石像鬼石板甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.5135,
-      "count": 74,
-      "priority_scores": {
-        "适应性头盔": 100,
+        "薄暮法袍": 100,
         "石像鬼石板甲": 85,
-        "狂徒铠甲": 72
-      }
-    },
-    {
-      "cluster_id": "426046",
-      "comp_name": "DA_18_Blossom, DA_18_Sett",
-      "items": [
-        "石像鬼石板甲",
-        "圣盾使的誓约",
-        "坚定之心"
-      ],
-      "avg_placement": 3.4286,
-      "count": 21,
-      "priority_scores": {
-        "石像鬼石板甲": 100,
-        "圣盾使的誓约": 85,
-        "坚定之心": 72
-      }
-    },
-    {
-      "cluster_id": "426052",
-      "comp_name": "DA_18_Spellweaver, DA_18_Ahri",
-      "items": [
-        "棘刺背心",
-        "石像鬼石板甲",
-        "狂徒铠甲"
-      ],
-      "avg_placement": 3.3333,
-      "count": 30,
-      "priority_scores": {
-        "棘刺背心": 100,
-        "石像鬼石板甲": 85,
-        "狂徒铠甲": 72
+        "日炎斗篷": 72
       }
     }
   ]

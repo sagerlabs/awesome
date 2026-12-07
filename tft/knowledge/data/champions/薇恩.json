@@ -1,0 +1,139 @@
+{
+  "name": "薇恩",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "tier": "A",
+      "avg_placement": 4.3217
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "tier": "A",
+      "avg_placement": 4.3446
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "tier": "B",
+      "avg_placement": 4.6277
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "tier": "B",
+      "avg_placement": 4.7265
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "tier": "B",
+      "avg_placement": 4.7545
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "tier": "C",
+      "avg_placement": 5.0448
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430002",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_Graves19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.1239,
+      "count": 28428,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 4.2622,
+      "count": 9851,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "海妖之怒": 72
+      }
+    },
+    {
+      "cluster_id": "430032",
+      "comp_name": "DA_Illbeats19, DA_Draven19",
+      "items": [
+        "巨人杀手",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 2.7368,
+      "count": 38,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
+      }
+    },
+    {
+      "cluster_id": "430014",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Yorick19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "迅击鼓手纹章"
+      ],
+      "avg_placement": 3.8881,
+      "count": 143,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "迅击鼓手纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430039",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Trickshot19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "海妖之怒",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.2105,
+      "count": 57,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "海妖之怒": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430036",
+      "comp_name": "DA_DemonVision19, DA_Vayne19, DA_Swain19",
+      "items": [
+        "死亡之刃",
+        "巨人杀手",
+        "鬼索的狂暴之刃"
+      ],
+      "avg_placement": 3.8481,
+      "count": 79,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "巨人杀手": 85,
+        "鬼索的狂暴之刃": 72
+      }
+    }
+  ]
+}

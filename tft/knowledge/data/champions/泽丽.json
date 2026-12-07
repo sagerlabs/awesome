@@ -1,0 +1,79 @@
+{
+  "name": "泽丽",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "tier": "B",
+      "avg_placement": 4.6805
+    },
+    {
+      "cluster_id": "430054",
+      "comp_name": "DA_Arcanist19, DA_Mel19, DA_Leona19",
+      "tier": "D",
+      "avg_placement": 5.1854
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "tier": "D",
+      "avg_placement": 5.2706
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "tier": "D",
+      "avg_placement": 5.7198
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430053",
+      "comp_name": "DA_Swiftstriker19, DA_Leona19",
+      "items": [
+        "无尽之刃",
+        "舞者纹章",
+        "朔极之矛"
+      ],
+      "avg_placement": 3.0747,
+      "count": 964,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "舞者纹章": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430058",
+      "comp_name": "DA_Bodyguard19, DA_Jax19",
+      "items": [
+        "死亡之刃",
+        "最后的轻语",
+        "朔极之矛"
+      ],
+      "avg_placement": 3,
+      "count": 9,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "最后的轻语": 85,
+        "朔极之矛": 72
+      }
+    },
+    {
+      "cluster_id": "430056",
+      "comp_name": "DA_Juggernaut19, DA_Yorick19",
+      "items": [
+        "无尽之刃",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.8421,
+      "count": 19,
+      "priority_scores": {
+        "无尽之刃": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ]
+}

@@ -2,35 +2,27 @@
   "name": "可酷伯",
   "appear_in_comps": [
     {
-      "cluster_id": "426006",
-      "comp_name": "DA_18_Sprykin, DA_18_Teemo",
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
       "tier": "A",
-      "avg_placement": 4.2845
-    },
-    {
-      "cluster_id": "426048",
-      "comp_name": "DA_18_Fae, DA_18_Tristana",
-      "tier": "C",
-      "avg_placement": 4.8441
-    },
-    {
-      "cluster_id": "426044",
-      "comp_name": "DA_18_Sprykin, DA_18_Veigar",
-      "tier": "C",
-      "avg_placement": 4.8811
-    },
-    {
-      "cluster_id": "426049",
-      "comp_name": "DA_18_Blackthorn, DA_18_Veigar",
-      "tier": "C",
-      "avg_placement": 4.9712
-    },
-    {
-      "cluster_id": "426047",
-      "comp_name": "DA_18_Sprykin, DA_18_Tristana",
-      "tier": "C",
-      "avg_placement": 5.0149
+      "avg_placement": 4.2882
     }
   ],
-  "builds": []
+  "builds": [
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "items": [
+        "石像鬼石板甲",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.8476,
+      "count": 15627,
+      "priority_scores": {
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    }
+  ]
 }

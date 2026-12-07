@@ -1,0 +1,562 @@
+{
+  "cluster_id": "430055",
+  "tft_set": "TFTSet19",
+  "units": [
+    "布隆",
+    "加里奥",
+    "俄洛伊",
+    "卢锡安",
+    "梅尔",
+    "努努和威朗普",
+    "芮尔",
+    "斯维因",
+    "悠米",
+    "烬"
+  ],
+  "traits": [
+    "法师 (1)",
+    "安可 (1)",
+    "主唱 (2)",
+    "大触打击乐 (2)",
+    "爵士乐 (1)",
+    "迪斯科 (1)",
+    "节奏大师 (1)",
+    "R&B (2)"
+  ],
+  "stars": [
+    "韦鲁斯",
+    "萨勒芬妮"
+  ],
+  "name_string": "DA_Illbeats19, DA_Yuumi19",
+  "display_names": [
+    {
+      "name": "大触打击乐",
+      "type": "trait",
+      "score": 1.437078322088589
+    },
+    {
+      "name": "悠米",
+      "type": "unit",
+      "score": 3.838222352596069
+    }
+  ],
+  "count": 3447,
+  "avg_placement": 5.4755,
+  "top4_rate": 0.3075,
+  "win_rate": 0.0925,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "悠米",
+      "items": [
+        "巨人杀手",
+        "莫雷洛秘典",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.625,
+      "count": 8,
+      "score": 0.7008,
+      "place_change": -2.86,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "莫雷洛秘典": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "俄洛伊",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 4.0435,
+      "count": 23,
+      "score": 0.1284,
+      "place_change": -1.441,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "布隆",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 3.625,
+      "count": 8,
+      "score": 0.0815,
+      "place_change": -1.86,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "狂徒铠甲": 72
+      }
+    },
+    {
+      "unit": "烬",
+      "items": [
+        "巨人杀手",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.5385,
+      "count": 13,
+      "score": 0.066,
+      "place_change": -0.946,
+      "priority_scores": {
+        "巨人杀手": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 2940,
+      "avg": 5.4017,
+      "pcnt": 0.86242
+    },
+    "狂徒铠甲": {
+      "itemNames": "DA_WarmogsArmor",
+      "count": 1365,
+      "avg": 5.2593,
+      "pcnt": 0.40041
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 1273,
+      "avg": 5.1233,
+      "pcnt": 0.37342
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1250,
+      "avg": 5.0672,
+      "pcnt": 0.36668
+    },
+    "莫雷洛秘典": {
+      "itemNames": "DA_Morellonomicon",
+      "count": 1048,
+      "avg": 5.1269,
+      "pcnt": 0.30742
+    },
+    "无尽之刃": {
+      "itemNames": "DA_InfinityEdge",
+      "count": 1044,
+      "avg": 5.1753,
+      "pcnt": 0.30625
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 964,
+      "avg": 5.029,
+      "pcnt": 0.28278
+    },
+    "巨人杀手": {
+      "itemNames": "DA_GiantSlayer",
+      "count": 860,
+      "avg": 5.0593,
+      "pcnt": 0.25227
+    },
+    "最后的轻语": {
+      "itemNames": "DA_LastWhisper",
+      "count": 664,
+      "avg": 5.2696,
+      "pcnt": 0.19478
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 649,
+      "avg": 4.8998,
+      "pcnt": 0.19038
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 36,
+      "avg": 4.9722,
+      "pick_rate": 0.00433
+    },
+    {
+      "day": "2026-12-03",
+      "count": 248,
+      "avg": 5.379,
+      "pick_rate": 0.002696
+    },
+    {
+      "day": "2026-12-04",
+      "count": 613,
+      "avg": 5.4502,
+      "pick_rate": 0.002046
+    },
+    {
+      "day": "2026-12-05",
+      "count": 1053,
+      "avg": 5.4739,
+      "pick_rate": 0.00194
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1561,
+      "avg": 5.5144,
+      "pick_rate": 0.001915
+    },
+    {
+      "day": "2026-12-07",
+      "count": 250,
+      "avg": 5.468,
+      "pick_rate": 0.001926
+    }
+  ],
+  "levelling": "Fast 9",
+  "difficulty": -0.129,
+  "tags": [
+    "hybrid_items",
+    "frontline_weak",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "430055",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "努努和威朗普",
+          "champion_id": "DA_Nunu19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "芮尔",
+          "champion_id": "DA_Rell19",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 5,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 0,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "布隆",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "布隆 收到后排，紧贴 俄洛伊 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "斯维因",
+          "champion_id": "DA_Swain19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 1,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "莫雷洛秘典",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "无尽之刃",
+            "最后的轻语"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

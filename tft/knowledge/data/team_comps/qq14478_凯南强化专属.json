@@ -1,0 +1,508 @@
+{
+  "cluster_id": "qq14478",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "云顶王者课堂",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14478/detail",
+  "difficulty_label": "高手进阶",
+  "units": [
+    "凯南",
+    "内瑟斯",
+    "蔚",
+    "莉莉娅",
+    "奎桑提",
+    "艾克",
+    "蕾欧娜",
+    "贾克斯",
+    "赛娜"
+  ],
+  "traits": [
+    "护卫 (6)",
+    "电子舞曲 (2)",
+    "真实伤害 (3)",
+    "主宰 (2)",
+    "心之钢 (1)"
+  ],
+  "stars": [
+    "凯南",
+    "内瑟斯",
+    "贾克斯"
+  ],
+  "name_string": "DA_Kennen19, DA_Nasus19, DA_Vi19, DA_Lillia19, DA_KSante19, DA_Ekko19, DA_Leona19, DA_Jax19, DA_Senna19",
+  "display_names": [
+    {
+      "name": "凯南强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "凯南",
+      "items": [
+        "珠光护手",
+        "正义之手",
+        "夜之锋刃"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "珠光护手": 100,
+        "正义之手": 90,
+        "夜之锋刃": 80
+      }
+    },
+    {
+      "unit": "内瑟斯",
+      "items": [
+        "日炎斗篷",
+        "离子火花",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "日炎斗篷": 100,
+        "离子火花": 90,
+        "狂徒铠甲": 80
+      }
+    },
+    {
+      "unit": "蔚",
+      "items": [
+        "泰坦的坚决",
+        "饮血剑",
+        "斯特拉克的挑战护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "泰坦的坚决": 100,
+        "饮血剑": 90,
+        "斯特拉克的挑战护手": 80
+      }
+    },
+    {
+      "unit": "蕾欧娜",
+      "items": [
+        "石像鬼石板甲",
+        "振奋盔甲",
+        "坚定之心"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "振奋盔甲": 90,
+        "坚定之心": 80
+      }
+    },
+    {
+      "unit": "贾克斯",
+      "items": [
+        "朔极之矛",
+        "饮血剑",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "朔极之矛": 100,
+        "饮血剑": 90,
+        "泰坦的坚决": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14478",
+    "name": "凯南强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 0,
+          "star": 3,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "夜之锋刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "日炎斗篷",
+            "离子火花",
+            "狂徒铠甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "蔚",
+          "champion_id": "DA_Vi19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "泰坦的坚决",
+            "饮血剑",
+            "斯特拉克的挑战护手"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 5,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "row": 0,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "坚定之心"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "row": 2,
+          "col": 0,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "朔极之矛",
+            "饮血剑",
+            "泰坦的坚决"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "护卫",
+          "count": 6,
+          "id": "DA_Bodyguard19",
+          "tier": "silver"
+        },
+        {
+          "name": "电子舞曲",
+          "count": 2,
+          "id": "DA_EDM19",
+          "tier": "silver"
+        },
+        {
+          "name": "真实伤害",
+          "count": 3,
+          "id": "DA_TrueDamage19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "id": "DA_Juggernaut19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "凯南可以抓对方C位 后期也差不多"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "5",
+      "units": [
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "夜之锋刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "日炎斗篷",
+            "离子火花"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "朔极之矛",
+            "饮血剑",
+            "泰坦的坚决"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "护卫",
+          "count": 4,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "六级后优先开真伤给凯南加伤害，方便叠技能"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "凯南",
+          "champion_id": "DA_Kennen19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [
+            "珠光护手",
+            "正义之手",
+            "夜之锋刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "日炎斗篷",
+            "离子火花"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "艾克",
+          "champion_id": "DA_Ekko19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "莉莉娅",
+          "champion_id": "DA_Lillia19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "朔极之矛",
+            "饮血剑",
+            "泰坦的坚决"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "赛娜",
+          "champion_id": "DA_Senna19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "护卫",
+          "count": 4,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "真实伤害",
+          "count": 3,
+          "id": "DA_TrueDamage19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "4级数量多就大D一波，数量少也是五级尽量凯南先三，早点拉六开真伤补伤害和吃层数"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "蔚",
+        "row": 3,
+        "col": 1,
+        "from_row": 0,
+        "from_col": 2,
+        "note": "蔚 收到后排，紧贴 凯南 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】六级后优先开真伤给凯南加伤害，方便叠技能\n【D牌节奏】4级数量多就大D一波，数量少也是五级尽量凯南先三，早点拉六开真伤补伤害和吃层数\n【装备思路】凯南不是很缺伤害，夜刃保命，前期可以先带武器或者离子方便连胜\n【站位思路】凯南可以抓对方C位 后期也差不多\n【强化符文】第一个是凯南强化 第二个可以补次级复制器或者优质战力 适当补充装备或者团队战力 护卫高双抗 血量战力优先 转职可以九级五真伤或护卫蔚阿卡丽也很不错\n【克制关系】太肉的九五不好打"
+}

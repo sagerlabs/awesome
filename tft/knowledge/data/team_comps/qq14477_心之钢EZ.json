@@ -1,0 +1,444 @@
+{
+  "cluster_id": "qq14477",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号云顶小猪",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14477/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "内瑟斯",
+    "加里奥",
+    "奎桑提",
+    "伊泽瑞尔",
+    "卢锡安",
+    "瑟提",
+    "烬",
+    "悠米"
+  ],
+  "traits": [
+    "安可 (4)",
+    "心之钢 (3)",
+    "爵士乐 (2)",
+    "主唱 (2)",
+    "护卫 (2)",
+    "古典乐 (2)"
+  ],
+  "stars": [
+    "内瑟斯",
+    "伊泽瑞尔",
+    "卢锡安"
+  ],
+  "name_string": "DA_Nasus19, DA_Galio19, DA_KSante19, DA_Ezreal19, DA_Lucian19, DA_Sett19, DA_Jhin19, DA_Yuumi19",
+  "display_names": [
+    {
+      "name": "心之钢EZ",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "内瑟斯",
+      "items": [
+        "石像鬼石板甲",
+        "薄暮法袍",
+        "冕卫"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "薄暮法袍": 90,
+        "冕卫": 80
+      }
+    },
+    {
+      "unit": "伊泽瑞尔",
+      "items": [
+        "蓝霸符",
+        "无尽之刃",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "蓝霸符": 100,
+        "无尽之刃": 90,
+        "强袭者的链枷": 80
+      }
+    },
+    {
+      "unit": "卢锡安",
+      "items": [
+        "红霸符",
+        "无尽之刃"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "红霸符": 100,
+        "无尽之刃": 90
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 8",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14477",
+    "name": "心之钢EZ",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "8",
+      "source": "qq",
+      "units": [
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "石像鬼石板甲",
+            "薄暮法袍",
+            "冕卫"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "row": 2,
+          "col": 5,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 2,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "无尽之刃",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "row": 3,
+          "col": 1,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "红霸符",
+            "无尽之刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "烬",
+          "champion_id": "DA_Jhin19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "悠米",
+          "champion_id": "DA_Yuumi19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "安可",
+          "count": 4,
+          "id": "DA_Encore19",
+          "tier": "silver"
+        },
+        {
+          "name": "心之钢",
+          "count": 3,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        },
+        {
+          "name": "爵士乐",
+          "count": 2,
+          "id": "DA_Jazz19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "古典乐",
+          "count": 2,
+          "id": "DA_Virtuosos19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "EZ的技能是个小AOE，所以前排有质量的情况下，单顶聚怪是最好的，如果打战士阵容怕被走下来不单顶的话EZ和带薄暮/轻语的单位同侧站位，打最大化的爆发收益。"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "4",
+      "units": [
+        {
+          "name": "凯隐",
+          "champion_id": "DA_Kayn19",
+          "row": 0,
+          "col": 0,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 0,
+          "col": 1,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "无尽之刃"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        }
+      ],
+      "traits": [
+        {
+          "name": "心之钢",
+          "count": 3,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期不抽牌，除非开局二星能打连胜否则不拉人口，以最快速度存50，然后3-2升级去启动，留牌只能体系牌，经济必须保证。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "内瑟斯",
+          "champion_id": "DA_Nasus19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "石像鬼石板甲",
+            "薄暮法袍"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "row": 2,
+          "col": 6,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_Ezreal19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "蓝霸符",
+            "无尽之刃",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "卢锡安",
+          "champion_id": "DA_Lucian19",
+          "row": 3,
+          "col": 1,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_Sett19",
+          "row": 3,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 3,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "心之钢",
+          "count": 3,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        },
+        {
+          "name": "安可",
+          "count": 2,
+          "id": "DA_Encore19",
+          "tier": "bronze"
+        },
+        {
+          "name": "爵士乐",
+          "count": 2,
+          "id": "DA_Jazz19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "前期两个二星前排开可以F升级打连胜，正常都是不F到3-2拉六启动，抽出二星EZ加两个二星前排即停留，卡50利息追出三星EZ加至少一个三星前排，一般追狗头或者瑟提，三费卡除非来牌特别顺，否则不追，不然很难双三星后速拉八级开出四安可。\n必须保证EZ和至少一个前排三星，卢锡安不关键，核心三星后速拉八级开出四安可才是最大的提升，二星烬略强于三星卢锡安，上九补五费前排即可。"
+    },
+    "anti_assassin_board": []
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】前期不抽牌，除非开局二星能打连胜否则不拉人口，以最快速度存50，然后3-2升级去启动，留牌只能体系牌，经济必须保证。\n【D牌节奏】前期两个二星前排开可以F升级打连胜，正常都是不F到3-2拉六启动，抽出二星EZ加两个二星前排即停留，卡50利息追出三星EZ加至少一个三星前排，一般追狗头或者瑟提，三费卡除非来牌特别顺，否则不追，不然很难双三星后速拉八级开出四安可。\n必须保证EZ和至少一个前排三星，卢锡安不关键，核心三星后速拉八级开出四安可才是最大的提升，二星烬略强于三星卢锡安，上九补五费前排即可。\n【装备思路】EZ必须保证蓝和无尽，第三件破防最好，杀人剑和轻语也可以接受，前排薄暮＞轻语，重伤可以做个红BUFF或者前排副T带一个日炎，主T最好是纯肉+一个薄暮即可，否则肉不住。\n神器EZ收集者和密钥这种数值装备是最好的，其他魔韵和黎明核心也可以接受。\n【站位思路】EZ的技能是个小AOE，所以前排有质量的情况下，单顶聚怪是最好的，如果打战士阵容怕被走下来不单顶的话EZ和带薄暮/轻语的单位同侧站位，打最大化的爆发收益。\n【强化符文】双战力一经济即可，前期缺装备的情况下装备类就是最好的，后期如果前后排三星还没出拿英勇福袋早点三星后方便上人口开出四安可。\n【克制关系】比较克制战士阵容，EZ的高爆发对位对到战士1-2个技能就没了，比较怕特别肉的单前排阵容，EZ的伤害就会被无限稀释。"
+}

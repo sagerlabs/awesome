@@ -2,108 +2,68 @@
   "name": "无尽之刃",
   "priority_list": [
     {
-      "cluster_id": "426007",
-      "comp_name": "DA_Riftbeast18, DA_18_Sentry",
+      "cluster_id": "430000",
+      "comp_name": "DA_Virtuosos19, DA_Jhin19",
       "comp_tier": "S",
-      "comp_avg": 4.1565,
-      "carry": "远古巨龙",
+      "comp_avg": 4.24,
+      "carry": "烬",
       "priority_score": 100
     },
     {
-      "cluster_id": "426004",
-      "comp_name": "DA_18_Lunar, DA_18_Aphelios, DA_Nidalee18_AP",
-      "comp_tier": "S",
-      "comp_avg": 4.1832,
-      "carry": "奈德丽",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426016",
-      "comp_name": "DA_18_Hunter, DA_18_Malphite",
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
       "comp_tier": "A",
-      "comp_avg": 4.4727,
-      "carry": "希维尔",
+      "comp_avg": 4.4059,
+      "carry": "贝蕾亚",
       "priority_score": 100
     },
     {
-      "cluster_id": "426016",
-      "comp_name": "DA_18_Hunter, DA_18_Malphite",
+      "cluster_id": "430003",
+      "comp_name": "DA_Renekton19_HeroAugment, DA_Jax19",
       "comp_tier": "A",
-      "comp_avg": 4.4727,
-      "carry": "奈德丽",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426022",
-      "comp_name": "DA_18_Blossom, DA_18_Rengar",
-      "comp_tier": "A",
-      "comp_avg": 4.4939,
-      "carry": "奈德丽",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426017",
-      "comp_name": "DA_18_Vanguard, DA_18_Aphelios",
-      "comp_tier": "A",
-      "comp_avg": 4.5099,
-      "carry": "厄斐琉斯",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
-      "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "克格莫",
-      "priority_score": 100
-    },
-    {
-      "cluster_id": "426002",
-      "comp_name": "DA_18_Elderwood, DA_18_Aphelios",
-      "comp_tier": "S",
-      "comp_avg": 4.1877,
-      "carry": "厄斐琉斯",
+      "comp_avg": 4.2504,
+      "carry": "雷克顿",
       "priority_score": 85
     },
     {
-      "cluster_id": "426002",
-      "comp_name": "DA_18_Elderwood, DA_18_Aphelios",
-      "comp_tier": "S",
-      "comp_avg": 4.1877,
-      "carry": "伊泽瑞尔",
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "comp_tier": "A",
+      "comp_avg": 4.3068,
+      "carry": "艾希",
       "priority_score": 85
     },
     {
-      "cluster_id": "426036",
-      "comp_name": "DA_18_Elderwood, DA_18_Ezreal, DA_18_Alistar",
+      "cluster_id": "430005",
+      "comp_name": "DA_Juggernaut19, DA_Vayne19, DA_TwistedFate19",
       "comp_tier": "A",
-      "comp_avg": 4.5055,
-      "carry": "伊泽瑞尔",
+      "comp_avg": 4.3446,
+      "carry": "薇恩",
       "priority_score": 85
     },
     {
-      "cluster_id": "426029",
-      "comp_name": "DA_18_Adaptor, DA_18_MasterYi_AD",
+      "cluster_id": "430023",
+      "comp_name": "DA_Sett19_HeroAugment",
       "comp_tier": "A",
-      "comp_avg": 4.5193,
-      "carry": "奈德丽",
+      "comp_avg": 4.3688,
+      "carry": "瑟提",
       "priority_score": 85
     },
     {
-      "cluster_id": "426001",
-      "comp_name": "DA_18_Rapidfire, DA_18_Aphelios",
+      "cluster_id": "430004",
+      "comp_name": "DA_Mosher19, DA_Viego19",
       "comp_tier": "A",
-      "comp_avg": 4.2678,
-      "carry": "厄斐琉斯",
-      "priority_score": 72
+      "comp_avg": 4.4059,
+      "carry": "佛耶戈",
+      "priority_score": 85
     },
     {
-      "cluster_id": "426023",
-      "comp_name": "DA_18_Slayer, DA_18_Warwick",
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
       "comp_tier": "A",
-      "comp_avg": 4.399,
-      "carry": "暗影狼",
-      "priority_score": 72
+      "comp_avg": 4.4351,
+      "carry": "金克丝",
+      "priority_score": 85
     }
   ]
 }

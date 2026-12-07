@@ -1,0 +1,85 @@
+{
+  "name": "金克丝",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "tier": "A",
+      "avg_placement": 4.4351
+    },
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "tier": "B",
+      "avg_placement": 4.6461
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "tier": "B",
+      "avg_placement": 4.6555
+    },
+    {
+      "cluster_id": "430040",
+      "comp_name": "DA_Heavenscale19, DA_Xayah19, DA_Hitmaker19",
+      "tier": "C",
+      "avg_placement": 4.96
+    },
+    {
+      "cluster_id": "430060",
+      "comp_name": "DA_TrueDamage19, DA_Senna19, DA_Hitmaker19",
+      "tier": "D",
+      "avg_placement": 5.5874
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430007",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Mel19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "舞者纹章"
+      ],
+      "avg_placement": 3.5154,
+      "count": 1459,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "舞者纹章": 72
+      }
+    },
+    {
+      "cluster_id": "430016",
+      "comp_name": "DA_Elise19_HeroAugment",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 3.7742,
+      "count": 31,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    },
+    {
+      "cluster_id": "430028",
+      "comp_name": "DA_IonicSpark19, DA_Jinx19, DA_Frontman19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "无尽之刃",
+        "最后的轻语"
+      ],
+      "avg_placement": 4.5424,
+      "count": 10938,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "无尽之刃": 85,
+        "最后的轻语": 72
+      }
+    }
+  ]
+}

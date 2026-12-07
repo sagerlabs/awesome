@@ -1,0 +1,499 @@
+{
+  "cluster_id": "qq14474",
+  "tft_set": "TFTSet19",
+  "metadata": {
+    "version": "TFTSet19",
+    "source": "lol.qq.com/tft",
+    "updated_at": "2026-12-07 11:38:11",
+    "sample_count": 0
+  },
+  "author": "公众号兔顶之弈",
+  "source_url": "https://lol.qq.com/tft/#/lineupDetail/s19/14474/detail",
+  "difficulty_label": "新手推荐",
+  "units": [
+    "希瓦娜",
+    "提伯斯",
+    "伊莉丝",
+    "格温",
+    "奎桑提",
+    "安妮",
+    "阿萝拉",
+    "梅尔",
+    "金克丝"
+  ],
+  "traits": [
+    "灵罗吉他 (1)",
+    "离子火花 (7)",
+    "法师 (2)",
+    "护卫 (2)",
+    "主唱 (2)",
+    "心之钢 (1)",
+    "R&B (1)"
+  ],
+  "stars": [
+    "提伯斯",
+    "安妮"
+  ],
+  "name_string": "DA_Shyvana19, DA_Tibbers19, DA_Elise19, DA_Gwen19, DA_KSante19, DA_Annie19, DA_Aurora19, DA_Mel19, DA_Jinx19",
+  "display_names": [
+    {
+      "name": "安妮强化专属",
+      "type": "qq",
+      "score": 0.0
+    }
+  ],
+  "count": 0,
+  "avg_placement": 0.0,
+  "top4_rate": 0.0,
+  "win_rate": 0.0,
+  "tier": "A",
+  "builds": [
+    {
+      "unit": "提伯斯",
+      "items": [
+        "振奋盔甲",
+        "石像鬼石板甲",
+        "狂徒铠甲"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "振奋盔甲": 100,
+        "石像鬼石板甲": 90,
+        "狂徒铠甲": 80
+      }
+    },
+    {
+      "unit": "格温",
+      "items": [
+        "虚空之杖",
+        "莫雷洛秘典",
+        "珠光护手"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "虚空之杖": 100,
+        "莫雷洛秘典": 90,
+        "珠光护手": 80
+      }
+    },
+    {
+      "unit": "安妮",
+      "items": [
+        "朔极之矛",
+        "珠光护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 0.0,
+      "count": 0,
+      "score": 0.0,
+      "place_change": 0.0,
+      "priority_scores": {
+        "朔极之矛": 100,
+        "珠光护手": 90,
+        "强袭者的链枷": 80
+      }
+    }
+  ],
+  "build_items": {},
+  "trends": [],
+  "levelling": "lvl 9",
+  "difficulty": 0.0,
+  "plan": {
+    "cluster_id": "qq14474",
+    "name": "安妮强化专属",
+    "tier": "A",
+    "source": "qq",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "qq",
+      "units": [
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "cost": 3,
+          "items": [
+            "振奋盔甲",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [
+            "虚空之杖",
+            "莫雷洛秘典",
+            "珠光护手"
+          ],
+          "is_core": true,
+          "role": "tank"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 2,
+          "col": 4,
+          "star": 3,
+          "cost": 2,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "梅尔",
+          "champion_id": "DA_Mel19",
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "灵罗吉他",
+          "count": 1,
+          "id": "DA_Gwen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "离子火花",
+          "count": 7,
+          "id": "DA_IonicSpark19",
+          "tier": "silver"
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "id": "DA_Arcanist19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        },
+        {
+          "name": "R&B",
+          "count": 1,
+          "id": "DA_RnB19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "左右互换躲一下控制即可"
+    },
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "source": "qq",
+      "level": "6",
+      "units": [
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "贝蕾亚",
+          "champion_id": "DA_Briar19",
+          "row": 2,
+          "col": 0,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "芸阿娜",
+          "champion_id": "DA_Yunara19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "离子火花",
+          "count": 5,
+          "id": "DA_IonicSpark19",
+          "tier": "bronze"
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "id": "DA_Bodyguard19",
+          "tier": "bronze"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "id": "DA_Heartsteel19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "安妮提伯斯起手，挂护卫高离子过渡即可，尽早开格纹"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "source": "qq",
+      "level": "7",
+      "units": [
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "cost": 3,
+          "items": [
+            "振奋盔甲",
+            "石像鬼石板甲",
+            "狂徒铠甲"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "cost": 1,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "cost": 5,
+          "items": [],
+          "is_core": false,
+          "role": "tank"
+        },
+        {
+          "name": "贝蕾亚",
+          "champion_id": "DA_Briar19",
+          "row": 2,
+          "col": 3,
+          "star": 1,
+          "cost": 3,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        },
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "cost": 2,
+          "items": [
+            "朔极之矛",
+            "珠光护手",
+            "强袭者的链枷"
+          ],
+          "is_core": true,
+          "role": "main_carry"
+        },
+        {
+          "name": "金克丝",
+          "champion_id": "DA_Jinx19",
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "cost": 4,
+          "items": [],
+          "is_core": false,
+          "role": "support"
+        }
+      ],
+      "traits": [
+        {
+          "name": "灵罗吉他",
+          "count": 1,
+          "id": "DA_Gwen19_UniqueTrait",
+          "tier": "prismatic"
+        },
+        {
+          "name": "离子火花",
+          "count": 7,
+          "id": "DA_IonicSpark19",
+          "tier": "silver"
+        },
+        {
+          "name": "主唱",
+          "count": 2,
+          "id": "DA_Frontman19",
+          "tier": "bronze"
+        }
+      ],
+      "tip": "速升7人口，有7离子速挂7离子，7离子有额外属性和经济，必须早开，7人口慢慢D三星安妮和提伯斯，都三星之后上人口挂护卫和法师。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "希瓦娜",
+        "row": 3,
+        "col": 5,
+        "from_row": 0,
+        "from_col": 3,
+        "note": "希瓦娜 收到后排，紧贴 提伯斯 挡切入的刺客（规则推导）"
+      }
+    ]
+  },
+  "tags": [],
+  "position_source": "qq",
+  "description": "【前期过渡】安妮提伯斯起手，挂护卫高离子过渡即可，尽早开格纹\n【D牌节奏】速升7人口，有7离子速挂7离子，7离子有额外属性和经济，必须早开，7人口慢慢D三星安妮和提伯斯，都三星之后上人口挂护卫和法师。\n【装备思路】优先安妮装备和前排石像鬼，前排无防御羁绊石像鬼必备\n【站位思路】左右互换躲一下控制即可\n【强化符文】前期手上有安妮装备对拿专属，搭配经济强化快速三星"
+}

@@ -26,6 +26,11 @@ type MetaComp struct {
 	// PositionSource 站位来源：derived=规则推导；qq=国服数据源；空=无站位数据。
 	PositionSource string `json:"position_source,omitempty" yaml:"position_source,omitempty"`
 
+	// 国服官网数据源（lol.qq.com/tft）的署名与出处；这类阵容是作者推荐，没有胜率统计（Count=0）。
+	Author          string `json:"author,omitempty" yaml:"author,omitempty"`
+	SourceURL       string `json:"source_url,omitempty" yaml:"source_url,omitempty"`
+	DifficultyLabel string `json:"difficulty_label,omitempty" yaml:"difficulty_label,omitempty"`
+
 	// 预留字段
 	Description string                 `json:"description,omitempty" yaml:"description,omitempty"`
 	Limit       map[string]interface{} `json:"limit,omitempty" yaml:"limit,omitempty"`

@@ -314,6 +314,8 @@ function fmtTime(ts) {
 const pct = (v) => (typeof v === 'number' ? (v * 100).toFixed(1) + '%' : '—')
 const num = (v, d = 2) => (typeof v === 'number' ? v.toFixed(d) : '—')
 const cnt = (v) => (typeof v === 'number' ? v.toLocaleString('en-US') : '—')
+// 只放行 http(s) 外链（来源链接等），避免把非网络地址写进 href
+const isHTTPUrl = (u) => { try { const x = new URL(String(u)); return x.protocol === 'http:' || x.protocol === 'https:' } catch { return false } }
 
 let toastTimer = null
 function toast(msg) {
@@ -1149,7 +1151,9 @@ function buildMetaPage(page, board, mod) {
     if (board.tft_set || md.version) metaBits.push(board.tft_set || md.version)
     if (md.region) metaBits.push('地区 ' + md.region)
     if (board.sample_floor) metaBits.push(`样本 < ${board.sample_floor} 标注为样本不足`)
+    const authorComps = comps.filter((c) => c.stats && c.stats.sample_count === 0).length
     metaBits.push(`共 ${comps.length} 套阵容`)
+    if (authorComps) metaBits.push(`其中 ${authorComps} 套为国服官网作者推荐（无胜率统计）`)
     if (md.updated_at) metaBits.push('更新于 ' + md.updated_at)
     head.appendChild(el('div', 'mp-meta', metaBits.join(' · ')))
     page.appendChild(head)
@@ -1211,17 +1215,21 @@ function buildMetaPage(page, board, mod) {
             badge.dataset.tier = (c.tier || '').toUpperCase()
             badge.style.marginLeft = '6px'
             tdName.appendChild(badge)
-            if (low) tdName.appendChild(el('span', 'bt-low', '样本不足'))
+            if (low && !(st.sample_count === 0)) tdName.appendChild(el('span', 'bt-low', '样本不足'))
+            // 作者推荐阵容：来源不提供胜率统计，用署名代替"样本不足"，统计列显示"—"
+            if (st.sample_count === 0 && c.author) tdName.appendChild(el('span', 'bt-author', c.author + ' 推荐'))
+            if (st.sample_count === 0 && c.difficulty_label) tdName.appendChild(el('span', 'bt-diff', c.difficulty_label))
             const sub = [c.carries && c.carries.length ? '核心：' + c.carries.join(' / ') : '',
                          c.traits && c.traits.length ? c.traits.join(' · ') : ''].filter(Boolean).join('　')
             if (sub) tdName.appendChild(el('span', 'bt-sub', sub))
             tr.appendChild(tdName)
 
+            const noStats = st.sample_count === 0
             tr.appendChild(el('td', '', c.level_display || c.level || '—'))
-            tr.appendChild(el('td', 'num', num(st.avg_placement)))
-            tr.appendChild(el('td', 'num', pct(st.top4_rate)))
-            tr.appendChild(el('td', 'num', pct(st.win_rate)))
-            tr.appendChild(el('td', 'num', cnt(st.sample_count)))
+            tr.appendChild(el('td', 'num', noStats ? '—' : num(st.avg_placement)))
+            tr.appendChild(el('td', 'num', noStats ? '—' : pct(st.top4_rate)))
+            tr.appendChild(el('td', 'num', noStats ? '—' : pct(st.win_rate)))
+            tr.appendChild(el('td', 'num', noStats ? '—' : cnt(st.sample_count)))
             tbody.appendChild(tr)
         })
     }
@@ -1340,8 +1348,24 @@ function renderCanvasHead() {
         const diff = c.difficulty - (c.difficulty_avg || 0)
         title.appendChild(el('span', 'cv-tag', diff > 0 ? '运营偏难' : '运营偏易'))
     }
+    // 作者推荐阵容：来源直接给出的上手难度
+    if (c.difficulty_label) title.appendChild(el('span', 'cv-tag', '上手难度：' + c.difficulty_label))
     left.appendChild(title)
     left.appendChild(el('div', 'cv-subtitle', c.subtitle || ''))
+    // 署名与来源：作者推荐阵容没有胜率统计，如实标注出处
+    if (c.author || c.source_url) {
+        const by = el('div', 'cv-byline')
+        by.appendChild(el('span', '', (c.author || '阵容作者') + ' 推荐 · 国服官网阵容'))
+        if (isHTTPUrl(c.source_url)) {
+            const a = document.createElement('a')
+            a.href = c.source_url
+            a.target = '_blank'
+            a.rel = 'noopener noreferrer'
+            a.textContent = '查看来源 ↗'
+            by.appendChild(a)
+        }
+        left.appendChild(by)
+    }
     if (Array.isArray(c.tags) && c.tags.length) {
         const strip = el('div', 'tag-strip')
         c.tags.forEach((tag) => {
@@ -1356,16 +1380,18 @@ function renderCanvasHead() {
     const right = el('div', 'cv-head-right')
     const stats = el('div', 'cv-stats')
     const st = c.stats || {}
+    const noStats = st.sample_count === 0
     const addStat = (v, label) => {
         const s = el('div', 'cv-stat')
         s.appendChild(el('b', '', v))
         s.appendChild(el('span', '', label))
         stats.appendChild(s)
     }
-    addStat(num(st.avg_placement), '平均排名')
-    addStat(pct(st.top4_rate), '前四率')
-    addStat(pct(st.win_rate), '吃鸡率')
-    addStat(cnt(st.sample_count), '样本')
+    // 没有胜率统计（作者推荐阵容）时不显示 0 / 0.00 这类假数字
+    addStat(noStats ? '—' : num(st.avg_placement), '平均排名')
+    addStat(noStats ? '—' : pct(st.top4_rate), '前四率')
+    addStat(noStats ? '—' : pct(st.win_rate), '吃鸡率')
+    addStat(noStats ? '—' : cnt(st.sample_count), noStats ? '暂无胜率统计' : '样本')
     right.appendChild(stats)
 
     // 复制阵容码：知识库没有阵容码时禁用（不编造假码）
@@ -1412,6 +1438,23 @@ function renderCanvasBody() {
         : (stage.econ_tip || '最终成型：弈子、出装与羁绊来自当前版本的阵容统计。')))
     stageCard.appendChild(note)
     canvasBody.appendChild(stageCard)
+
+    // 作者运营思路：来源作者写的整体打法（只在没有统计数据的推荐阵容上出现，按行展示）
+    if (c.notes) {
+        // 阶段提示语已经展示了前期/中期/成型三段，这里跳过与之重复的行
+        // （阶段提示语与原文可能长短不一，按"一方是另一方的前缀"判定，过短的行不参与）
+        const strip = (s) => String(s || '').replace(/^【[^】]*】/, '').replace(/[\s，。,；;！!]+/g, '')
+        const stageTips = (c.stages || []).map((s) => strip(s && s.econ_tip)).filter((t) => t.length >= 12)
+        const shown = (s) => stageTips.some((t) => t.startsWith(s) || s.startsWith(t))
+        const lines = String(c.notes).split(/\n+/).map((s) => s.trim())
+            .filter((s) => s && !shown(strip(s)))
+        if (lines.length) {
+            const secN = el('div', 'cv-author-notes')
+            secN.appendChild(el('div', 'sec-title', `作者运营思路${c.author ? ' · ' + c.author : ''}`))
+            lines.forEach((line) => secN.appendChild(el('p', '', line)))
+            canvasBody.appendChild(secN)
+        }
+    }
 
     // ② 羁绊（数据源暂无档位，tier 为空时按中性样式）
     if (Array.isArray(stage.traits) && stage.traits.length) {
@@ -1629,8 +1672,8 @@ function buildHexboard(units, stage) {
                 if (p.shifted) hex.classList.add('shifted')
                 hex.title = p.shifted ? `${u.name}（防刺客换位）` : u.name
                 const inner = el('div', 'hex-inner')
-                const stars = u.star === 3 ? 3 : 2
-                inner.appendChild(el('span', 'hi-star' + (stars === 2 ? ' two' : ''), '★'.repeat(stars)))
+                const stars = u.star === 1 ? 1 : (u.star === 3 ? 3 : 2)
+                inner.appendChild(el('span', 'hi-star' + (stars !== 3 ? ' two' : ''), '★'.repeat(stars)))
                 inner.appendChild(el('span', 'hi-name', u.name))
                 if (u.cost) {
                     const dot = el('span', 'hi-dot')

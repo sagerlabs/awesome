@@ -349,6 +349,12 @@ def enrich_knowledge_dir(knowledge_dir: Path, source: str = "derived") -> dict[s
         if not isinstance(comp, dict) or not comp.get("units"):
             continue
         stats["comps"] += 1
+        # 国服数据源的阵容站位是真实数据，规则推导不能覆盖它
+        if comp.get("position_source") == "qq" and isinstance(comp.get("plan"), dict):
+            stats["with_plan"] += 1
+            if comp["plan"].get("anti_assassin_board"):
+                stats["with_anti_assassin"] += 1
+            continue
         plan = build_plan(comp, profiles, source)
         if plan is None:
             continue

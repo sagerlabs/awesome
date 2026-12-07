@@ -1,0 +1,35 @@
+{
+  "name": "吉格斯",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "tier": "A",
+      "avg_placement": 4.2882
+    },
+    {
+      "cluster_id": "430015",
+      "comp_name": "DA_OceanSong19, DA_Ashe19, DA_Annie19",
+      "tier": "A",
+      "avg_placement": 4.3068
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430012",
+      "comp_name": "DA_GlitterBomb19, DA_Kobuko19",
+      "items": [
+        "鬼索的狂暴之刃",
+        "珠光护手",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.1096,
+      "count": 17812,
+      "priority_scores": {
+        "鬼索的狂暴之刃": 100,
+        "珠光护手": 85,
+        "强袭者的链枷": 72
+      }
+    }
+  ]
+}

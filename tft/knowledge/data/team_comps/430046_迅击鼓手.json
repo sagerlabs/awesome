@@ -1,0 +1,544 @@
+{
+  "cluster_id": "430046",
+  "tft_set": "TFTSet19",
+  "units": [
+    "艾希",
+    "巴德",
+    "加里奥",
+    "贾克斯",
+    "奎桑提",
+    "雷克顿",
+    "塔里克",
+    "俄洛伊"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "主唱 (1)",
+    "心之钢 (1)",
+    "爵士乐 (1)",
+    "海之歌 (1)",
+    "迅击鼓手 (2)"
+  ],
+  "stars": [
+    "艾希",
+    "雷克顿",
+    "贾克斯",
+    "俄洛伊",
+    "安妮",
+    "芸阿娜",
+    "内瑟斯",
+    "古拉加斯",
+    "萨勒芬妮",
+    "璐璐"
+  ],
+  "name_string": "DA_OceanSong19, DA_Ashe19, DA_Swiftstriker19",
+  "display_names": [
+    {
+      "name": "迅击鼓手",
+      "type": "trait",
+      "score": 1.769295655841417
+    },
+    {
+      "name": "艾希",
+      "type": "unit",
+      "score": 3.976170392239561
+    }
+  ],
+  "count": 2407,
+  "avg_placement": 5.2214,
+  "top4_rate": 0.3639,
+  "win_rate": 0.0528,
+  "tier": "D",
+  "builds": [
+    {
+      "unit": "艾希",
+      "items": [
+        "死亡之刃",
+        "鬼索的狂暴之刃",
+        "海妖之怒"
+      ],
+      "avg_placement": 4.2836,
+      "count": 67,
+      "score": 0.6639,
+      "place_change": -0.934,
+      "priority_scores": {
+        "死亡之刃": 100,
+        "鬼索的狂暴之刃": 85,
+        "海妖之怒": 72
+      }
+    },
+    {
+      "unit": "雷克顿",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.5385,
+      "count": 13,
+      "score": 0.4674,
+      "place_change": -1.679,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "贾克斯",
+      "items": [
+        "正义之手",
+        "朔极之矛",
+        "泰坦的坚决"
+      ],
+      "avg_placement": 4,
+      "count": 29,
+      "score": 0.3142,
+      "place_change": -1.218,
+      "priority_scores": {
+        "正义之手": 100,
+        "朔极之矛": 85,
+        "泰坦的坚决": 72
+      }
+    },
+    {
+      "unit": "俄洛伊",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "圣盾使的誓约"
+      ],
+      "avg_placement": 3.92,
+      "count": 25,
+      "score": 0.1827,
+      "place_change": -1.298,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 72
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 1765,
+      "avg": 5.1456,
+      "pcnt": 0.74441
+    },
+    "鬼索的狂暴之刃": {
+      "itemNames": "DA_GuinsoosRageblade",
+      "count": 1653,
+      "avg": 5.1464,
+      "pcnt": 0.69717
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1406,
+      "avg": 4.8293,
+      "pcnt": 0.593
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 1026,
+      "avg": 4.9688,
+      "pcnt": 0.43273
+    },
+    "海妖之怒": {
+      "itemNames": "DA_KrakensFury",
+      "count": 939,
+      "avg": 4.7689,
+      "pcnt": 0.39604
+    },
+    "泰坦的坚决": {
+      "itemNames": "DA_TitansResolve",
+      "count": 749,
+      "avg": 4.6996,
+      "pcnt": 0.3159
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 736,
+      "avg": 4.8098,
+      "pcnt": 0.31042
+    },
+    "死亡之刃": {
+      "itemNames": "DA_Deathblade",
+      "count": 731,
+      "avg": 4.736,
+      "pcnt": 0.30831
+    },
+    "正义之手": {
+      "itemNames": "DA_HandOfJustice",
+      "count": 378,
+      "avg": 4.5847,
+      "pcnt": 0.15943
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 17,
+      "avg": 4.6471,
+      "pick_rate": 0.002045
+    },
+    {
+      "day": "2026-12-03",
+      "count": 156,
+      "avg": 4.8846,
+      "pick_rate": 0.001696
+    },
+    {
+      "day": "2026-12-04",
+      "count": 415,
+      "avg": 5.0867,
+      "pick_rate": 0.001385
+    },
+    {
+      "day": "2026-12-05",
+      "count": 726,
+      "avg": 5.1846,
+      "pick_rate": 0.001337
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1080,
+      "avg": 5.2657,
+      "pick_rate": 0.001325
+    },
+    {
+      "day": "2026-12-07",
+      "count": 195,
+      "avg": 5.3179,
+      "pick_rate": 0.001502
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": 0.009,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430046",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "圣盾使的誓约"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 艾希 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "圣盾使的誓约"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_Ashe19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "死亡之刃",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "巴德",
+          "champion_id": "DA_Bard19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "加里奥",
+          "champion_id": "DA_Galio19",
+          "cost": 3,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "贾克斯",
+          "champion_id": "DA_Jax19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "正义之手",
+            "朔极之矛",
+            "泰坦的坚决"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷克顿",
+          "champion_id": "DA_Renekton19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "俄洛伊",
+          "champion_id": "DA_Illaoi19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "圣盾使的誓约"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

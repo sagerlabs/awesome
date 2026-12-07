@@ -1,0 +1,35 @@
+{
+  "name": "卡特琳娜",
+  "appear_in_comps": [
+    {
+      "cluster_id": "430043",
+      "comp_name": "DA_Mosher19, DA_Yone19",
+      "tier": "C",
+      "avg_placement": 4.9589
+    },
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "tier": "D",
+      "avg_placement": 5.3656
+    }
+  ],
+  "builds": [
+    {
+      "cluster_id": "430038",
+      "comp_name": "DA_Mosher19, DA_Kayn19",
+      "items": [
+        "夜之锋刃",
+        "珠光护手",
+        "纳什之牙"
+      ],
+      "avg_placement": 3.9,
+      "count": 20,
+      "priority_scores": {
+        "夜之锋刃": 100,
+        "珠光护手": 85,
+        "纳什之牙": 72
+      }
+    }
+  ]
+}

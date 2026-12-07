@@ -1,0 +1,532 @@
+{
+  "cluster_id": "430017",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "阿萝拉",
+    "伊莉丝",
+    "格温",
+    "奎桑提",
+    "拉克丝",
+    "希瓦娜",
+    "提伯斯"
+  ],
+  "traits": [
+    "护卫 (1)",
+    "主唱 (1)",
+    "灵罗吉他 (1)",
+    "心之钢 (1)",
+    "离子火花 (3)"
+  ],
+  "stars": [
+    "安妮",
+    "提伯斯",
+    "拉克丝",
+    "贾克斯",
+    "内瑟斯",
+    "卡尔萨斯",
+    "古拉加斯",
+    "萨勒芬妮",
+    "玛尔扎哈"
+  ],
+  "name_string": "DA_Annie19_HeroAugment",
+  "display_names": [
+    {
+      "name": "离子火花",
+      "type": "trait",
+      "score": 2.4479442970822283
+    },
+    {
+      "name": "安妮",
+      "type": "unit",
+      "score": 4.473640583554377
+    }
+  ],
+  "count": 6130,
+  "avg_placement": 4.6773,
+  "top4_rate": 0.4737,
+  "win_rate": 0.0374,
+  "tier": "B",
+  "builds": [
+    {
+      "unit": "安妮",
+      "items": [
+        "珠光护手",
+        "朔极之矛",
+        "强袭者的链枷"
+      ],
+      "avg_placement": 4.4395,
+      "count": 1404,
+      "score": 0.5109,
+      "place_change": -0.23,
+      "priority_scores": {
+        "珠光护手": 100,
+        "朔极之矛": 85,
+        "强袭者的链枷": 72
+      }
+    },
+    {
+      "unit": "提伯斯",
+      "items": [
+        "棘刺背心",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.9677,
+      "count": 31,
+      "score": 0.2534,
+      "place_change": -0.702,
+      "priority_scores": {
+        "棘刺背心": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "格温",
+      "items": [
+        "饮血剑",
+        "红霸符",
+        "虚空之杖"
+      ],
+      "avg_placement": 3.3684,
+      "count": 19,
+      "score": 0.1929,
+      "place_change": -1.301,
+      "priority_scores": {
+        "饮血剑": 100,
+        "红霸符": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "希瓦娜",
+      "items": [
+        "石像鬼石板甲",
+        "圣盾使的誓约",
+        "坚定之心"
+      ],
+      "avg_placement": 3.1111,
+      "count": 18,
+      "score": 0.176,
+      "place_change": -1.558,
+      "priority_scores": {
+        "石像鬼石板甲": 100,
+        "圣盾使的誓约": 85,
+        "坚定之心": 72
+      }
+    }
+  ],
+  "build_items": {
+    "珠光护手": {
+      "itemNames": "DA_JeweledGauntlet",
+      "count": 6343,
+      "avg": 4.565,
+      "pcnt": 1.05156
+    },
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 6306,
+      "avg": 4.5929,
+      "pcnt": 1.04542
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 4787,
+      "avg": 4.4943,
+      "pcnt": 0.7936
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 3475,
+      "avg": 4.4478,
+      "pcnt": 0.57609
+    },
+    "强袭者的链枷": {
+      "itemNames": "DA_StrikersFlail",
+      "count": 2487,
+      "avg": 4.491,
+      "pcnt": 0.4123
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 2393,
+      "avg": 4.3987,
+      "pcnt": 0.39672
+    },
+    "红霸符": {
+      "itemNames": "DA_RedBuff",
+      "count": 1474,
+      "avg": 4.4138,
+      "pcnt": 0.24436
+    },
+    "圣盾使的誓约": {
+      "itemNames": "DA_ProtectorsVow",
+      "count": 1238,
+      "avg": 4.2795,
+      "pcnt": 0.20524
+    },
+    "坚定之心": {
+      "itemNames": "DA_SteadfastHeart",
+      "count": 873,
+      "avg": 4.4708,
+      "pcnt": 0.14473
+    },
+    "饮血剑": {
+      "itemNames": "DA_Bloodthirster",
+      "count": 671,
+      "avg": 4.3174,
+      "pcnt": 0.11124
+    },
+    "棘刺背心": {
+      "itemNames": "DA_BrambleVest",
+      "count": 660,
+      "avg": 4.1667,
+      "pcnt": 0.10942
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 13,
+      "avg": 4.8462,
+      "pick_rate": 0.001564
+    },
+    {
+      "day": "2026-12-03",
+      "count": 227,
+      "avg": 4.6167,
+      "pick_rate": 0.002468
+    },
+    {
+      "day": "2026-12-04",
+      "count": 955,
+      "avg": 4.6838,
+      "pick_rate": 0.003187
+    },
+    {
+      "day": "2026-12-05",
+      "count": 1820,
+      "avg": 4.6363,
+      "pick_rate": 0.003352
+    },
+    {
+      "day": "2026-12-06",
+      "count": 2866,
+      "avg": 4.6689,
+      "pick_rate": 0.003517
+    },
+    {
+      "day": "2026-12-07",
+      "count": 471,
+      "avg": 4.7643,
+      "pick_rate": 0.003629
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.198,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430017",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格温",
+          "champion_id": "DA_Gwen19",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "饮血剑",
+            "红霸符",
+            "虚空之杖"
+          ]
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "棘刺背心",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "奎桑提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "奎桑提 收到后排，紧贴 安妮 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "棘刺背心",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "珠光护手",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "阿萝拉",
+          "champion_id": "DA_Aurora19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "伊莉丝",
+          "champion_id": "DA_Elise19",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "奎桑提",
+          "champion_id": "DA_KSante19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "拉克丝",
+          "champion_id": "DA_Lux19",
+          "cost": 2,
+          "star": 3,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "希瓦娜",
+          "champion_id": "DA_Shyvana19",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "提伯斯",
+          "champion_id": "DA_Tibbers19",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "棘刺背心",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}

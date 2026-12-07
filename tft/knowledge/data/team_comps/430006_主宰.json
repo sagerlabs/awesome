@@ -1,0 +1,552 @@
+{
+  "cluster_id": "430006",
+  "tft_set": "TFTSet19",
+  "units": [
+    "安妮",
+    "布隆",
+    "格雷福斯",
+    "卡尔萨斯",
+    "奥拉夫",
+    "塔里克",
+    "约里克",
+    "扎克",
+    "萨勒芬妮"
+  ],
+  "traits": [
+    "法师 (1)",
+    "主宰 (3)",
+    "海之歌 (1)",
+    "五杀乐队 (1)"
+  ],
+  "stars": [
+    "卡尔萨斯",
+    "安妮",
+    "萨勒芬妮",
+    "奥拉夫",
+    "塔里克",
+    "古拉加斯",
+    "佐伊",
+    "纳尔",
+    "雷克顿",
+    "瑟提",
+    "俄洛伊",
+    "拉克丝"
+  ],
+  "name_string": "DA_Juggernaut19, DA_Seraphine19_Indie",
+  "display_names": [
+    {
+      "name": "主宰",
+      "type": "trait",
+      "score": 2.36286594761171
+    },
+    {
+      "name": "卡尔萨斯",
+      "type": "unit",
+      "score": 4.0874422187981505
+    }
+  ],
+  "count": 2710,
+  "avg_placement": 4.841,
+  "top4_rate": 0.4446,
+  "win_rate": 0.0797,
+  "tier": "C",
+  "builds": [
+    {
+      "unit": "安妮",
+      "items": [
+        "冕卫",
+        "石像鬼石板甲",
+        "振奋盔甲"
+      ],
+      "avg_placement": 3.7529,
+      "count": 85,
+      "score": 0.5566,
+      "place_change": -1.092,
+      "priority_scores": {
+        "冕卫": 100,
+        "石像鬼石板甲": 85,
+        "振奋盔甲": 72
+      }
+    },
+    {
+      "unit": "萨勒芬妮",
+      "items": [
+        "大天使之杖",
+        "朔极之矛",
+        "虚空之杖"
+      ],
+      "avg_placement": 2.6875,
+      "count": 16,
+      "score": 0.5521,
+      "place_change": -2.157,
+      "priority_scores": {
+        "大天使之杖": 100,
+        "朔极之矛": 85,
+        "虚空之杖": 72
+      }
+    },
+    {
+      "unit": "卡尔萨斯",
+      "items": [
+        "大天使之杖",
+        "大天使之杖",
+        "海克斯科技枪刃"
+      ],
+      "avg_placement": 3.6667,
+      "count": 12,
+      "score": 0.5006,
+      "place_change": -1.178,
+      "priority_scores": {
+        "大天使之杖": 85,
+        "海克斯科技枪刃": 72
+      }
+    },
+    {
+      "unit": "奥拉夫",
+      "items": [
+        "负极斗篷"
+      ],
+      "avg_placement": 4.1333,
+      "count": 15,
+      "score": 0.007,
+      "place_change": -0.712,
+      "priority_scores": {
+        "负极斗篷": 100
+      }
+    }
+  ],
+  "build_items": {
+    "石像鬼石板甲": {
+      "itemNames": "DA_GargoyleStoneplate",
+      "count": 2871,
+      "avg": 4.6357,
+      "pcnt": 1.10593
+    },
+    "朔极之矛": {
+      "itemNames": "DA_SpearOfShojin",
+      "count": 2224,
+      "avg": 4.54,
+      "pcnt": 0.8567
+    },
+    "虚空之杖": {
+      "itemNames": "DA_VoidStaff",
+      "count": 1659,
+      "avg": 4.4563,
+      "pcnt": 0.63906
+    },
+    "振奋盔甲": {
+      "itemNames": "DA_SpiritVisage",
+      "count": 1026,
+      "avg": 4.4337,
+      "pcnt": 0.39522
+    },
+    "大天使之杖": {
+      "itemNames": "DA_ArchangelsStaff",
+      "count": 985,
+      "avg": 4.6558,
+      "pcnt": 0.37943
+    },
+    "冕卫": {
+      "itemNames": "DA_Crownguard",
+      "count": 879,
+      "avg": 4.2457,
+      "pcnt": 0.3386
+    },
+    "海克斯科技枪刃": {
+      "itemNames": "DA_HextechGunblade",
+      "count": 336,
+      "avg": 4.2768,
+      "pcnt": 0.12943
+    },
+    "负极斗篷": {
+      "itemNames": "DA_Component_NegatronCloak",
+      "count": 138,
+      "avg": 5.0145,
+      "pcnt": 0.05316
+    }
+  },
+  "trends": [
+    {
+      "day": "2026-12-02",
+      "count": 16,
+      "avg": 5.0625,
+      "pick_rate": 0.001924
+    },
+    {
+      "day": "2026-12-03",
+      "count": 160,
+      "avg": 4.9813,
+      "pick_rate": 0.001739
+    },
+    {
+      "day": "2026-12-04",
+      "count": 435,
+      "avg": 4.7471,
+      "pick_rate": 0.001452
+    },
+    {
+      "day": "2026-12-05",
+      "count": 745,
+      "avg": 4.7852,
+      "pick_rate": 0.001372
+    },
+    {
+      "day": "2026-12-06",
+      "count": 1205,
+      "avg": 4.9328,
+      "pick_rate": 0.001479
+    },
+    {
+      "day": "2026-12-07",
+      "count": 250,
+      "avg": 4.84,
+      "pick_rate": 0.001926
+    }
+  ],
+  "levelling": "lvl 6",
+  "difficulty": -0.011,
+  "tags": [
+    "ap_heavy",
+    "frontline_strong",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "430006",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "大天使之杖",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "负极斗篷"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "布隆",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "布隆 收到后排，紧贴 安妮 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "4",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "大天使之杖",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "负极斗篷"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "安妮",
+          "champion_id": "DA_Annie19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "冕卫",
+            "石像鬼石板甲",
+            "振奋盔甲"
+          ]
+        },
+        {
+          "name": "布隆",
+          "champion_id": "DA_Braum19",
+          "cost": 3,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "格雷福斯",
+          "champion_id": "DA_Graves19",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "卡尔萨斯",
+          "champion_id": "DA_Karthus19",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "大天使之杖",
+            "海克斯科技枪刃"
+          ]
+        },
+        {
+          "name": "奥拉夫",
+          "champion_id": "DA_Olaf19",
+          "cost": 1,
+          "star": 3,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "负极斗篷"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric19",
+          "cost": 1,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_Yorick19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "扎克",
+          "champion_id": "DA_Zac19",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "萨勒芬妮",
+          "champion_id": "DA_Seraphine19_Indie",
+          "cost": 2,
+          "star": 3,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "大天使之杖",
+            "朔极之矛",
+            "虚空之杖"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
+}
