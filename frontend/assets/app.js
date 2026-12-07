@@ -179,17 +179,15 @@ const ICON = (d, extra = '') =>
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`
 
 const ICONS = {
-    // 六边形徽记：AI 头像（外六边 = 棋盘格，内六边 = 落子）
-    hex:   '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.2l8.4 4.85v9.7L12 21.6l-8.4-4.85v-9.7z" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.4l4 2.3v4.6l-4 2.3-4-2.3V9.7z" fill="currentColor"/></svg>',
-    crown: ICON('<path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/>'),
+    crown: ICON('<path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/><path d="M5 21h14"/>', ' stroke-width="2"'),
     cube:  ICON('<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'),
     star:  ICON('<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9L3.5 9.7l5.9-.8z"/>'),
     link:  ICON('<path d="M9 4l4.5 2.6v5.2L9 14.4 4.5 11.8V6.6z"/><path d="M15 9.6l4.5 2.6v5.2L15 20l-4.5-2.6v-5.2z"/>'),
     bolt:  ICON('<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>'),
     arrow: ICON('<path d="M5 12h14M13 6l6 6-6 6"/>'),
     x:     ICON('<path d="M6 6l12 12M18 6L6 18"/>', ' stroke-width="2"'),
-    send:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
-    stop:  '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1" fill="currentColor"/></svg>',
+    send:  ICON('<path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/>', ' stroke-width="2"'),
+    stop:  '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5" fill="currentColor"/></svg>',
     // 模块图标
     bot:    ICON('<rect x="5" y="8" width="14" height="11" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01"/>'),
     trend:  ICON('<path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/>'),
@@ -202,6 +200,10 @@ const ICONS = {
     download: ICON('<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>'),
     ask:    ICON('<path d="M20 11a8 8 0 0 1-11.6 7.2L4 20l1.8-4.4A8 8 0 1 1 20 11z"/>'),
     target: ICON('<circle cx="12" cy="12" r="7"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>'),
+    refresh: ICON('<path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 4v5h-5"/>'),
+    check:  ICON('<path d="M5 12.5l4.5 4.5L19 7.5"/>', ' stroke-width="2.4"'),
+    shield: ICON('<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/>'),
+    swords: ICON('<path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M11 19l-6-6"/><path d="M8 16l-4 4"/><path d="M5 21l-2-2"/>'),
 }
 
 // ── 静态文案与数据 ────────────────────────────────────────────────────────
@@ -217,11 +219,11 @@ const CAP_CARDS = [
 // 局内高频快捷标签：点击后把说明文字作为提问发送，同时携带 tags。
 // 后端按标签权重给候选阵容排序（contracts/tags.go），前端无需自己筛。
 const QUICK_CHIPS = [
-    { label: '连胜', tags: ['win_streak'], prompt: '现在处于连胜，经济和血量都健康，接下来该怎么规划升级和找牌节奏？' },
-    { label: '连败', tags: ['lose_streak'], prompt: '现在处于连败卖血，血量不多了，该怎么锁定一套阵容及时锁血？' },
-    { label: '缺前排', tags: ['need_frontline'], prompt: '我后排输出已经够了，但前排太脆一碰就碎，该补什么前排？' },
-    { label: '大剑/攻速多', tags: ['ad_surplus'], prompt: '手里大剑和攻速散件很多，物理装备溢出，该走哪套阵容？' },
-    { label: '法强/眼泪多', tags: ['ap_surplus'], prompt: '手里大棒和眼泪很多，法系装备溢出，该走哪套阵容？' },
+    { label: '连胜速8', tags: ['win_streak'], prompt: '目前5连胜经济很好，刚升7人口，怎么规划速8锁血？' },
+    { label: '连败卖血', tags: ['lose_streak'], prompt: '3-2血量只剩52了，连败开局求推荐一套4-1能直接锁血的阵容' },
+    { label: '前排太脆', tags: ['need_frontline'], prompt: '现在后排输出够但前排一碰就碎，怎么调整前排羁绊和站位？' },
+    { label: '大剑/攻速多', tags: ['ad_surplus'], prompt: '3-2 羊刀大剑开局，备战席有2星小炮，走哪套路线？' },
+    { label: '大棒/眼泪多', tags: ['ap_surplus'], prompt: '野怪爆了好多大棒和眼泪，法系装备溢出了玩什么？' },
 ]
 const TAG_LABELS = {
     ap_heavy: '法系', ad_heavy: '物理', hybrid_items: '混出装', frontline_strong: '前排厚',
@@ -315,7 +317,7 @@ const cnt = (v) => (typeof v === 'number' ? v.toLocaleString('en-US') : '—')
 
 let toastTimer = null
 function toast(msg) {
-    toastEl.textContent = msg
+    toastEl.innerHTML = `${ICONS.check}<span>${escHtml(msg)}</span>`
     toastEl.hidden = false
     if (toastTimer) clearTimeout(toastTimer)
     toastTimer = setTimeout(() => { toastEl.hidden = true }, 2400)
@@ -445,20 +447,21 @@ function renderRailNav() {
     const addItem = (mod) => {
         const item = document.createElement('button')
         item.type = 'button'
-        item.className = 'rail-item'
+        const ready = mod.status === 'ready'
+        item.className = 'rail-item' + (ready ? '' : ' planned')
         item.dataset.key = mod.key
         item.title = mod.title || mod.name
         const icon = MODULE_ICONS[mod.key] || ICONS.cube
-        const badge = mod.status === 'ready'
-            ? '<span class="rail-badge live">可用</span>'
-            : '<span class="rail-badge">规划中</span>'
+        const badge = ready
+            ? '<span class="rail-dot"></span>'
+            : '<span class="rail-badge">Soon</span>'
         item.innerHTML = `${icon}<span class="rail-item-name">${escHtml(mod.name)}</span>${badge}`
         item.addEventListener('click', () => setView(mod.key))
         railNav.appendChild(item)
     }
 
     ready.forEach(addItem)
-    if (planned.length) railNav.appendChild(el('div', 'rail-label', '扩展模块'))
+    if (planned.length) railNav.appendChild(el('div', 'rail-label', '未来扩展模块'))
     planned.forEach(addItem)
     markActiveRail()
 }
@@ -642,10 +645,10 @@ function buildCapCards() {
 
 function buildQuickRow() {
     quickRow.innerHTML = ''
+    quickRow.appendChild(el('span', 'quick-label', '快捷标签:'))
     QUICK_CHIPS.forEach((c) => {
         const chip = el('button', 'quick-chip', c.label)
         chip.type = 'button'
-        chip.title = c.prompt
         chip.title = c.prompt
         chip.addEventListener('click', () => sendMessage({ text: c.prompt, tags: c.tags }))
         quickRow.appendChild(chip)
@@ -741,46 +744,59 @@ function renderMd(text) {
 }
 
 // 回答附带的关联阵容 + 追问建议（流式 done.meta）。纯 DOM 构建。
+// 关联阵容渲染成气泡内的"右侧画布已同步"行（原型样式），追问建议渲染成气泡下的胶囊。
 function appendExtras(bodyEl, meta) {
     if (!meta) return
-    const comps = Array.isArray(meta.comps) ? meta.comps : []
+    const comps = (Array.isArray(meta.comps) ? meta.comps : []).filter((c) => c && c.cluster_id)
     const suggs = Array.isArray(meta.suggestions) ? meta.suggestions : []
     if (!comps.length && !suggs.length) return
 
-    const wrap = el('div', 'msg-extras')
-    comps.forEach((c) => {
-        if (!c || !c.cluster_id) return
-        const pill = el('button', 'comp-pill')
-        pill.type = 'button'
-        pill.dataset.comp = c.cluster_id
-        pill.title = '在阵容画布中查看'
-        pill.innerHTML = `${ICONS.layers}<span>${escHtml(c.name || c.cluster_id)}</span>` +
-            (c.tier ? `<span class="pill-tier">${escHtml(c.tier)}</span>` : '') +
-            `<span class="pill-arrow">${ICONS.arrow}</span>`
-        wrap.appendChild(pill)
-    })
-    suggs.forEach((s) => {
-        const chip = el('button', 'sugg-chip', s)
-        chip.type = 'button'
-        chip.dataset.sugg = s
-        wrap.appendChild(chip)
-    })
-    if (wrap.childNodes.length) bodyEl.insertBefore(wrap, bodyEl.querySelector('.msg-meta'))
+    const bubble = bodyEl.querySelector('.msg-bubble')
+    if (comps.length && bubble) {
+        const rows = el('div', 'sync-rows')
+        comps.forEach((c, i) => {
+            const row = el('button', 'sync-row')
+            row.type = 'button'
+            row.dataset.comp = c.cluster_id
+            row.title = '在阵容画布中查看'
+            const prefix = i === 0 ? '右侧画布已同步：' : '备选阵容：'
+            row.innerHTML = `<span class="sync-name">${ICONS.layers}<span>${prefix}${escHtml(c.name || c.cluster_id)}</span></span>` +
+                (c.tier ? `<span class="sync-tier">${escHtml(c.tier)}</span>` : '') +
+                `<span class="sync-go">查看 →</span>`
+            rows.appendChild(row)
+        })
+        bubble.appendChild(rows)
+    }
+
+    if (suggs.length) {
+        const wrap = el('div', 'msg-extras')
+        suggs.forEach((s) => {
+            const chip = el('button', 'sugg-chip', s)
+            chip.type = 'button'
+            chip.dataset.sugg = s
+            wrap.appendChild(chip)
+        })
+        const metaEl = bodyEl.querySelector('.msg-meta')
+        if (metaEl) bodyEl.insertBefore(wrap, metaEl)
+        else bodyEl.appendChild(wrap)
+    }
 }
 
 // 纯 DOM 消息（不写存储）；返回气泡元素
 function addMessageDOM(role, text, opts = {}) {
     const div = document.createElement('div')
     div.className = `msg ${role}`
-
-    const copyBtn = role === 'ai' ? '<button class="copy-btn" title="复制回答">复制</button>' : ''
-    // 用户消息不带头像（减法：右对齐窄板本身已足够区分角色）
-    const avatar = role === 'ai' ? `<div class="msg-avatar">${ICONS.hex}</div>` : ''
+    const isAI = role === 'ai'
+    // 姓名行：AI = 紫色小图标 + Tactician AI；用户 = 你 · 局内指令
+    const who = isAI
+        ? `<span class="msg-ico">${ICONS.bot}</span><span class="msg-who">Tactician AI</span>`
+        : '<span class="msg-who">你 · 局内指令</span>'
+    const copyBtn = isAI ? '<button class="copy-btn" title="复制回答">复制</button>' : ''
     div.innerHTML = `
-        ${avatar}
+        <div class="msg-head">${who}<span class="msg-time">${fmtTime(opts.ts)}</span></div>
         <div class="msg-body">
             <div class="msg-bubble"></div>
-            <div class="msg-meta"><span class="msg-time">${fmtTime(opts.ts)}</span>${copyBtn}</div>
+            <div class="msg-meta">${copyBtn}</div>
         </div>`
 
     const bubbleEl = div.querySelector('.msg-bubble')
@@ -799,8 +815,8 @@ function addMessageDOM(role, text, opts = {}) {
 
 // 复制 / 重试 / 关联阵容 / 追问（事件委托）
 messages.addEventListener('click', (e) => {
-    const pill = e.target.closest('.comp-pill')
-    if (pill) { openComp(pill.dataset.comp); return }
+    const row = e.target.closest('.sync-row')
+    if (row) { openComp(row.dataset.comp); return }
     const sugg = e.target.closest('.sugg-chip')
     if (sugg && !isStreaming) { sendMessage(sugg.dataset.sugg); return }
     if (e.target.classList.contains('copy-btn')) {
@@ -813,7 +829,9 @@ messages.addEventListener('click', (e) => {
 })
 
 function copyText(text, btn) {
-    const done = () => { btn.textContent = '已复制'; setTimeout(() => { btn.textContent = '复制' }, 1200) }
+    const target = btn.querySelector('span') || btn
+    const orig = target.textContent
+    const done = () => { target.textContent = '已复制'; setTimeout(() => { target.textContent = orig }, 1200) }
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done).catch(() => {})
     } else {
@@ -828,21 +846,14 @@ function copyText(text, btn) {
     }
 }
 
-// 打字指示器
+// 流式思考提示（原型：紫描边气泡 + 转圈图标 + 一句话状态）
 function showTyping() {
     const div = document.createElement('div')
     div.className = 'msg ai'
     div.id = 'typing'
     div.innerHTML = `
-        <div class="msg-avatar">${ICONS.hex}</div>
         <div class="msg-body">
-            <div class="msg-bubble">
-                <div class="typing-indicator">
-                    <div class="typing-dot"></div>
-                    <div class="typing-dot"></div>
-                    <div class="typing-dot"></div>
-                </div>
-            </div>
+            <div class="msg-bubble typing-bubble">${ICONS.refresh}<span>正在推演当前版本最优阵容与过渡路线...</span></div>
         </div>`
     messages.appendChild(div)
     scrollToBottom(true)
@@ -898,10 +909,10 @@ function setStreamingUI(streaming) {
         return
     }
     sendBtn.classList.toggle('stop', streaming)
-    sendBtn.innerHTML = streaming ? ICONS.stop : ICONS.send
-    const label = streaming ? '停止生成' : '发送'
-    sendBtn.title = label
-    sendBtn.setAttribute('aria-label', label)
+    const label = streaming ? '停止' : '生成'
+    sendBtn.innerHTML = `<span class="send-label">${label}</span>${streaming ? ICONS.stop : ICONS.send}`
+    sendBtn.title = streaming ? '停止生成' : '生成'
+    sendBtn.setAttribute('aria-label', streaming ? '停止生成' : '生成')
 }
 
 function stopStreaming() {
@@ -1250,7 +1261,7 @@ function renderCanvasEmpty(msg) {
     canvasFoot.innerHTML = ''
     canvasBody.innerHTML = ''
     const box = el('div', 'cv-empty')
-    box.innerHTML = `<div class="cv-empty-icon">${ICONS.hex}</div>`
+    box.innerHTML = `<div class="cv-empty-icon">${ICONS.layers}</div>`
     box.appendChild(el('p', '', msg || '描述你现在的阶段、装备和备战席，回答命中的阵容会同步到这里；也可以从「版本梯队」直接挑一套查看。'))
     const btn = el('button', 'ghost-btn', '浏览版本梯队')
     btn.type = 'button'
@@ -1342,6 +1353,7 @@ function renderCanvasHead() {
     }
     canvasHead.appendChild(left)
 
+    const right = el('div', 'cv-head-right')
     const stats = el('div', 'cv-stats')
     const st = c.stats || {}
     const addStat = (v, label) => {
@@ -1354,7 +1366,17 @@ function renderCanvasHead() {
     addStat(pct(st.top4_rate), '前四率')
     addStat(pct(st.win_rate), '吃鸡率')
     addStat(cnt(st.sample_count), '样本')
-    canvasHead.appendChild(stats)
+    right.appendChild(stats)
+
+    // 复制阵容码：知识库没有阵容码时禁用（不编造假码）
+    const copy = el('button', 'cv-copy')
+    copy.type = 'button'
+    copy.dataset.act = 'copy'
+    copy.disabled = !c.comp_code
+    copy.title = c.comp_code ? '复制掌盟/游戏内阵容码' : '暂无阵容码（数据源未提供）'
+    copy.innerHTML = `${ICONS.copy}<span>复制阵容码</span>`
+    right.appendChild(copy)
+    canvasHead.appendChild(right)
 }
 
 function renderCanvasBody() {
@@ -1395,8 +1417,8 @@ function renderCanvasBody() {
     if (Array.isArray(stage.traits) && stage.traits.length) {
         const sec = el('div')
         const head = el('div', 'sec-head')
-        head.appendChild(el('span', 'sec-title', `激活羁绊（${stage.traits.length}）`))
-        head.appendChild(el('span', 'sec-hint', '羁绊档位数据未接入'))
+        head.appendChild(el('span', 'sec-title', `激活羁绊 (${stage.traits.length})`))
+        head.appendChild(el('span', 'sec-hint', '随上方阶段切换自动更新'))
         sec.appendChild(head)
         const strip = el('div', 'trait-strip')
         stage.traits.forEach((t) => {
@@ -1414,8 +1436,8 @@ function renderCanvasBody() {
     // ③ 弈子与出装
     const secU = el('div')
     const headU = el('div', 'sec-head')
-    headU.appendChild(el('span', 'sec-title', `阵容弈子与出装（${units.length}）`))
-    headU.appendChild(el('span', 'sec-hint', '悬停装备查看出装优先级与携带率'))
+    headU.appendChild(el('span', 'sec-title', `阵容弈子与出装优先级（${units.length}）`))
+    headU.appendChild(el('span', 'sec-hint', '悬停装备查看合成优先级解析'))
     secU.appendChild(headU)
 
     const grid = el('div', 'unit-grid')
@@ -1472,17 +1494,26 @@ function renderCanvasBody() {
         const it = unitItem(row.dataset.unit, row.dataset.item)
         if (!it) return
         hint.hidden = false
-        hint.innerHTML = ''
+        hint.innerHTML = ICONS.swords
         const b = el('b', '', `${it.unit} · ${it.item}：`)
         hint.appendChild(b)
         hint.appendChild(document.createTextNode(it.text || '暂无统计数据'))
     })
-    grid.addEventListener('mouseleave', () => { hint.hidden = true })
+    grid.addEventListener('mouseleave', () => { hint.hidden = true; })
     secU.appendChild(hint)
     canvasBody.appendChild(secU)
 
-    // ④ 棋盘（自动排布；站位数据未接入）
-    canvasBody.appendChild(buildHexboard(units, stage))
+    // ④ 棋盘：标题行放防刺客开关（原型位置），下面才是六边形沙盘
+    const secB = el('div')
+    const headB = el('div', 'sec-head')
+    const titleB = el('span', 'sec-title')
+    titleB.innerHTML = ICONS.layers
+    titleB.appendChild(document.createTextNode('实时棋盘站位推演 (4×7 六边形沙盘)'))
+    headB.appendChild(titleB)
+    headB.appendChild(buildAntiSwitch(stage))
+    secB.appendChild(headB)
+    secB.appendChild(buildHexboard(units, stage))
+    canvasBody.appendChild(secB)
 }
 
 // 取某弈子某装备的真实统计文案
@@ -1545,31 +1576,40 @@ function layoutUnits(units, stage) {
     return placed
 }
 
+// 防刺客站位开关（放在棋盘标题行；无可用换位数据时禁用）
+function buildAntiSwitch(stage) {
+    const hasPositions = !!(currentCanvas && currentCanvas.board && currentCanvas.board.position_source !== 'unavailable')
+    const canShift = Array.isArray(stage.anti_assassin_shift) && stage.anti_assassin_shift.length > 0
+    const on = antiAssassinOn && canShift
+    const btn = el('button', 'hb-switch')
+    btn.type = 'button'
+    btn.disabled = !canShift
+    btn.setAttribute('aria-pressed', String(on))
+    btn.title = canShift
+        ? '切换到防刺客站位：一名前排收到后排，紧贴主 C'
+        : (hasPositions ? '这套阵容暂无防刺客变阵数据' : '站位数据未接入，无法切换')
+    btn.innerHTML = `${ICONS.shield}<span>${on ? '已开启：防刺客缩角站位' : '切换防刺客应对站位'}</span>`
+    btn.addEventListener('click', () => { antiAssassinOn = !antiAssassinOn; renderCanvasBody() })
+    return btn
+}
+
 function buildHexboard(units, stage) {
     const hasPositions = !!(currentCanvas && currentCanvas.board && currentCanvas.board.position_source !== 'unavailable')
     const canShift = Array.isArray(stage.anti_assassin_shift) && stage.anti_assassin_shift.length > 0
     const box = el('div', 'hexboard')
     const top = el('div', 'hb-top')
-    top.appendChild(el('span', 'hb-enemy', '敌方半场交锋线（第 1 排）'))
-
-    const switchBtn = el('button', 'hb-switch', '防刺客站位')
-    switchBtn.type = 'button'
-    switchBtn.disabled = !canShift
-    switchBtn.setAttribute('aria-pressed', String(antiAssassinOn && canShift))
-    switchBtn.title = canShift
-        ? '切换到防刺客站位：一名前排收到后排，紧贴主 C'
-        : (hasPositions ? '这套阵容暂无防刺客变阵数据' : '站位数据未接入，无法切换')
-    switchBtn.addEventListener('click', () => { antiAssassinOn = !antiAssassinOn; renderCanvasBody() })
-    top.appendChild(switchBtn)
+    top.appendChild(el('span', 'hb-enemy', '敌方半场交锋线 (第1排)'))
+    if (antiAssassinOn && canShift) {
+        const badge = el('span', 'hb-anti')
+        badge.innerHTML = `${ICONS.shield}<span>已激活防刺客缩角保护站位</span>`
+        top.appendChild(badge)
+    }
     box.appendChild(top)
 
     const sourceNote = hasPositions
         ? (currentCanvas.board.position_source === 'qq' ? '站位来自国服阵容数据' : '站位为规则推导，对局中按对手微调')
         : '站位数据未接入 · 自动排布'
-    const note = el('div', 'hb-source', sourceNote)
-    note.appendChild(document.createTextNode('　'))
-    note.appendChild(document.createTextNode('点击弈子查看站位解析'))
-    box.appendChild(note)
+    box.appendChild(el('div', 'hb-source', sourceNote))
 
     const grid = el('div', 'hb-grid')
     const cells = Array.from({ length: 4 }, () => Array(7).fill(null))
@@ -1584,6 +1624,7 @@ function buildHexboard(units, stage) {
             } else {
                 const u = p.unit
                 if (u.cost) hex.dataset.cost = String(u.cost)
+                hex.dataset.unit = u.name
                 if (u.name === selectedUnitName) hex.classList.add('selected')
                 if (p.shifted) hex.classList.add('shifted')
                 hex.title = p.shifted ? `${u.name}（防刺客换位）` : u.name
@@ -1618,13 +1659,15 @@ function paintHexFoot() {
     if (!foot) return
     const stage = findStage()
     const units = stageUnits(stage)
-    const u = units.find((x) => x.name === selectedUnitName) || units[0]
+    const u = units.find((x) => x.name === selectedUnitName)
     foot.innerHTML = ''
-    if (!u) return
-    const who = el('span', 'hb-who', u.name)
-    foot.appendChild(who)
-    if (u.role) foot.appendChild(el('span', 'hb-role', ' · ' + u.role))
-    if (u.star === 3) foot.appendChild(el('span', '', ' · 追三'))
+    if (!u) {
+        foot.innerHTML = `${ICONS.target}<span class="hb-note">点击棋盘上的弈子查看具体站位意图与拉扯细节</span>`
+        return
+    }
+    const badge = el('span', 'hb-badge', u.role ? `${u.name} · ${u.role}` : u.name)
+    if (u.cost) badge.dataset.cost = String(u.cost)
+    foot.appendChild(badge)
     // 站位解析：说明这个弈子为什么站在这一格（规则推导的说明，不是统计事实）
     const pos = u.position
     const hasPositions = !!(currentCanvas && currentCanvas.board && currentCanvas.board.position_source !== 'unavailable')
@@ -1642,7 +1685,7 @@ function paintHexFoot() {
             why = '居中站位，兼顾保护与输出'
         }
     }
-    foot.appendChild(el('span', '', why || '站位数据未接入，以上为自动排布。'))
+    foot.appendChild(el('span', 'hb-note', why || '站位数据未接入，以上为自动排布。'))
 }
 
 function selectUnit(name) {
@@ -1651,7 +1694,7 @@ function selectUnit(name) {
         card.classList.toggle('selected', card.dataset.unit === name)
     })
     document.querySelectorAll('.hex.unit').forEach((hex) => {
-        hex.classList.toggle('selected', hex.title === name)
+        hex.classList.toggle('selected', hex.dataset.unit === name)
     })
     paintHexFoot()
 }
@@ -1663,6 +1706,11 @@ canvasBody.addEventListener('click', (e) => {
     activeStageKey = tab.dataset.stage
     selectedUnitName = null
     renderCanvasBody()
+})
+
+canvasHead.addEventListener('click', (e) => {
+    const copy = e.target.closest('[data-act="copy"]')
+    if (copy && currentCanvas && currentCanvas.comp_code) copyText(currentCanvas.comp_code, copy)
 })
 
 canvasFoot.addEventListener('click', (e) => {
@@ -1686,23 +1734,26 @@ function renderCanvasFoot() {
     const left = el('div', 'cv-foot-btns')
     // 变阵：仅在后端给出变阵关系时出现（当前知识库没有 → 不显示）
     if (c.pivot && c.pivot.cluster_id) {
-        const pivot = el('button', 'cv-btn', '变阵：' + (c.pivot.name || c.pivot.label || '备选阵容'))
+        const pivot = el('button', 'cv-btn')
         pivot.type = 'button'
         pivot.dataset.act = 'pivot'
         pivot.dataset.target = c.pivot.cluster_id
+        pivot.innerHTML = `${ICONS.refresh}<span>变阵：${escHtml(c.pivot.name || c.pivot.label || '备选阵容')}</span>`
         left.appendChild(pivot)
     }
     canvasFoot.appendChild(left)
 
     const right = el('div', 'cv-foot-btns')
-    const exportBtn = el('button', 'cv-btn', '导出阵容图')
+    const exportBtn = el('button', 'cv-btn')
     exportBtn.type = 'button'
     exportBtn.disabled = true
     exportBtn.title = '待接入：阵容图导出'
+    exportBtn.innerHTML = `${ICONS.download}<span>导出阵容图</span>`
     right.appendChild(exportBtn)
-    const ask = el('button', 'cv-btn primary', '追问变阵思路')
+    const ask = el('button', 'cv-btn primary')
     ask.type = 'button'
     ask.dataset.act = 'ask'
+    ask.innerHTML = `${ICONS.ask}<span>追问变阵思路</span>`
     right.appendChild(ask)
     canvasFoot.appendChild(right)
 
@@ -1710,7 +1761,7 @@ function renderCanvasFoot() {
     if (hasNote('position_unavailable')) notes.push('站位为自动排布')
     if (hasNote('comp_code_unavailable')) notes.push('暂无阵容码')
     if (hasNote('pivot_unavailable')) notes.push('暂无变阵数据')
-    canvasFoot.appendChild(el('div', 'cv-notes', notes.join(' · ')))
+    if (notes.length) canvasFoot.appendChild(el('div', 'cv-notes', notes.join(' · ')))
 }
 
 // ── 预留模块占位页 ────────────────────────────────────────────────────────
@@ -1720,7 +1771,9 @@ function renderPlaceholder(mod) {
     const icon = el('div', 'ph-icon')
     icon.innerHTML = MODULE_ICONS[mod.key] || ICONS.cube
     card.appendChild(icon)
-    card.appendChild(el('div', 'ph-badge', '模块扩展预留位 · 后续接入'))
+    const badge = el('div', 'ph-badge')
+    badge.innerHTML = `${ICONS.spark}<span>模块扩展预留位 · 后续接入</span>`
+    card.appendChild(badge)
     card.appendChild(el('div', 'ph-title', mod.title || mod.name))
     card.appendChild(el('p', 'ph-desc', mod.description || '该模块已预留，暂未实现。'))
     const features = Array.isArray(mod.features) ? mod.features : []

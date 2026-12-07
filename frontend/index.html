@@ -8,16 +8,16 @@
     <!-- marked.js：本地 vendor（随二进制 embed，始终可用）。
          strict CSP（script-src 'self'，style-src 'self' 无 unsafe-inline）：
          页面内无内联脚本、无 on*= 事件属性、无 style= 属性；动态样式一律走 class 或 CSSOM。 -->
-    <script src="assets/vendor/marked.min.js?v=20261207d"></script>
+    <script src="assets/vendor/marked.min.js?v=20261207e"></script>
     <!-- vendor 加载失败时补位 window.marked，保证 renderMd 不退化 -->
-    <script src="assets/vendor/marked_fallback.js?v=20261207d"></script>
+    <script src="assets/vendor/marked_fallback.js?v=20261207e"></script>
     <!-- FIX-04：HTML 白名单清洗器，所有 Markdown 渲染输出的统一防线 -->
-    <script src="assets/sanitizer.js?v=20261207d"></script>
+    <script src="assets/sanitizer.js?v=20261207e"></script>
     <!-- 字体：优先 Google Fonts，离线时自动降级为系统中文字体（CSP 已放行） -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
           rel="stylesheet">
-    <link rel="stylesheet" href="assets/app.css?v=20261207d">
+    <link rel="stylesheet" href="assets/app.css?v=20261207e">
 </head>
 <!-- data-layout: web（默认全页） | compact（桌面小窗/Wails） | pet（桌宠预留）
      data-view:   assistant | meta | history | odds（当前模块页）
@@ -29,35 +29,37 @@
     <!-- ══ 模块导航栏（由 /v1/tft/modules 注册表驱动，可折叠） ══ -->
     <nav id="rail" aria-label="模块导航">
         <div class="rail-head">
-            <span class="brand-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M12 2.2l8.4 4.85v9.7L12 21.6l-8.4-4.85v-9.7z" stroke="currentColor" stroke-width="1.4"/>
-                    <path d="M12 7.4l4 2.3v4.6l-4 2.3-4-2.3V9.7z" fill="currentColor"/>
-                </svg>
+            <span class="brand">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/><path d="M5 21h14"/></svg>
+                </span>
+                <span class="brand-texts">
+                    <span class="brand-name">TFT Tactician</span>
+                    <span class="brand-sub">AI 局内战术引擎</span>
+                </span>
             </span>
-            <span class="brand-texts">
-                <span class="brand-name">TFT COPILOT</span>
-                <span class="brand-sub">AI 局内战术引擎</span>
-            </span>
+            <button class="icon-btn" id="rail-toggle" title="收起 / 展开导航" aria-label="收起或展开导航">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico-collapse"><path d="M15 6l-6 6 6 6"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico-expand"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
         </div>
 
         <div class="rail-nav" id="rail-nav"></div>
 
         <div class="rail-foot">
             <div class="conn" id="conn" title="服务连接状态">
-                <span class="status-dot" id="status-dot"></span>
-                <div class="conn-texts">
-                    <span id="conn-text">连接中…</span>
+                <div class="conn-row">
+                    <span class="conn-texts">
+                        <span class="status-dot" id="status-dot"></span>
+                        <span id="conn-text">连接中…</span>
+                    </span>
                     <span class="conn-sub" id="conn-sub"></span>
                 </div>
+                <p class="conn-desc">支持浏览器半屏挂靠，局内随时输入散件生成阵容。</p>
             </div>
             <div class="rail-foot-btns">
                 <button class="icon-btn" id="settings-btn" title="服务器设置" aria-label="服务器设置">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg>
-                </button>
-                <button class="icon-btn" id="rail-toggle" title="收起 / 展开导航" aria-label="收起或展开导航">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico-collapse"><path d="M15 6l-6 6 6 6"/></svg>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico-expand"><path d="M9 6l6 6-6 6"/></svg>
                 </button>
             </div>
         </div>
@@ -74,7 +76,7 @@
 
             <!-- 窄屏：对话 / 画布 二选一 -->
             <div class="pane-switch" id="pane-switch" role="tablist" aria-label="切换面板">
-                <button type="button" data-pane="chat" role="tab">对话</button>
+                <button type="button" data-pane="chat" role="tab">AI 对话</button>
                 <button type="button" data-pane="canvas" role="tab">阵容画布</button>
             </div>
 
@@ -101,12 +103,12 @@
                 <div class="chat-head">
                     <span class="mode-chip">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>
-                        实时决策模式
+                        <span id="mode-chip-text">实时决策模式</span>
                     </span>
                     <span class="sync-hint" id="canvas-sync"></span>
                     <button class="ghost-btn" id="newchat-btn" type="button" title="开启新对局（清空当前对话上下文）">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.2"/><path d="M20 5v6h-6"/></svg>
-                        新对局
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3.5 8.5"/><path d="M3.5 4v4.5H8"/></svg>
+                        新对局 / 清空
                     </button>
                 </div>
 
@@ -114,14 +116,10 @@
                     <!-- 欢迎空状态（会话无消息时显示） -->
                     <section class="welcome" id="welcome">
                         <div class="welcome-hero" aria-hidden="true">
-                            <svg viewBox="0 0 64 64" fill="none">
-                                <path d="M32 5l23.4 13.5v27L32 59 8.6 45.5v-27z" fill="rgba(200,170,110,0.07)" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.9"/>
-                                <path d="M32 14.5l15.2 8.8v17.4L32 49.5l-15.2-8.8V23.3z" stroke="currentColor" stroke-width="1.6"/>
-                                <path d="M32 23.5l7.6 4.4v8.8L32 41.1l-7.6-4.4v-8.8z" fill="currentColor"/>
-                            </svg>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/><path d="M5 21h14"/></svg>
                         </div>
                         <h1 class="welcome-title">今晚打什么？</h1>
-                        <p class="welcome-sub">阵容 · 装备 · 羁绊 · 局内决策</p>
+                        <p class="welcome-sub">告诉我阶段、散件或备战席弈子，我来生成当前版本最稳的吃分阵容</p>
                         <div class="cap-cards" id="cap-cards"></div>
                         <p class="welcome-meta" id="welcome-meta"></p>
                     </section>
@@ -139,7 +137,7 @@
                         </div>
                         <textarea
                                 id="chat-input"
-                                placeholder="输入阶段、散件或备战席弈子（如：3-2 羊刀大剑开局）…"
+                                placeholder="输入阶段、散件或备战席弈子（如：3-2 羊刀大剑开局）..."
                                 rows="1"
                         ></textarea>
                         <div class="composer-bar">
@@ -147,8 +145,9 @@
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                                 局面快填
                             </button>
-                            <button class="send-btn" id="send-btn" title="发送" aria-label="发送">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+                            <button class="send-btn" id="send-btn" type="button" title="生成" aria-label="生成">
+                                <span class="send-label">生成</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg>
                             </button>
                         </div>
                     </div>
@@ -193,6 +192,6 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="assets/app.js?v=20261207d"></script>
+<script src="assets/app.js?v=20261207e"></script>
 </body>
 </html>
