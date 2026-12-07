@@ -157,14 +157,32 @@ function deleteConv(id) {
     saveConvs()
 }
 
+// ── 图标（内联 SVG，描边跟随文字色；CSP 无 unsafe-inline 也可用） ──────────
+const ICON = (d, extra = '') =>
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`
+
+const ICONS = {
+    // 六边形徽记：AI 头像（外六边 = 棋盘格，内六边 = 落子）
+    hex:   '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.2l8.4 4.85v9.7L12 21.6l-8.4-4.85v-9.7z" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.4l4 2.3v4.6l-4 2.3-4-2.3V9.7z" fill="currentColor"/></svg>',
+    crown: ICON('<path d="M4 18h16l1-10-5 4-4-7-4 7-5-4z"/>'),
+    cube:  ICON('<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'),
+    star:  ICON('<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9L3.5 9.7l5.9-.8z"/>'),
+    link:  ICON('<path d="M9 4l4.5 2.6v5.2L9 14.4 4.5 11.8V6.6z"/><path d="M15 9.6l4.5 2.6v5.2L15 20l-4.5-2.6v-5.2z"/>'),
+    bolt:  ICON('<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>'),
+    arrow: ICON('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+    x:     ICON('<path d="M6 6l12 12M18 6L6 18"/>', ' stroke-width="2"'),
+    send:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
+    stop:  '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1" fill="currentColor"/></svg>',
+}
+
 // ── 静态文案与数据 ────────────────────────────────────────────────────────
-// 能力卡片（对应 README 能力范围；点击填入输入框）
+// 能力条目（对应 README 能力范围；点击填入输入框）
 const CAP_CARDS = [
-    { icon: '🏆', name: '版本阵容', desc: '当前版本强势阵容与环境解读', q: '当前版本最强的三套阵容是什么？' },
-    { icon: '🗡', name: '装备规划', desc: '有羊刀/珠光护手，能玩什么', q: '我有羊刀和珠光护手，可以玩什么？' },
-    { icon: '⭐', name: '英雄评估', desc: '几费卡谁能 C、打工强度', q: '四费卡谁能C？' },
-    { icon: '🔗', name: '羁绊搭配', desc: '海魔人、未来战士怎么搭', q: '海魔人能玩吗？' },
-    { icon: '⚡', name: '局内决策', desc: '告诉我局面，给你老玩家建议', q: '3-2，6级，40血，有剑魔羊刀，能不能冲海魔人？', coach: true },
+    { icon: ICONS.crown, name: '版本阵容', desc: '当前版本强势阵容与环境解读', q: '当前版本最强的三套阵容是什么？' },
+    { icon: ICONS.cube,  name: '装备规划', desc: '有羊刀 / 珠光护手，能玩什么', q: '我有羊刀和珠光护手，可以玩什么？' },
+    { icon: ICONS.star,  name: '英雄评估', desc: '几费卡谁能 C、打工强度', q: '四费卡谁能C？' },
+    { icon: ICONS.link,  name: '羁绊搭配', desc: '海魔人、未来战士怎么搭', q: '海魔人能玩吗？' },
+    { icon: ICONS.bolt,  name: '局内决策', desc: '告诉我局面，给你老玩家建议', q: '3-2，6级，40血，有剑魔羊刀，能不能冲海魔人？', coach: true },
 ]
 
 // 局面快填（对应后端 NLU 的 game_stage / level / gold / hp 结构化解析）
@@ -231,7 +249,7 @@ function setConn(state, data) {
             main = '服务降级'; sub = '数据未加载'
             break
         case 'offline':
-            main = '未连接'; sub = '点 ⚙ 检查服务器'
+            main = '未连接'; sub = '点设置检查服务器'
             break
     }
     connText.textContent = main
@@ -248,7 +266,7 @@ function renderWelcomeMeta(state, data) {
     } else if (state === 'local') {
         welcomeMeta.textContent = '本地引擎运行中'
     } else if (state === 'offline') {
-        welcomeMeta.textContent = `未连接到后端（${API_BASE}），点右下角 ⚙ 检查服务器`
+        welcomeMeta.textContent = `未连接到后端（${API_BASE}），在左下角设置里检查服务器`
     } else {
         welcomeMeta.textContent = ''
     }
@@ -319,7 +337,7 @@ function renderConvList() {
             item.dataset.id = conv.id
             item.innerHTML = `
                 <span class="conv-title">${escHtml(conv.title)}</span>
-                <span class="conv-del" data-del="${conv.id}" title="删除对话">✕</span>`
+                <span class="conv-del" data-del="${conv.id}" title="删除对话">${ICONS.x}</span>`
             convListEl.appendChild(item)
         })
 }
@@ -385,8 +403,12 @@ function buildCapCards() {
         card.type = 'button'
         card.className = 'cap-card'
         card.innerHTML = `
-            <div class="cap-head"><span class="cap-icon">${c.icon}</span><span class="cap-name">${c.name}</span></div>
-            <div class="cap-desc">${c.desc}</div>`
+            <span class="cap-icon">${c.icon}</span>
+            <span class="cap-text">
+                <span class="cap-name">${c.name}</span>
+                <span class="cap-desc">${c.desc}</span>
+            </span>
+            <span class="cap-arrow">${ICONS.arrow}</span>`
         card.addEventListener('click', () => {
             fillInput(c.q)
             if (c.coach && !composer.classList.contains('coach-open')) toggleCoach()
@@ -445,8 +467,10 @@ function addMessageDOM(role, text, opts = {}) {
     div.className = `msg ${role}`
 
     const copyBtn = role === 'ai' ? '<button class="copy-btn" title="复制回答">复制</button>' : ''
+    // 用户消息不带头像（减法：右对齐窄板本身已足够区分角色）
+    const avatar = role === 'ai' ? `<div class="msg-avatar">${ICONS.hex}</div>` : ''
     div.innerHTML = `
-        <div class="msg-avatar">${role === 'ai' ? '⚔' : '你'}</div>
+        ${avatar}
         <div class="msg-body">
             <div class="msg-bubble"></div>
             <div class="msg-meta"><span class="msg-time">${fmtTime(opts.ts)}</span>${copyBtn}</div>
@@ -498,7 +522,7 @@ function showTyping() {
     div.className = 'msg ai'
     div.id = 'typing'
     div.innerHTML = `
-        <div class="msg-avatar">⚔</div>
+        <div class="msg-avatar">${ICONS.hex}</div>
         <div class="msg-body">
             <div class="msg-bubble">
                 <div class="typing-indicator">
@@ -545,7 +569,7 @@ function setStreamingUI(streaming) {
         return
     }
     sendBtn.classList.toggle('stop', streaming)
-    sendBtn.textContent = streaming ? '■' : '➤'
+    sendBtn.innerHTML = streaming ? ICONS.stop : ICONS.send
     const label = streaming ? '停止生成' : '发送'
     sendBtn.title = label
     sendBtn.setAttribute('aria-label', label)
