@@ -1,6 +1,7 @@
 package tft
 
 import (
+	"context"
 	"encoding/json"
 	"io"
 	"net/http"
@@ -11,6 +12,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/sirupsen/logrus"
 
+	"github.com/cloudwego/eino/schema"
+	"github.com/sagerlabs/awesome/tft/agent"
 	"github.com/sagerlabs/awesome/tft/knowledge/contracts"
 )
 
@@ -182,5 +185,65 @@ func TestStreamDoneCarriesMeta(t *testing.T) {
 	}
 	if chunk.Type != "done" || chunk.Meta != nil {
 		t.Errorf("stub 链路的 done 不应带 meta，got %+v", chunk)
+	}
+}
+
+// stubWithTaggedStream 模拟 graph：data_lookup 先写入检索结果，再流出文本。
+func taggedStreamAgent() *stubAgent {
+	return &stubAgent{nluAnalyzeStreamFn: func(ctx context.Context, in string) (*schema.StreamReader[*agent.GraphOutput], error) {
+		if sink := agent.EnrichedSinkFrom(ctx); sink != nil {
+			sink.Capture(&agent.NluEnrichedContext{UserInput: in, MatchedComps: []contracts.CompSummary{{ClusterID: "426001", Name: "永恒之森", Tier: "S"}}})
+		}
+		return schema.StreamReaderFromArray([]*agent.GraphOutput{{LLMAdvice: "先"}, {LLMAdvice: "手"}}), nil
+	}}
+}
+
+func newTaggedRouter() *gin.Engine {
+	gin.SetMode(gin.TestMode)
+	logger := logrus.New()
+	logger.SetOutput(io.Discard)
+	h := &Handler{ag: taggedStreamAgent(), logger: logger, canvas: fakeCanvas{}}
+	e := gin.New()
+	h.RegisterRoutes(e)
+	return e
+}
+
+// SSE 双事件流：comp_card 必须先于第一段文本到达，随后才是 message 与 done。
+func TestStreamEmitsCompCardBeforeMessage(t *testing.T) {
+	w := postJSON(newTaggedRouter(), "/v1/tft/nlu/stream", `{"input":"hi","tags":["win_streak"],"locale":"zh_cn"}`, nil)
+	body := w.Body.String()
+	cardIdx := strings.Index(body, "event: comp_card")
+	msgIdx := strings.Index(body, "event: message")
+	if cardIdx == -1 || msgIdx == -1 || cardIdx > msgIdx {
+		t.Fatalf("应先 comp_card 后 message：\n%s", body)
+	}
+	var card StreamChunk
+	for _, line := range strings.Split(body[:msgIdx], "\n") {
+		if strings.HasPrefix(line, "data:") {
+			if err := json.Unmarshal([]byte(strings.TrimSpace(line[5:])), &card); err != nil {
+				t.Fatalf("comp_card 载荷应为合法 JSON：%v", err)
+			}
+		}
+	}
+	if card.Type != "comp_card" || card.Card == nil || card.Card.ClusterID != "426001" {
+		t.Errorf("comp_card 载荷错误：%+v", card)
+	}
+	if !strings.Contains(body, `"type":"done"`) {
+		t.Error("流应以 done 结束")
+	}
+}
+
+func TestStreamRequestAcceptsTagsAndLocale(t *testing.T) {
+	w := postJSON(newTaggedRouter(), "/v1/tft/nlu/stream", `{"input":"hi","tags":["unknown_tag"],"locale":"en_us"}`, nil)
+	if w.Code != http.StatusOK {
+		t.Fatalf("携带未知标签不应 400，got %d", w.Code)
+	}
+}
+
+func TestStreamWithoutKnowledgeHitEmitsNoCompCard(t *testing.T) {
+	// 默认 stubAgent 不经过 data_lookup，sink 为空 → 不应有 comp_card
+	w := postJSON(newTestRouter(&stubAgent{}), "/v1/tft/nlu/stream", `{"input":"hi"}`, nil)
+	if strings.Contains(w.Body.String(), "comp_card") {
+		t.Error("没有命中阵容时不应推送 comp_card")
 	}
 }

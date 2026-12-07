@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/sagerlabs/awesome/tft/knowledge/contracts"
 	"strings"
 	"time"
 
@@ -295,6 +296,11 @@ func newDataLookupNode(knowledgeAdapter *KnowledgeAdapter) *compose.Lambda {
 	return compose.InvokableLambda(func(ctx context.Context, input *NluContext) (*NluEnrichedContext, error) {
 		start := time.Now()
 		traceID, _ := trace.TraceIDFromContext(ctx)
+		// 快捷标签直通：前端带了标签时，knowledge 按标签权重给候选阵容排序
+		if req := requestTagsFrom(ctx); len(req.tags) > 0 {
+			input.Ctx.Tags = contracts.NormalizeTags(req.tags)
+			input.Ctx.Locale = req.locale
+		}
 		result, err := knowledgeAdapter.QueryNLU(input.Ctx)
 		if err != nil {
 			return nil, fmt.Errorf("knowledge query nlu: %w", err)

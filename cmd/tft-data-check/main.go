@@ -35,10 +35,10 @@ const (
 )
 
 type finding struct {
-	Level  string `json:"level"`
-	File   string `json:"file"`
-	Field  string `json:"field,omitempty"`
-	Msg    string `json:"msg"`
+	Level string `json:"level"`
+	File  string `json:"file"`
+	Field string `json:"field,omitempty"`
+	Msg   string `json:"msg"`
 }
 
 type checker struct {
@@ -52,9 +52,9 @@ type checker struct {
 	cnToID       map[string]string // cn -> id
 	profileNames map[string]bool   // unit_profiles 的中文名
 	// team_comps 解析结果
-	compSet    string   // 全量一致的 tft_set（空=有错误）
-	compUnits  []unitRef
-	patches    []string // patch_notes 里收集的补丁号
+	compSet   string // 全量一致的 tft_set（空=有错误）
+	compUnits []unitRef
+	patches   []string // patch_notes 里收集的补丁号
 }
 
 type unitRef struct {
@@ -95,9 +95,10 @@ func main() {
 	for _, e := range c.errors {
 		fmt.Printf("❌ ERROR %s%s %s\n", e.File, fieldSuffix(e.Field), e.Msg)
 	}
-	fmt.Printf("—— 计数：comps=%d units=%d cn_to_id=%d id_to_cn=%d profiles=%d patch_notes=%d\n",
+	fmt.Printf("—— 计数：comps=%d units=%d cn_to_id=%d id_to_cn=%d profiles=%d patch_notes=%d plans=%d anti_assassin=%d\n",
 		c.counts["team_comps"], c.counts["comp_units"], c.counts["cn_to_id"],
-		c.counts["id_to_cn"], c.counts["unit_profiles"], c.counts["patch_notes"])
+		c.counts["id_to_cn"], c.counts["unit_profiles"], c.counts["patch_notes"],
+		c.counts["comp_plans"], c.counts["comp_anti_assassin"])
 
 	if *writeBaseline {
 		if raw, err := json.MarshalIndent(c.counts, "", "  "); err == nil {
@@ -194,11 +195,146 @@ func (c *checker) checkLocalization() {
 // ── L1/L2: team_comps（目录内每个 JSON 一套阵容） ────────────────────────────
 
 type compFile struct {
-	ClusterID string `json:"cluster_id"`
-	TFTSet    string `json:"tft_set"`
+	ClusterID string   `json:"cluster_id"`
+	TFTSet    string   `json:"tft_set"`
 	Units     []string `json:"units"`
-	Count     int     `json:"count"`
-	Tier      string  `json:"tier"`
+	Count     int      `json:"count"`
+	Tier      string   `json:"tier"`
+	// Phase 1 扩展：标签与分阶段棋盘（均可缺省，缺省=旧数据，不报错）
+	Tags           []string      `json:"tags"`
+	PositionSource string        `json:"position_source"`
+	Plan           *compPlanFile `json:"plan"`
+}
+
+type compPlanFile struct {
+	Source            string               `json:"source"`
+	Early             *compStageFile       `json:"early"`
+	Middle            *compStageFile       `json:"middle"`
+	Final             *compStageFile       `json:"final"`
+	AntiAssassinBoard []compBoardShiftFile `json:"anti_assassin_board"`
+}
+
+type compStageFile struct {
+	Units []compBoardUnitFile `json:"units"`
+}
+
+type compBoardUnitFile struct {
+	Name  string   `json:"name"`
+	Row   *int     `json:"row"`
+	Col   *int     `json:"col"`
+	Star  int      `json:"star"`
+	Items []string `json:"items"`
+}
+
+type compBoardShiftFile struct {
+	Unit string `json:"unit"`
+	Row  *int   `json:"row"`
+	Col  *int   `json:"col"`
+}
+
+const (
+	boardRows = 4
+	boardCols = 7
+)
+
+// checkCompPlan 校验分阶段棋盘：格位不越界不重复、弈子属于本阵容、星级合法、
+// 阶段齐全。棋盘是前端直接渲染的数据，错一格就会画出重叠的棋子。
+func (c *checker) checkCompPlan(path string, comp compFile) {
+	if comp.Plan == nil {
+		return
+	}
+	if src := comp.PositionSource; src != "" && src != "derived" && src != "qq" {
+		c.errf(path, "position_source", "未知来源 %q（derived | qq）", src)
+	}
+	if comp.Plan.Source == "" {
+		c.errf(path, "plan.source", "为空（必须声明站位是推导还是数据源）")
+	}
+	if comp.Plan.Final == nil || len(comp.Plan.Final.Units) == 0 {
+		c.errf(path, "plan.final", "最终成型阶段缺失或为空")
+	}
+
+	members := make(map[string]bool, len(comp.Units))
+	for _, u := range comp.Units {
+		members[u] = true
+	}
+
+	checkStage := func(stage string, units []compBoardUnitFile) {
+		used := map[[2]int]string{}
+		for i, u := range units {
+			field := fmt.Sprintf("plan.%s.units[%d]", stage, i)
+			if !members[u.Name] {
+				c.errf(path, field, "弈子 %q 不在本阵容 units 里", u.Name)
+			}
+			if u.Row == nil || u.Col == nil {
+				c.errf(path, field+".row", "%s 缺站位坐标", u.Name)
+				continue
+			}
+			if *u.Row < 0 || *u.Row >= boardRows || *u.Col < 0 || *u.Col >= boardCols {
+				c.errf(path, field, "%s 坐标越界 row=%d col=%d（行 0–%d，列 0–%d）",
+					u.Name, *u.Row, *u.Col, boardRows-1, boardCols-1)
+				continue
+			}
+			if prev, dup := used[[2]int{*u.Row, *u.Col}]; dup {
+				c.errf(path, field, "%s 与 %s 站在同一格 (%d,%d)", u.Name, prev, *u.Row, *u.Col)
+				continue
+			}
+			used[[2]int{*u.Row, *u.Col}] = u.Name
+			if u.Star < 1 || u.Star > 3 {
+				c.errf(path, field+".star", "%s 星级 %d 非法（1–3）", u.Name, u.Star)
+			}
+			for _, item := range u.Items {
+				if _, known := c.cnToID[item]; !known {
+					c.errf(path, field+".items", "装备 %q 无法解析到 localization", item)
+				}
+			}
+		}
+	}
+	if comp.Plan.Early != nil {
+		checkStage("early", comp.Plan.Early.Units)
+	}
+	if comp.Plan.Middle != nil {
+		checkStage("middle", comp.Plan.Middle.Units)
+	}
+	if comp.Plan.Final != nil {
+		checkStage("final", comp.Plan.Final.Units)
+	}
+
+	finalCells := map[[2]int]bool{}
+	if comp.Plan.Final != nil {
+		for _, u := range comp.Plan.Final.Units {
+			if u.Row != nil && u.Col != nil {
+				finalCells[[2]int{*u.Row, *u.Col}] = true
+			}
+		}
+	}
+	for i, shift := range comp.Plan.AntiAssassinBoard {
+		field := fmt.Sprintf("plan.anti_assassin_board[%d]", i)
+		if !members[shift.Unit] {
+			c.errf(path, field, "换位弈子 %q 不在本阵容 units 里", shift.Unit)
+		}
+		if shift.Row == nil || shift.Col == nil {
+			c.errf(path, field, "%s 缺目标坐标", shift.Unit)
+			continue
+		}
+		cell := [2]int{*shift.Row, *shift.Col}
+		if cell[0] < 0 || cell[0] >= boardRows || cell[1] < 0 || cell[1] >= boardCols {
+			c.errf(path, field, "%s 目标坐标越界 (%d,%d)", shift.Unit, cell[0], cell[1])
+		}
+		// 防刺客变阵的目标格不能是另一个未挪动弈子的位置
+		if finalCells[cell] {
+			c.errf(path, field, "%s 的目标格 (%d,%d) 已有其他弈子", shift.Unit, cell[0], cell[1])
+		}
+	}
+
+	for i, tag := range comp.Tags {
+		if strings.TrimSpace(tag) == "" {
+			c.errf(path, fmt.Sprintf("tags[%d]", i), "为空")
+		}
+	}
+	c.counts["comp_plans"]++
+	if len(comp.Plan.AntiAssassinBoard) > 0 {
+		c.counts["comp_anti_assassin"]++
+	}
 }
 
 func (c *checker) checkTeamComps() {
@@ -255,6 +391,7 @@ func (c *checker) checkTeamComps() {
 		if comp.Tier == "" {
 			c.warnf(path, "tier", "为空（降级展示）")
 		}
+		c.checkCompPlan(path, comp)
 	}
 	c.counts["team_comps"] = len(seenCluster)
 	c.counts["comp_units"] = totalUnits
@@ -345,9 +482,9 @@ func (c *checker) checkPatchNotes() {
 			continue
 		}
 		var note struct {
-			Patch      string `json:"patch"`
-			Title      string `json:"title"`
-			FetchedAt  string `json:"fetched_at"`
+			Patch     string `json:"patch"`
+			Title     string `json:"title"`
+			FetchedAt string `json:"fetched_at"`
 		}
 		if err := json.Unmarshal(raw, &note); err != nil {
 			c.errf(path, "", "JSON 解析失败（截断/损坏）：%v", err)

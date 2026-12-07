@@ -7,6 +7,11 @@
 // 页面状态（都落在 body 的 data-* 上，CSS 据此切换）：
 //   data-layout  web | compact | pet（见 setLayout）
 //   data-view    assistant | meta | history | odds（当前模块，见 setView）
+// SSE 双事件流（POST /v1/tft/nlu/stream）：
+//   event: comp_card  知识检索命中后立即到达，载荷是头号阵容的完整画布
+//   event: message    随后的流式文本
+//   event: done / error
+//
 //   data-pane    split | chat | canvas（窄屏下对话/画布二选一，见 setPane）
 //
 // 数据诚实边界：画布只渲染 /v1/tft/comps/:id 返回的真实字段。
@@ -40,7 +45,7 @@ function initLayout() {
 }
 initLayout()
 
-const isNarrow = () => window.innerWidth < 1024
+const isNarrow = () => window.innerWidth < 900
 
 // ── 配置加载 ──────────────────────────────────────────────────────────────
 // Electron：经 IPC 读写用户数据目录的 config.json
@@ -209,15 +214,19 @@ const CAP_CARDS = [
     { icon: ICONS.bolt,  name: '局内决策', desc: '告诉我局面，给你老玩家建议', q: '3-2，6级，40血，有剑魔羊刀，能不能冲海魔人？', coach: true },
 ]
 
-// 局内高频快捷输入（点击直接发送）
+// 局内高频快捷标签：点击后把说明文字作为提问发送，同时携带 tags。
+// 后端按标签权重给候选阵容排序（contracts/tags.go），前端无需自己筛。
 const QUICK_CHIPS = [
-    { label: '连胜速8', prompt: '目前5连胜经济很好，刚升7级，怎么规划速8锁血？' },
-    { label: '连败卖血', prompt: '3-2血量只剩52了，连败开局，推荐一套4-1能直接锁血的阵容' },
-    { label: '大棒眼泪多', prompt: '野怪爆了好多大棒和眼泪，法系装备溢出了玩什么？' },
-    { label: '大剑攻速多', prompt: '3-2 羊刀大剑开局，走哪套路线？' },
-    { label: '前排太脆', prompt: '现在后排输出够但前排一碰就碎，怎么调整前排羁绊？' },
-    { label: '同行太多', prompt: '外面有两家同行也在抢牌，我该怎么平滑变阵避开内卷？' },
+    { label: '连胜', tags: ['win_streak'], prompt: '现在处于连胜，经济和血量都健康，接下来该怎么规划升级和找牌节奏？' },
+    { label: '连败', tags: ['lose_streak'], prompt: '现在处于连败卖血，血量不多了，该怎么锁定一套阵容及时锁血？' },
+    { label: '缺前排', tags: ['need_frontline'], prompt: '我后排输出已经够了，但前排太脆一碰就碎，该补什么前排？' },
+    { label: '大剑/攻速多', tags: ['ad_surplus'], prompt: '手里大剑和攻速散件很多，物理装备溢出，该走哪套阵容？' },
+    { label: '法强/眼泪多', tags: ['ap_surplus'], prompt: '手里大棒和眼泪很多，法系装备溢出，该走哪套阵容？' },
 ]
+const TAG_LABELS = {
+    ap_heavy: '法系', ad_heavy: '物理', hybrid_items: '混出装', frontline_strong: '前排厚',
+    frontline_weak: '前排薄', reroll: '追三', fast8: '速 8', fast9: '速 9',
+}
 
 // 局面快填（对应后端 NLU 的 game_stage / level / gold / hp 结构化解析）
 const COACH_GROUPS = [
@@ -637,7 +646,8 @@ function buildQuickRow() {
         const chip = el('button', 'quick-chip', c.label)
         chip.type = 'button'
         chip.title = c.prompt
-        chip.addEventListener('click', () => sendMessage(c.prompt))
+        chip.title = c.prompt
+        chip.addEventListener('click', () => sendMessage({ text: c.prompt, tags: c.tags }))
         quickRow.appendChild(chip)
     })
 }
@@ -845,23 +855,40 @@ function hideTyping() {
 }
 
 // ── SSE 行解析 ────────────────────────────────────────────────────────────
+// 一条事件 = 可选的 "event: <name>" 行 + 若干 "data:" 行。
 // 只把 JSON.parse 包进 try/catch：解析失败跳过该行；
 // 解析成功后的业务错误（type=error）必须抛给上层展示，不能被吞掉。
-function parseSSEChunk(line) {
+function parseSSELine(line, pendingEvent) {
+    if (line.startsWith('event:')) return { event: line.slice(6).trim(), data: null }
     if (!line.startsWith('data:')) return null
     const raw = line.slice(5).trim()
     if (!raw) return null
     try {
-        return JSON.parse(raw)
+        return { event: pendingEvent, data: JSON.parse(raw) }
     } catch (e) {
         return null // 非 JSON 行（注释/心跳），跳过
     }
+}
+
+// 接收 comp_card：知识检索已命中，直接用载荷渲染画布（不必等回答结束再请求）
+function handleCompCard(card) {
+    if (!card || !card.cluster_id) return
+    currentCanvas = card
+    canvasReqSeq++ // 作废还在路上的 /comps/:id 请求
+    const stages = card.stages || []
+    activeStageKey = stages.length ? stages[stages.length - 1].key : 'late'
+    selectedUnitName = null
+    antiAssassinOn = false
+    renderCanvas()
+    canvasSyncEl.classList.add('has')
+    canvasSyncEl.textContent = `画布已同步：${card.name || card.cluster_id}`
 }
 
 // ── 发送 / 停止 ───────────────────────────────────────────────────────────
 let isStreaming = false
 let abortCtl    = null
 let lastQuery   = ''
+let lastQueryTags = []
 
 function setStreamingUI(streaming) {
     isStreaming = streaming
@@ -881,10 +908,13 @@ function stopStreaming() {
     if (abortCtl) abortCtl.abort()
 }
 
+// rawText 可以是字符串，或 { text, tags }（快捷标签 Chip 走后者）
 async function sendMessage(rawText) {
-    const text = (typeof rawText === 'string' ? rawText : input.value).trim()
+    const isTagged = rawText && typeof rawText === 'object'
+    const text = String(isTagged ? rawText.text : (typeof rawText === 'string' ? rawText : input.value)).trim()
     if (!text || isStreaming) return
     lastQuery = text
+    lastQueryTags = isTagged && Array.isArray(rawText.tags) ? rawText.tags : []
 
     const conv = ensureActiveConv()
     welcomeEl.classList.add('hide')
@@ -930,7 +960,7 @@ async function sendMessage(rawText) {
             const response = await fetch(nluStreamURL(), {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ input: text, session_id: conv.sessionId }),
+                body: JSON.stringify({ input: text, session_id: conv.sessionId, tags: lastQueryTags, locale: 'zh_cn' }),
                 signal,
             })
 
@@ -940,6 +970,7 @@ async function sendMessage(rawText) {
             const decoder = new TextDecoder()
             let   buffer  = ''
             let streamDone = false
+            let   pendingEvent = 'message'
 
             while (!streamDone) {
                 const { done, value } = await reader.read()
@@ -950,8 +981,11 @@ async function sendMessage(rawText) {
                 buffer = lines.pop()
 
                 for (const line of lines) {
-                    const chunk = parseSSEChunk(line)
-                    if (!chunk) continue
+                    const parsed = parseSSELine(line, pendingEvent)
+                    if (!parsed) continue
+                    if (parsed.data === null) { pendingEvent = parsed.event || 'message'; continue }
+                    const chunk = parsed.data
+                    if (parsed.event === 'comp_card') { handleCompCard(chunk.card); continue }
 
                     if (chunk.type === 'token' && chunk.content) {
                         if (!aiBubble) {
@@ -1297,6 +1331,15 @@ function renderCanvasHead() {
     }
     left.appendChild(title)
     left.appendChild(el('div', 'cv-subtitle', c.subtitle || ''))
+    if (Array.isArray(c.tags) && c.tags.length) {
+        const strip = el('div', 'tag-strip')
+        c.tags.forEach((tag) => {
+            const chip = el('span', 'tag-chip', TAG_LABELS[tag] || tag)
+            chip.title = tag
+            strip.appendChild(chip)
+        })
+        left.appendChild(strip)
+    }
     canvasHead.appendChild(left)
 
     const stats = el('div', 'cv-stats')
@@ -1393,7 +1436,7 @@ function renderCanvasBody() {
 
         const mid = el('div', 'uc-mid')
         if (u.role) mid.appendChild(el('span', 'uc-role' + (u.role === '核心' ? ' core' : ''), u.role))
-        if (u.star_priority) mid.appendChild(el('span', 'uc-star', '追三 #' + u.star_priority))
+        if (u.star === 3 || (!u.star && u.star_priority)) mid.appendChild(el('span', 'uc-star', u.star_priority ? `追三 #${u.star_priority}` : '追三'))
         card.appendChild(mid)
 
         if (Array.isArray(u.items) && u.items.length) {
@@ -1455,47 +1498,98 @@ function unitItem(unitName, itemName) {
     return { unit: unitName, item: itemName, text: bits.join(' · ') || '暂无统计数据' }
 }
 
-// 4×7 六边形棋盘。站位数据未接入：按"核心与高费卡靠后、其余靠前"自动排布，
-// 并在棋盘上方明确标注这是自动排布，避免被当成真实站位。
+// 4×7 六边形棋盘。
+// 站位来源由后端 board.position_source 声明：
+//   derived / qq → 按 plan 的 row/col 精确落位（奇数行向右错位半格）
+//   unavailable → 旧数据：前端按"核心靠后、前排靠前"自动排布，并明确标注
 const HEX_SLOTS = [
     [3, 3], [3, 2], [3, 4], [2, 3], [2, 2], [2, 4], [3, 1], [3, 5], [2, 1], [2, 5],
     [1, 3], [1, 2], [1, 4], [0, 3], [0, 2], [0, 4], [1, 1], [1, 5], [0, 1], [0, 5],
     [3, 0], [3, 6], [2, 0], [2, 6], [1, 0], [1, 6], [0, 0], [0, 6],
 ]
+let antiAssassinOn = false
 
-function buildHexboard(units, stage) {
-    const box = el('div', 'hexboard')
-    const top = el('div', 'hb-top')
-    const enemy = el('span', 'hb-enemy', '敌方半场交锋线（第 1 排）')
-    top.appendChild(enemy)
-    top.appendChild(el('span', '', '站位数据未接入 · 自动排布'))
-    box.appendChild(top)
+// 当前阶段每个弈子的落位。返回 [{ unit, row, col, shifted }]
+function layoutUnits(units, stage) {
+    const rows = Array.from({ length: 4 }, () => Array(7).fill(null))
+    const placed = []
+    const place = (u, row, col, shifted) => {
+        if (!u || row < 0 || row > 3 || col < 0 || col > 6 || rows[row][col]) return false
+        rows[row][col] = { unit: u, row, col, shifted: !!shifted }
+        placed.push(rows[row][col])
+        return true
+    }
 
-    // 排布：有出装方案的核心位优先放后排，其次高费卡
+    const hasPositions = !!(currentCanvas && currentCanvas.board
+        && currentCanvas.board.position_source !== 'unavailable'
+        && units.every((u) => u.position && typeof u.position.row === 'number'))
+
+    if (hasPositions) {
+        const shifts = (antiAssassinOn && Array.isArray(stage.anti_assassin_shift)) ? stage.anti_assassin_shift : []
+        const shiftedNames = new Set(shifts.map((s) => s && s.unit).filter(Boolean))
+        // 先放被挪动的弈子（目标格优先），再放其余
+        shifts.forEach((sh) => {
+            if (sh && sh.position) place(units.find((u) => u.name === sh.unit), sh.position.row, sh.position.col, true)
+        })
+        units.forEach((u) => { if (!shiftedNames.has(u.name)) place(u, u.position.row, u.position.col) })
+        return placed
+    }
+
+    // 自动排布：有出装方案的核心位优先放后排，其次高费卡
     const ranked = units.slice().sort((a, b) => {
-        const ra = a.role === '核心' ? 1 : 0, rb = b.role === '核心' ? 1 : 0
+        const ra = a.role === '核心' || a.role === '主 C' ? 1 : 0, rb = b.role === '核心' || b.role === '主 C' ? 1 : 0
         if (ra !== rb) return rb - ra
         return (b.cost || 0) - (a.cost || 0)
     })
+    ranked.forEach((u, i) => { const slot = HEX_SLOTS[i]; if (slot) place(u, slot[0], slot[1]) })
+    return placed
+}
+
+function buildHexboard(units, stage) {
+    const hasPositions = !!(currentCanvas && currentCanvas.board && currentCanvas.board.position_source !== 'unavailable')
+    const canShift = Array.isArray(stage.anti_assassin_shift) && stage.anti_assassin_shift.length > 0
+    const box = el('div', 'hexboard')
+    const top = el('div', 'hb-top')
+    top.appendChild(el('span', 'hb-enemy', '敌方半场交锋线（第 1 排）'))
+
+    const switchBtn = el('button', 'hb-switch', '防刺客站位')
+    switchBtn.type = 'button'
+    switchBtn.disabled = !canShift
+    switchBtn.setAttribute('aria-pressed', String(antiAssassinOn && canShift))
+    switchBtn.title = canShift
+        ? '切换到防刺客站位：一名前排收到后排，紧贴主 C'
+        : (hasPositions ? '这套阵容暂无防刺客变阵数据' : '站位数据未接入，无法切换')
+    switchBtn.addEventListener('click', () => { antiAssassinOn = !antiAssassinOn; renderCanvasBody() })
+    top.appendChild(switchBtn)
+    box.appendChild(top)
+
+    const sourceNote = hasPositions
+        ? (currentCanvas.board.position_source === 'qq' ? '站位来自国服阵容数据' : '站位为规则推导，对局中按对手微调')
+        : '站位数据未接入 · 自动排布'
+    const note = el('div', 'hb-source', sourceNote)
+    note.appendChild(document.createTextNode('　'))
+    note.appendChild(document.createTextNode('点击弈子查看站位解析'))
+    box.appendChild(note)
+
     const grid = el('div', 'hb-grid')
-    const rows = Array.from({ length: 4 }, () => Array(7).fill(null))
-    ranked.forEach((u, i) => {
-        const slot = HEX_SLOTS[i]
-        if (slot) rows[slot[0]][slot[1]] = u
-    })
+    const cells = Array.from({ length: 4 }, () => Array(7).fill(null))
+    layoutUnits(units, stage).forEach((p) => { cells[p.row][p.col] = p })
     for (let r = 0; r < 4; r++) {
         const rowEl = el('div', 'hb-row')
         for (let cIdx = 0; cIdx < 7; cIdx++) {
-            const u = rows[r][cIdx]
-            const hex = el('div', 'hex' + (u ? ' unit' : ''))
-            if (!u) {
+            const p = cells[r][cIdx]
+            const hex = el('div', 'hex' + (p ? ' unit' : ''))
+            if (!p) {
                 hex.textContent = `${r + 1}-${cIdx + 1}`
             } else {
+                const u = p.unit
                 if (u.cost) hex.dataset.cost = String(u.cost)
                 if (u.name === selectedUnitName) hex.classList.add('selected')
-                hex.title = u.name
+                if (p.shifted) hex.classList.add('shifted')
+                hex.title = p.shifted ? `${u.name}（防刺客换位）` : u.name
                 const inner = el('div', 'hex-inner')
-                if (u.star_priority) inner.appendChild(el('span', 'hi-star', '★'.repeat(1)))
+                const stars = u.star === 3 ? 3 : 2
+                inner.appendChild(el('span', 'hi-star' + (stars === 2 ? ' two' : ''), '★'.repeat(stars)))
                 inner.appendChild(el('span', 'hi-name', u.name))
                 if (u.cost) {
                     const dot = el('span', 'hi-dot')
@@ -1511,7 +1605,7 @@ function buildHexboard(units, stage) {
     }
     box.appendChild(grid)
 
-    // 选中弈子的说明栏（当前只能说明角色；站位意图数据未接入）
+    // 选中弈子的说明栏
     const foot = el('div', 'hb-foot')
     foot.id = 'hb-foot'
     box.appendChild(foot)
@@ -1530,7 +1624,25 @@ function paintHexFoot() {
     const who = el('span', 'hb-who', u.name)
     foot.appendChild(who)
     if (u.role) foot.appendChild(el('span', 'hb-role', ' · ' + u.role))
-    foot.appendChild(el('span', '', u.note || '站位意图数据未接入。'))
+    if (u.star === 3) foot.appendChild(el('span', '', ' · 追三'))
+    // 站位解析：说明这个弈子为什么站在这一格（规则推导的说明，不是统计事实）
+    const pos = u.position
+    const hasPositions = !!(currentCanvas && currentCanvas.board && currentCanvas.board.position_source !== 'unavailable')
+    let why = ''
+    const shift = stage && Array.isArray(stage.anti_assassin_shift)
+        ? stage.anti_assassin_shift.find((s) => s && s.unit === u.name) : null
+    if (hasPositions && pos) {
+        if (antiAssassinOn && shift) {
+            why = shift.note || '防刺客换位：收到后排保护主 C'
+        } else if (pos.row === 3) {
+            why = '站最后一排，避开刺客的第一波切入'
+        } else if (pos.row === 0) {
+            why = '顶在最前排，先手吸收伤害'
+        } else {
+            why = '居中站位，兼顾保护与输出'
+        }
+    }
+    foot.appendChild(el('span', '', why || '站位数据未接入，以上为自动排布。'))
 }
 
 function selectUnit(name) {

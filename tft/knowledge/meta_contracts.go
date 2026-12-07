@@ -33,6 +33,7 @@ func toContractMetaComp(in *models.MetaComp) *contracts.MetaComp {
 		Levelling:    in.Levelling,
 		Difficulty:   in.Difficulty,
 		Plan:         compPlanFromMetaComp(in),
+		Tags:         cloneStrings(in.Tags),
 		Description:  in.Description,
 		Limit:        cloneAnyMap(in.Limit),
 	}
@@ -111,12 +112,14 @@ func toContractCompPlan(plan *models.CompPlan, fallback *models.MetaComp) *contr
 		return nil
 	}
 	out := &contracts.CompPlan{
-		ClusterID: plan.ClusterID,
-		Name:      plan.Name,
-		Tier:      plan.Tier,
-		Final:     toContractBoardSnapshot(plan.Final),
-		Early:     toContractBoardSnapshotPtr(plan.Early),
-		Middle:    toContractBoardSnapshotPtr(plan.Middle),
+		ClusterID:         plan.ClusterID,
+		Name:              plan.Name,
+		Tier:              plan.Tier,
+		Final:             toContractBoardSnapshot(plan.Final),
+		Early:             toContractBoardSnapshotPtr(plan.Early),
+		Middle:            toContractBoardSnapshotPtr(plan.Middle),
+		Source:            plan.Source,
+		AntiAssassinBoard: toContractBoardShifts(plan.AntiAssassinBoard),
 	}
 	if fallback != nil {
 		if out.ClusterID == "" {
@@ -146,9 +149,27 @@ func toContractBoardSnapshotPtr(snapshot *models.BoardSnapshot) *contracts.Board
 func toContractBoardSnapshot(snapshot models.BoardSnapshot) contracts.BoardSnapshot {
 	return contracts.BoardSnapshot{
 		Level:  snapshot.Level,
+		Key:    snapshot.Key,
+		Label:  snapshot.Label,
+		Source: snapshot.Source,
+		Tip:    snapshot.Tip,
 		Units:  toContractBoardUnits(snapshot.Units),
 		Traits: toContractTraitMarkers(snapshot.Traits),
 	}
+}
+
+func toContractBoardShifts(in []models.BoardShift) []contracts.BoardShift {
+	if len(in) == 0 {
+		return nil
+	}
+	out := make([]contracts.BoardShift, 0, len(in))
+	for _, shift := range in {
+		out = append(out, contracts.BoardShift{
+			Unit: shift.Unit, Row: shift.Row, Col: shift.Col,
+			FromRow: shift.FromRow, FromCol: shift.FromCol, Note: shift.Note,
+		})
+	}
+	return out
 }
 
 func toContractBoardUnits(in []models.BoardUnit) []contracts.BoardUnit {
@@ -158,10 +179,16 @@ func toContractBoardUnits(in []models.BoardUnit) []contracts.BoardUnit {
 	out := make([]contracts.BoardUnit, 0, len(in))
 	for _, unit := range in {
 		out = append(out, contracts.BoardUnit{
-			Name:     unit.Name,
-			Items:    cloneStrings(unit.Items),
-			IsCore:   unit.IsCore,
-			Priority: unit.Priority,
+			Name:       unit.Name,
+			Items:      cloneStrings(unit.Items),
+			IsCore:     unit.IsCore,
+			Priority:   unit.Priority,
+			Row:        unit.Row,
+			Col:        unit.Col,
+			Star:       unit.Star,
+			Cost:       unit.Cost,
+			ChampionID: unit.ChampionID,
+			Role:       unit.Role,
 		})
 	}
 	return out

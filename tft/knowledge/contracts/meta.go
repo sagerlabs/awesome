@@ -21,6 +21,7 @@ type MetaComp struct {
 	Levelling    string                 `json:"levelling" yaml:"levelling"`
 	Difficulty   float64                `json:"difficulty" yaml:"difficulty"`
 	Plan         *CompPlan              `json:"plan,omitempty" yaml:"plan,omitempty"`
+	Tags         []string               `json:"tags,omitempty" yaml:"tags,omitempty"`
 	Description  string                 `json:"description,omitempty" yaml:"description,omitempty"`
 	Limit        map[string]interface{} `json:"limit,omitempty" yaml:"limit,omitempty"`
 }
@@ -51,17 +52,25 @@ type KnowledgeMetadata struct {
 
 // CompPlan describes a comp as stage-based board snapshots.
 type CompPlan struct {
-	ClusterID string         `json:"cluster_id,omitempty" yaml:"cluster_id,omitempty"`
-	Name      string         `json:"name,omitempty" yaml:"name,omitempty"`
-	Tier      string         `json:"tier,omitempty" yaml:"tier,omitempty"`
-	Final     BoardSnapshot  `json:"final" yaml:"final"`
-	Early     *BoardSnapshot `json:"early,omitempty" yaml:"early,omitempty"`
-	Middle    *BoardSnapshot `json:"middle,omitempty" yaml:"middle,omitempty"`
+	ClusterID string `json:"cluster_id,omitempty" yaml:"cluster_id,omitempty"`
+	Name      string `json:"name,omitempty" yaml:"name,omitempty"`
+	Tier      string `json:"tier,omitempty" yaml:"tier,omitempty"`
+	// Source 站位来源：derived（规则推导）| qq（国服数据源）。
+	Source string `json:"source,omitempty" yaml:"source,omitempty"`
+	// AntiAssassinBoard 防刺客变阵：相对最终成型的换位列表。
+	AntiAssassinBoard []BoardShift   `json:"anti_assassin_board,omitempty" yaml:"anti_assassin_board,omitempty"`
+	Final             BoardSnapshot  `json:"final" yaml:"final"`
+	Early             *BoardSnapshot `json:"early,omitempty" yaml:"early,omitempty"`
+	Middle            *BoardSnapshot `json:"middle,omitempty" yaml:"middle,omitempty"`
 }
 
 // BoardSnapshot represents a board state at a stage.
 type BoardSnapshot struct {
 	Level  string        `json:"level,omitempty" yaml:"level,omitempty"`
+	Key    string        `json:"key,omitempty" yaml:"key,omitempty"`
+	Label  string        `json:"label,omitempty" yaml:"label,omitempty"`
+	Source string        `json:"source,omitempty" yaml:"source,omitempty"`
+	Tip    string        `json:"tip,omitempty" yaml:"tip,omitempty"`
 	Units  []BoardUnit   `json:"units" yaml:"units"`
 	Traits []TraitMarker `json:"traits,omitempty" yaml:"traits,omitempty"`
 }
@@ -71,6 +80,23 @@ type BoardUnit struct {
 	Items    []string `json:"items,omitempty" yaml:"items,omitempty"`
 	IsCore   bool     `json:"is_core,omitempty" yaml:"is_core,omitempty"`
 	Priority int      `json:"priority,omitempty" yaml:"priority,omitempty"`
+	Row      int      `json:"row,omitempty" yaml:"row,omitempty"`
+	Col      int      `json:"col,omitempty" yaml:"col,omitempty"`
+	Star     int      `json:"star,omitempty" yaml:"star,omitempty"`
+	Cost     int      `json:"cost,omitempty" yaml:"cost,omitempty"`
+	// ChampionID 本地字典里的 Canonical / 资源 ID。
+	ChampionID string `json:"champion_id,omitempty" yaml:"champion_id,omitempty"`
+	Role       string `json:"role,omitempty" yaml:"role,omitempty"`
+}
+
+// BoardShift 防刺客变阵中被挪动的弈子。
+type BoardShift struct {
+	Unit    string `json:"unit" yaml:"unit"`
+	Row     int    `json:"row" yaml:"row"`
+	Col     int    `json:"col" yaml:"col"`
+	FromRow int    `json:"from_row,omitempty" yaml:"from_row,omitempty"`
+	FromCol int    `json:"from_col,omitempty" yaml:"from_col,omitempty"`
+	Note    string `json:"note,omitempty" yaml:"note,omitempty"`
 }
 
 type TraitMarker struct {

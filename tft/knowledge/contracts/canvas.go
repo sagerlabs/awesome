@@ -33,9 +33,11 @@ type BoardPos struct {
 
 // BoardSpec 描述画布棋盘规格与站位数据可用性。
 type BoardSpec struct {
-	Rows           int    `json:"rows"`
-	Cols           int    `json:"cols"`
-	PositionSource string `json:"position_source"` // unavailable | manual | data
+	Rows int `json:"rows"`
+	Cols int `json:"cols"`
+	// PositionSource 站位来源：unavailable=无站位（前端自动排布）；
+	// derived=数据管道按定位规则推导；qq=国服数据源。
+	PositionSource string `json:"position_source"`
 }
 
 // PositionShift 防刺客等场景下的换位方案。预留：知识库暂无站位数据。
@@ -60,9 +62,13 @@ type CanvasUnit struct {
 	// StarPriority 追三优先级排名（1 = 最优先追三），来自 MetaComp.Stars 的顺序。
 	StarPriority int          `json:"star_priority,omitempty"`
 	Role         string       `json:"role,omitempty"`     // 有出装方案的核心位标 "核心"
-	Position     *BoardPos    `json:"position,omitempty"` // 预留：站位（数据源暂缺）
-	Note         string       `json:"note,omitempty"`     // 预留：站位意图说明
+	Position     *BoardPos    `json:"position,omitempty"` // 站位；来源见 CompCanvas.Board.PositionSource
+	Note         string       `json:"note,omitempty"`     // 站位意图说明
 	Items        []CanvasItem `json:"items,omitempty"`
+	// Star 目标星级（2 = 二星成型，3 = 追三）。
+	Star int `json:"star,omitempty"`
+	// ChampionID 本地字典里的 Canonical / 资源 ID。
+	ChampionID string `json:"champion_id,omitempty"`
 }
 
 // CompStage 某个阶段的阵容快照。
@@ -105,16 +111,18 @@ type CompCanvas struct {
 	// LevelDisplay Level 的中文展示（"速 8 成型" 等），由后端统一映射。
 	LevelDisplay string `json:"level_display,omitempty"`
 	// Difficulty 难度系数原值（相对值，非绝对难度等级）。
-	Difficulty    float64            `json:"difficulty,omitempty"`
-	DifficultyAvg float64            `json:"difficulty_avg,omitempty"` // 版本内均值，供对比
-	TFTSet        string             `json:"tft_set,omitempty"`
-	Stats         CompStats          `json:"stats"`
-	Stages        []*CompStage       `json:"stages"`
-	Pivot         *PivotRef          `json:"pivot,omitempty"`
-	CompCode      string             `json:"comp_code,omitempty"` // 预留：游戏内阵容码
-	Board         BoardSpec          `json:"board"`
-	DataNotes     []string           `json:"data_notes,omitempty"` // 未接入能力的机器可读声明
-	Metadata      *KnowledgeMetadata `json:"metadata,omitempty"`
+	Difficulty    float64      `json:"difficulty,omitempty"`
+	DifficultyAvg float64      `json:"difficulty_avg,omitempty"` // 版本内均值，供对比
+	TFTSet        string       `json:"tft_set,omitempty"`
+	Stats         CompStats    `json:"stats"`
+	Stages        []*CompStage `json:"stages"`
+	Pivot         *PivotRef    `json:"pivot,omitempty"`
+	CompCode      string       `json:"comp_code,omitempty"` // 预留：游戏内阵容码
+	Board         BoardSpec    `json:"board"`
+	// Tags 阵容属性标签（ap_heavy / reroll / fast8 ...）。
+	Tags      []string           `json:"tags,omitempty"`
+	DataNotes []string           `json:"data_notes,omitempty"` // 未接入能力的机器可读声明
+	Metadata  *KnowledgeMetadata `json:"metadata,omitempty"`
 }
 
 // DataNotes 取值：前端据此决定隐藏/禁用哪些原型功能，而不是渲染假数据。
@@ -138,6 +146,7 @@ type CompBoardEntry struct {
 	Stats        CompStats `json:"stats"`
 	Traits       []string  `json:"traits,omitempty"`
 	Carries      []string  `json:"carries,omitempty"` // 有出装方案的核心弈子
+	Tags         []string  `json:"tags,omitempty"`    // 阵容属性标签
 }
 
 // CompBoard 版本梯队（按梯队、平均排名排序）。

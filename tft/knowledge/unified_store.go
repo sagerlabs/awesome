@@ -3,6 +3,7 @@ package knowledge
 import (
 	"encoding/json"
 	"fmt"
+	"sort"
 	"strings"
 	"sync"
 
@@ -179,7 +180,41 @@ func (s *UnifiedStore) internalEnrichWithMetaData(result *contracts.QueryNLUResp
 	}
 
 	s.enrichVerticalAndTraitQueries(result, ctx)
+	s.applyTagRanking(result, ctx.Tags)
 	result.PatchNotes = s.buildPatchNoteInsights(ctx)
+}
+
+// applyTagRanking 快捷标签直通：按标签权重给已命中的阵容排序；原本没有任何
+// 命中时，用标签在全量阵容里召回。排序是稳定的，同分保持原有顺序
+// （原有顺序已按梯队 / 平均排名排好）。
+func (s *UnifiedStore) applyTagRanking(result *contracts.QueryNLUResponse, requestTags []string) {
+	tags := contracts.NormalizeTags(requestTags)
+	if len(tags) == 0 || s.knowledgeStore == nil {
+		return
+	}
+
+	scoreOf := func(comp contracts.CompSummary) int {
+		if meta, ok := s.knowledgeStore.GetMetaCompByID(comp.ClusterID); ok && meta != nil {
+			return contracts.TagScore(meta.Tags, tags)
+		}
+		return contracts.TagScore(comp.Tags, tags)
+	}
+
+	if len(result.MatchedComps) == 0 {
+		recalled := make([]contracts.CompSummary, 0, 3)
+		for _, meta := range s.knowledgeStore.GetAllMetaComps() {
+			if meta == nil || contracts.TagScore(meta.Tags, tags) <= 0 {
+				continue
+			}
+			recalled = append(recalled, enrichCompSummaryWithMeta(
+				contracts.CompSummary{ClusterID: meta.ClusterID}, meta))
+		}
+		result.MatchedComps = limitCompSummaries(recalled, 3)
+	}
+
+	sort.SliceStable(result.MatchedComps, func(i, j int) bool {
+		return scoreOf(result.MatchedComps[i]) > scoreOf(result.MatchedComps[j])
+	})
 }
 
 func enrichCompSummaryWithMeta(summary contracts.CompSummary, metaComp *models.MetaComp) contracts.CompSummary {

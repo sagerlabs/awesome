@@ -22,6 +22,8 @@ import (
 type stubAgent struct {
 	analyzeFn    func(ctx context.Context, in string) (*agent.GraphOutput, error)
 	nluAnalyzeFn func(ctx context.Context, in string) (*agent.NluEnrichedContext, error)
+	// nluAnalyzeStreamFn 存在时替代默认的一次性流（用于触发知识检索透出）
+	nluAnalyzeStreamFn func(ctx context.Context, in string) (*schema.StreamReader[*agent.GraphOutput], error)
 
 	// lastSessionID records the session seen by the most recent call, so tests
 	// can assert the handler threaded it through context.
@@ -51,6 +53,9 @@ func (s *stubAgent) NluAnalyze(ctx context.Context, in string) (*agent.NluEnrich
 
 func (s *stubAgent) NluAnalyzeStream(ctx context.Context, in string) (*schema.StreamReader[*agent.GraphOutput], error) {
 	s.lastSessionID = session.IDFromContext(ctx)
+	if s.nluAnalyzeStreamFn != nil {
+		return s.nluAnalyzeStreamFn(ctx, in)
+	}
 	return schema.StreamReaderFromArray([]*agent.GraphOutput{{LLMAdvice: "chunk"}}), nil
 }
 

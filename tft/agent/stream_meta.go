@@ -20,9 +20,74 @@ import (
 // ════════════════════════════════════════════════════════════════════════════
 
 // EnrichedSink 接收一次请求的知识检索结果。零值可用。
+//
+// 除了流结束时取结果，它还提供一个 Ready 信号：data_lookup 一算完就触发，
+// handler 据此在 LLM 还没开始输出之前先把头号阵容作为 comp_card 事件推出去，
+// 前端的右侧棋盘因此不用等整段回答结束。
 type EnrichedSink struct {
-	mu       sync.Mutex
-	enriched *NluEnrichedContext
+	mu        sync.Mutex
+	enriched  *NluEnrichedContext
+	ready     chan struct{}
+	readyOnce sync.Once
+}
+
+// Ready 在知识检索完成时被关闭（只触发一次）。流结束时若从未检索到，由 Close 兜底关闭。
+func (s *EnrichedSink) Ready() <-chan struct{} {
+	if s == nil {
+		closed := make(chan struct{})
+		close(closed)
+		return closed
+	}
+	s.mu.Lock()
+	if s.ready == nil {
+		s.ready = make(chan struct{})
+	}
+	ch := s.ready
+	s.mu.Unlock()
+	return ch
+}
+
+// Close 在流结束时调用：保证等待 Ready 的 goroutine 一定能退出。
+func (s *EnrichedSink) Close() {
+	if s == nil {
+		return
+	}
+	s.mu.Lock()
+	if s.ready == nil {
+		s.ready = make(chan struct{})
+	}
+	s.mu.Unlock()
+	s.readyOnce.Do(func() { close(s.ready) })
+}
+
+func (s *EnrichedSink) signalReady() {
+	s.mu.Lock()
+	if s.ready == nil {
+		s.ready = make(chan struct{})
+	}
+	s.mu.Unlock()
+	s.readyOnce.Do(func() { close(s.ready) })
+}
+
+// ── 请求标签直通 ────────────────────────────────────────────────────────────
+
+type requestTagsKey struct{}
+
+type requestTags struct {
+	tags   []string
+	locale string
+}
+
+// WithRequestTags 把前端快捷标签与语言地区挂到 context 上，供 data_lookup 节点读取。
+func WithRequestTags(ctx context.Context, tags []string, locale string) context.Context {
+	return context.WithValue(ctx, requestTagsKey{}, requestTags{tags: tags, locale: locale})
+}
+
+func requestTagsFrom(ctx context.Context) requestTags {
+	if v, ok := ctx.Value(requestTagsKey{}).(requestTags); ok {
+		return v
+	}
+	return requestTags{}
 }
 
 type enrichedSinkKey struct{}
@@ -63,6 +128,19 @@ func captureEnriched(ctx context.Context, result *NluEnrichedContext) {
 	sink.mu.Lock()
 	sink.enriched = result
 	sink.mu.Unlock()
+	sink.signalReady()
+}
+
+// Capture 写入检索结果并触发 Ready 信号（captureEnriched 的导出版本，
+// 供不经过 graph 的调用方与测试使用）。
+func (s *EnrichedSink) Capture(result *NluEnrichedContext) {
+	if s == nil || result == nil {
+		return
+	}
+	s.mu.Lock()
+	s.enriched = result
+	s.mu.Unlock()
+	s.signalReady()
 }
 
 // ── 追问建议 ────────────────────────────────────────────────────────────────

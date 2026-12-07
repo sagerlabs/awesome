@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#04070d">
+    <meta name="theme-color" content="#12131a">
     <title>TFT Copilot · 云顶之弈 AI 教练</title>
     <!-- marked.js：本地 vendor（随二进制 embed，始终可用）。
          strict CSP（script-src 'self'，style-src 'self' 无 unsafe-inline）：
          页面内无内联脚本、无 on*= 事件属性、无 style= 属性；动态样式一律走 class 或 CSSOM。 -->
-    <script src="assets/vendor/marked.min.js?v=20261207c"></script>
+    <script src="assets/vendor/marked.min.js?v=20261207d"></script>
     <!-- vendor 加载失败时补位 window.marked，保证 renderMd 不退化 -->
-    <script src="assets/vendor/marked_fallback.js?v=20261207c"></script>
+    <script src="assets/vendor/marked_fallback.js?v=20261207d"></script>
     <!-- FIX-04：HTML 白名单清洗器，所有 Markdown 渲染输出的统一防线 -->
-    <script src="assets/sanitizer.js?v=20261207c"></script>
+    <script src="assets/sanitizer.js?v=20261207d"></script>
     <!-- 字体：优先 Google Fonts，离线时自动降级为系统中文字体（CSP 已放行） -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
           rel="stylesheet">
-    <link rel="stylesheet" href="assets/app.css?v=20261207c">
+    <link rel="stylesheet" href="assets/app.css?v=20261207d">
 </head>
 <!-- data-layout: web（默认全页） | compact（桌面小窗/Wails） | pet（桌宠预留）
      data-view:   assistant | meta | history | odds（当前模块页）
@@ -193,6 +193,6 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="assets/app.js?v=20261207c"></script>
+<script src="assets/app.js?v=20261207d"></script>
 </body>
 </html>

@@ -218,5 +218,140 @@
     }
   ],
   "levelling": "Fast 9",
-  "difficulty": 0.12
+  "difficulty": 0.12,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "426030",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "远古巨龙",
+          "champion_id": "DA_18_ElderDragon",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "无尽之刃",
+            "最后的轻语",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "艾翁",
+          "champion_id": "DA_18_Ivern",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_18_Kennen",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "珠光护手"
+          ]
+        },
+        {
+          "name": "茂凯",
+          "champion_id": "DA_18_Maokai",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu18",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven18",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "巨人杀手",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "苍蓝雕纹魔像",
+          "champion_id": "DA_Sentinel18",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric18",
+          "cost": 5,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "阿木木",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "阿木木 收到后排，紧贴 茂凯 挡切入的刺客"
+      }
+    ]
+  },
+  "position_source": "derived"
 }

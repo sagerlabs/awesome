@@ -197,5 +197,191 @@
     }
   ],
   "levelling": "Fast 9",
-  "difficulty": -0.023
+  "difficulty": -0.023,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "426046",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "艾希",
+          "champion_id": "DA_18_Ashe",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "最后的轻语",
+            "红霸符",
+            "朔极之矛"
+          ]
+        },
+        {
+          "name": "远古巨龙",
+          "champion_id": "DA_18_ElderDragon",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_18_GnarSmall",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "暴风大剑"
+          ]
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_18_Kennen",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "瑟提",
+          "champion_id": "DA_18_Sett",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_18_Yorick",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu18",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "绯红树怪",
+          "champion_id": "DA_Cinderling18",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "瑟提",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "瑟提 收到后排，紧贴 艾希 挡切入的刺客"
+      }
+    ],
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "8",
+      "source": "derived",
+      "units": [
+        {
+          "name": "瑟提",
+          "champion_id": "DA_18_Sett",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "圣盾使的誓约",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "约里克",
+          "champion_id": "DA_18_Yorick",
+          "cost": 1,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu18",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "绯红树怪",
+          "champion_id": "DA_Cinderling18",
+          "cost": 1,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
 }

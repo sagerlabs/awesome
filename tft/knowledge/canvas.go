@@ -242,7 +242,22 @@ func BuildCompCanvas(s *Store, clusterID string) (*contracts.CompCanvas, bool) {
 		contracts.NoteEconTipUnavailable,
 	}
 
+	// 站位来源：数据管道写好的 plan（规则推导或国服数据源）优先；没有 plan 的
+	// 旧数据保持 unavailable，由前端自动排布。
+	if posSource := strings.TrimSpace(mc.PositionSource); posSource == "qq" || posSource == "derived" {
+		canvas.Board.PositionSource = posSource
+		canvas.DataNotes = removeNote(canvas.DataNotes, contracts.NotePositionUnavailable)
+	}
+	canvas.Tags = append([]string(nil), mc.Tags...)
+
 	// 阶段顺序固定：前期 → 中期 → 大成（与原型 tabs 一致）
+	plan := mc.Plan
+	if plan != nil && len(plan.Final.Units) > 0 {
+		canvas.Stages = stagesFromPlan(plan, units, traits, canvas.LevelDisplay)
+		canvas.DataNotes = removeNote(canvas.DataNotes, contracts.NoteEconTipUnavailable)
+		return canvas, true
+	}
+
 	if early, notes := derivedStage(contracts.StageEarly, "前期过渡", units, 2, 3, contracts.NoteStageEarlyDerived); early != nil {
 		canvas.Stages = append(canvas.Stages, early)
 		canvas.DataNotes = append(canvas.DataNotes, notes...)
@@ -260,6 +275,148 @@ func BuildCompCanvas(s *Store, clusterID string) (*contracts.CompCanvas, bool) {
 		Units:  units,
 	})
 	return canvas, true
+}
+
+// stagesFromPlan 用数据管道写好的三阶段棋盘组装画布阶段。
+// 弈子的出装统计（优先级分、携带率）仍来自 canvasUnits，站位 / 星级 / 定位
+// 来自 plan。前期与中期是按费用挑出的推导阵容，Source 标 derived；只有国服
+// 数据源的站位（plan.Source == "qq"）才算数据。
+func stagesFromPlan(plan *models.CompPlan, units []contracts.CanvasUnit, traits []contracts.TraitMarker, finalLevelDisplay string) []*contracts.CompStage {
+	stageSource := contracts.SourceDerived
+	if strings.TrimSpace(plan.Source) == "qq" {
+		stageSource = contracts.SourceData
+	}
+	order := []struct {
+		key    string
+		label  string
+		snap   *models.BoardSnapshot
+		note   string
+		traits []contracts.TraitMarker
+	}{
+		{contracts.StageEarly, "前期过渡", plan.Early, contracts.NoteStageEarlyDerived, nil},
+		{contracts.StageMid, "中期锁血", plan.Middle, contracts.NoteStageMidDerived, nil},
+		{contracts.StageLate, "最终成型", &plan.Final, "", traits},
+	}
+	// plan 里可能带了自定义阶段名与阶段 key
+	if lbl := strings.TrimSpace(plan.Final.Label); lbl != "" {
+		order[2].label = lbl
+	}
+
+	stages := make([]*contracts.CompStage, 0, len(order))
+	for _, item := range order {
+		if item.snap == nil || len(item.snap.Units) == 0 {
+			continue
+		}
+		source := stageSource
+		if item.key == contracts.StageLate {
+			source = contracts.SourceData // 成型名单本身始终是统计事实
+		}
+		stages = append(stages, &contracts.CompStage{
+			Key:     item.key,
+			Label:   stageLabel(item.snap, item.label),
+			Level:   stageLevel(item.snap, item.key, finalLevelDisplay),
+			Source:  source,
+			EconTip: strings.TrimSpace(item.snap.Tip),
+			Traits:  item.traits,
+			Units:   placeUnits(item.snap.Units, units),
+		})
+	}
+	if last := stages[len(stages)-1]; last != nil && len(plan.AntiAssassinBoard) > 0 {
+		last.AntiAssassinShift = shiftsFromPlan(plan.AntiAssassinBoard)
+	}
+	return stages
+}
+
+func stageLabel(snap *models.BoardSnapshot, fallback string) string {
+	if lbl := strings.TrimSpace(snap.Label); lbl != "" {
+		return lbl
+	}
+	return fallback
+}
+
+// stageLevel 阶段目标人口：成型阶段用 MetaTFT 的节奏展示，其余阶段用 plan 里的人数。
+func stageLevel(snap *models.BoardSnapshot, key, finalLevelDisplay string) string {
+	if key == contracts.StageLate {
+		return finalLevelDisplay
+	}
+	if n := strings.TrimSpace(snap.Level); n != "" {
+		return n + " 人口"
+	}
+	return ""
+}
+
+// placeUnits 把 plan 里的站位、星级、定位合并到带出装统计的弈子上。
+// plan 里有而统计名单里没有的弈子也会补上（出装信息为空）。
+func placeUnits(board []models.BoardUnit, units []contracts.CanvasUnit) []contracts.CanvasUnit {
+	byName := make(map[string]contracts.CanvasUnit, len(units))
+	for _, u := range units {
+		byName[u.Name] = u
+	}
+	out := make([]contracts.CanvasUnit, 0, len(board))
+	seen := make(map[string]bool, len(board))
+	for _, b := range board {
+		name := strings.TrimSpace(b.Name)
+		if name == "" || seen[name] {
+			continue
+		}
+		seen[name] = true
+		u, ok := byName[name]
+		if !ok {
+			u = contracts.CanvasUnit{Name: name}
+		}
+		u.Position = &contracts.BoardPos{Row: b.Row, Col: b.Col}
+		u.Star = b.Star
+		if u.Cost == 0 {
+			u.Cost = b.Cost
+		}
+		u.ChampionID = b.ChampionID
+		u.Role = boardRole(b)
+		out = append(out, u)
+	}
+	return out
+}
+
+// boardRole 把 plan 的定位翻成展示用角色。
+func boardRole(b models.BoardUnit) string {
+	switch strings.TrimSpace(b.Role) {
+	case "main_carry":
+		return "主 C"
+	case "carry":
+		return "核心"
+	case "tank":
+		if b.IsCore {
+			return "核心前排"
+		}
+		return "前排"
+	case "support":
+		return "功能位"
+	}
+	if b.IsCore {
+		return "核心"
+	}
+	return ""
+}
+
+func shiftsFromPlan(in []models.BoardShift) []contracts.PositionShift {
+	out := make([]contracts.PositionShift, 0, len(in))
+	for _, s := range in {
+		out = append(out, contracts.PositionShift{
+			Unit:     s.Unit,
+			Position: contracts.BoardPos{Row: s.Row, Col: s.Col},
+			Note:     s.Note,
+		})
+	}
+	return out
+}
+
+func removeNote(notes []string, note string) []string {
+	out := notes[:0]
+	for _, n := range notes {
+		if n != note {
+			out = append(out, n)
+		}
+	}
+	return out
 }
 
 // BuildCompBoard 构建版本梯队：按梯队（S→D）、再按平均排名排序。
@@ -307,6 +464,7 @@ func BuildCompBoard(s *Store) *contracts.CompBoard {
 			},
 			Traits:  traitNames,
 			Carries: carries,
+			Tags:    append([]string(nil), mc.Tags...),
 		})
 	}
 	sort.SliceStable(entries, func(i, j int) bool {

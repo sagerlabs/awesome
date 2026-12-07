@@ -197,5 +197,304 @@
     }
   ],
   "levelling": "lvl 7",
-  "difficulty": -0.07
+  "difficulty": -0.07,
+  "tags": [
+    "hybrid_items",
+    "reroll"
+  ],
+  "plan": {
+    "cluster_id": "426024",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "7",
+      "source": "derived",
+      "units": [
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_18_Aphelios",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "黛安娜",
+          "champion_id": "DA_18_Diana",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_18_Ezreal",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赫卡里姆",
+          "champion_id": "DA_18_Hecarim",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "卡兹克",
+          "champion_id": "DA_18_KhaZix",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "乐芙兰",
+          "champion_id": "DA_18_LeBlanc",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷恩加尔",
+          "champion_id": "DA_18_Rengar",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "鬼索的狂暴之刃",
+            "泰坦的坚决"
+          ]
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "黛安娜",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "黛安娜 收到后排，紧贴 卡兹克 挡切入的刺客"
+      }
+    ],
+    "early": {
+      "key": "early",
+      "label": "前期过渡",
+      "level": "5",
+      "source": "derived",
+      "units": [
+        {
+          "name": "黛安娜",
+          "champion_id": "DA_18_Diana",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "赫卡里姆",
+          "champion_id": "DA_18_Hecarim",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "卡兹克",
+          "champion_id": "DA_18_KhaZix",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "乐芙兰",
+          "champion_id": "DA_18_LeBlanc",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷恩加尔",
+          "champion_id": "DA_18_Rengar",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "鬼索的狂暴之刃",
+            "泰坦的坚决"
+          ]
+        }
+      ],
+      "tip": "用阵容里的低费卡打工过渡，装备先给打工位，成型后转给主 C。"
+    },
+    "middle": {
+      "key": "mid",
+      "label": "中期锁血",
+      "level": "6",
+      "source": "derived",
+      "units": [
+        {
+          "name": "厄斐琉斯",
+          "champion_id": "DA_18_Aphelios",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "黛安娜",
+          "champion_id": "DA_18_Diana",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "日炎斗篷"
+          ]
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_18_Ezreal",
+          "cost": 4,
+          "star": 2,
+          "row": 2,
+          "col": 2,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "赫卡里姆",
+          "champion_id": "DA_18_Hecarim",
+          "cost": 3,
+          "star": 3,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": true,
+          "items": [
+            "薄暮法袍",
+            "石像鬼石板甲",
+            "坚定之心"
+          ]
+        },
+        {
+          "name": "卡兹克",
+          "champion_id": "DA_18_KhaZix",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "灭世者的死亡之帽"
+          ]
+        },
+        {
+          "name": "乐芙兰",
+          "champion_id": "DA_18_LeBlanc",
+          "cost": 2,
+          "star": 2,
+          "row": 2,
+          "col": 4,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "雷恩加尔",
+          "champion_id": "DA_18_Rengar",
+          "cost": 3,
+          "star": 3,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "鬼索的狂暴之刃",
+            "泰坦的坚决"
+          ]
+        }
+      ],
+      "tip": "中期补齐核心羁绊，血量健康就攒经济，血量告急再搜牌。"
+    }
+  },
+  "position_source": "derived"
 }

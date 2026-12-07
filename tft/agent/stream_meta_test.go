@@ -78,3 +78,35 @@ func TestEnrichedSinkCapture(t *testing.T) {
 		t.Error("未挂载的 context 不应取到 sink")
 	}
 }
+
+func TestRequestTagsPassThrough(t *testing.T) {
+	ctx := WithRequestTags(context.Background(), []string{"win_streak"}, "zh_cn")
+	got := requestTagsFrom(ctx)
+	if len(got.tags) != 1 || got.locale != "zh_cn" {
+		t.Errorf("requestTagsFrom = %+v", got)
+	}
+	if got := requestTagsFrom(context.Background()); got.tags != nil || got.locale != "" {
+		t.Errorf("未设置时应为零值，got %+v", got)
+	}
+}
+
+func TestEnrichedSinkReadySignalsOnceAndCloseUnblocks(t *testing.T) {
+	sink := NewEnrichedSink()
+	sink.Capture(&NluEnrichedContext{UserInput: "x"})
+	select {
+	case <-sink.Ready():
+	default:
+		t.Fatal("Capture 后 Ready 应已触发")
+	}
+	if sink.Get() == nil || sink.Get().UserInput != "x" {
+		t.Error("Capture 应写入结果")
+	}
+	// 从未 Capture 的 sink：Close 后 Ready 也要解除阻塞
+	empty := NewEnrichedSink()
+	empty.Close()
+	select {
+	case <-empty.Ready():
+	default:
+		t.Fatal("Close 后 Ready 应解除阻塞")
+	}
+}

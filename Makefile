@@ -135,6 +135,10 @@ data-local: ## 使用本地 metadata JSON 重新生成 knowledge（不访问网�
 	$(PYTHON) $(UPDATE_SCRIPT) --skip-fetch
 	@echo "✅ knowledge 数据生成完成"
 
+.PHONY: data-enrich
+data-enrich: ## 为已有 team_comps 补全分阶段棋盘/站位/防刺客/标签（不联网、不重拉数据）
+	@$(PYTHON) scripts/enrich_comp_stages.py --knowledge-dir $(KNOWLEDGE_DIR)
+
 .PHONY: data-opgg-mvp
 data-opgg-mvp: ## 从 OP.GG MCP 拉取最小 knowledge（默认最多 20 套，可传 LIMIT=20）
 	@echo "📦 从 OP.GG MCP 更新最小 TFT knowledge..."

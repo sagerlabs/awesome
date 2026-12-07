@@ -22,6 +22,11 @@ type QueryNLURequest struct {
 	// 旧公告不再混入当前回答（NLU 抽取端接入由 CORE-02 完成，
 	// 字段缺席时零值走 current 模式，行为向后兼容）。
 	PatchHint string `json:"patch_hint,omitempty"`
+	// Tags 前端快捷标签（局内态势：win_streak / need_frontline / ad_heavy ...）。
+	// 非空时 knowledge 按标签权重给候选阵容排序；空=不做标签加权。
+	Tags []string `json:"tags,omitempty"`
+	// Locale 语言地区，默认 zh_cn。当前只用于透传与留痕，知识库本身是中文。
+	Locale string `json:"locale,omitempty"`
 }
 
 // QueryNLUResponse 是 knowledge 对外返回的标准查询结果。
@@ -90,6 +95,7 @@ type CompSummary struct {
 	BestBuild    BuildInfo          `json:"best_build"`
 	AllBuilds    []BuildInfo        `json:"all_builds,omitempty"`
 	Plan         *CompPlan          `json:"plan,omitempty"`
+	Tags         []string           `json:"tags,omitempty"`
 }
 
 // BuildInfo 是阵容内某个核心英雄的装备方案。

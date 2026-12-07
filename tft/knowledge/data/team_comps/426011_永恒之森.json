@@ -216,5 +216,151 @@
     }
   ],
   "levelling": "Fast 9",
-  "difficulty": 0.017
+  "difficulty": 0.017,
+  "tags": [
+    "hybrid_items",
+    "frontline_strong",
+    "fast9"
+  ],
+  "plan": {
+    "cluster_id": "426011",
+    "source": "derived",
+    "final": {
+      "key": "late",
+      "label": "最终成型",
+      "level": "9",
+      "source": "derived",
+      "units": [
+        {
+          "name": "阿利斯塔",
+          "champion_id": "DA_18_Alistar",
+          "cost": 2,
+          "star": 2,
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "伊泽瑞尔",
+          "champion_id": "DA_18_Ezreal",
+          "cost": 4,
+          "star": 2,
+          "row": 3,
+          "col": 3,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "最后的轻语",
+            "朔极之矛",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "纳尔",
+          "champion_id": "DA_18_GnarSmall",
+          "cost": 5,
+          "star": 2,
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "艾翁",
+          "champion_id": "DA_18_Ivern",
+          "cost": 5,
+          "star": 2,
+          "row": 2,
+          "col": 3,
+          "role": "support",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "凯南",
+          "champion_id": "DA_18_Kennen",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 2,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "夜之锋刃",
+            "正义之手",
+            "强袭者的链枷"
+          ]
+        },
+        {
+          "name": "茂凯",
+          "champion_id": "DA_18_Maokai",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 0,
+          "role": "main_carry",
+          "is_core": true,
+          "items": [
+            "石像鬼石板甲",
+            "振奋盔甲",
+            "狂徒铠甲"
+          ]
+        },
+        {
+          "name": "阿木木",
+          "champion_id": "DA_Amumu18",
+          "cost": 4,
+          "star": 2,
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        },
+        {
+          "name": "德莱文",
+          "champion_id": "DA_Draven18",
+          "cost": 5,
+          "star": 2,
+          "row": 3,
+          "col": 4,
+          "role": "carry",
+          "is_core": true,
+          "items": [
+            "裁决使纹章",
+            "鬼索的狂暴之刃",
+            "海妖之怒"
+          ]
+        },
+        {
+          "name": "塔里克",
+          "champion_id": "DA_Taric18",
+          "cost": 5,
+          "star": 2,
+          "row": 0,
+          "col": 1,
+          "role": "tank",
+          "is_core": false,
+          "items": []
+        }
+      ],
+      "tip": "大成站位与变阵要点：站位为规则推导，对局中按对手刺客数量微调。"
+    },
+    "anti_assassin_board": [
+      {
+        "unit": "阿利斯塔",
+        "row": 3,
+        "col": 1,
+        "from": {
+          "row": 0,
+          "col": 3
+        },
+        "note": "阿利斯塔 收到后排，紧贴 茂凯 挡切入的刺客"
+      }
+    ]
+  },
+  "position_source": "derived"
 }

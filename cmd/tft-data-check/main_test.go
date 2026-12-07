@@ -37,7 +37,7 @@ func buildValidDataset(t *testing.T) (metadataDir, knowledgeDir string) {
 			"DA_18_Elise": "伊莉丝",
 		},
 		"cn_to_id": map[string]string{
-			"阿狸":   "DA_18_Ahri",
+			"阿狸":  "DA_18_Ahri",
 			"伊莉丝": "DA_18_Elise",
 		},
 		"unit_profiles": map[string]interface{}{
@@ -47,16 +47,16 @@ func buildValidDataset(t *testing.T) (metadataDir, knowledgeDir string) {
 	write(filepath.Join(knowledgeDir, "team_comps", "900001_测试.json"), map[string]interface{}{
 		"cluster_id": "900001",
 		"tft_set":    "TFTSet18",
-		"units":       []string{"阿狸", "伊莉丝"},
-		"count":       500,
-		"tier":        "S",
+		"units":      []string{"阿狸", "伊莉丝"},
+		"count":      500,
+		"tier":       "S",
 	})
 	write(filepath.Join(knowledgeDir, "team_comps", "900002_测试2.json"), map[string]interface{}{
 		"cluster_id": "900002",
 		"tft_set":    "TFTSet18",
-		"units":       []string{"阿狸"},
-		"count":       300,
-		"tier":        "A",
+		"units":      []string{"阿狸"},
+		"count":      300,
+		"tier":       "A",
 	})
 	write(filepath.Join(knowledgeDir, "patch_notes", "18.1.json"), map[string]interface{}{
 		"patch": "18.1", "title": "18.1 公告",
@@ -147,7 +147,7 @@ func TestReverseIDConflictRejected(t *testing.T) {
 	// 模拟伊莉丝式多形态覆盖：cn_to_id 指向 A，id_to_cn 却指向 B
 	writeJSON(t, filepath.Join(md, "localization.json"), map[string]interface{}{
 		"id_to_cn": map[string]string{
-			"DA_18_Elise":        "蜘蛛女皇",
+			"DA_18_Elise":       "蜘蛛女皇",
 			"DA_18_EliseSpider": "蜘蛛形态",
 		},
 		"cn_to_id": map[string]string{
@@ -246,4 +246,55 @@ func writeJSON(t *testing.T, path string, v interface{}) {
 	if err := os.WriteFile(path, raw, 0o644); err != nil {
 		t.Fatal(err)
 	}
+}
+
+// Phase 1 扩展：分阶段棋盘的格位 / 引用 / 星级校验。
+func TestCheckCompPlan(t *testing.T) {
+	row, col := 3, 0
+	badRow, dupRow := 4, 3
+	newPlan := func(u compBoardUnitFile, shifts []compBoardShiftFile) compFile {
+		return compFile{
+			ClusterID: "1", Units: []string{"甲", "乙"}, PositionSource: "derived",
+			Plan: &compPlanFile{Source: "derived",
+				Final:             &compStageFile{Units: []compBoardUnitFile{u, {Name: "乙", Row: &row, Col: &col, Star: 2}}},
+				AntiAssassinBoard: shifts,
+			},
+		}
+	}
+
+	ok := newPlan(compBoardUnitFile{Name: "甲", Row: &row, Col: ptrInt(1), Star: 3}, nil)
+	c := &checker{cnToID: map[string]string{}, counts: map[string]int{}}
+	c.checkCompPlan("a.json", ok)
+	if len(c.errors) != 0 {
+		t.Errorf("合法棋盘不应报错：%v", c.errors)
+	}
+
+	c = &checker{cnToID: map[string]string{}, counts: map[string]int{}}
+	c.checkCompPlan("a.json", newPlan(compBoardUnitFile{Name: "甲", Row: &badRow, Col: ptrInt(1), Star: 3}, nil))
+	if !hasErrorField(c.errors, "越界") {
+		t.Errorf("row=4 应报越界：%v", c.errors)
+	}
+
+	c = &checker{cnToID: map[string]string{}, counts: map[string]int{}}
+	c.checkCompPlan("a.json", newPlan(compBoardUnitFile{Name: "甲", Row: &dupRow, Col: &col, Star: 3}, nil))
+	if !hasErrorField(c.errors, "同一格") {
+		t.Errorf("两子同格应报错：%v", c.errors)
+	}
+
+	c = &checker{cnToID: map[string]string{}, counts: map[string]int{}}
+	c.checkCompPlan("a.json", newPlan(compBoardUnitFile{Name: "丙", Row: &row, Col: ptrInt(1), Star: 2}, nil))
+	if !hasErrorField(c.errors, "不在本阵容") {
+		t.Errorf("阵容外弈子应报错：%v", c.errors)
+	}
+}
+
+func ptrInt(v int) *int { return &v }
+
+func hasErrorField(errs []finding, substr string) bool {
+	for _, e := range errs {
+		if strings.Contains(e.Msg, substr) {
+			return true
+		}
+	}
+	return false
 }

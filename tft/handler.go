@@ -96,12 +96,23 @@ type AnalyzeResponse struct {
 	Error   string             `json:"error,omitempty"`
 }
 
+// resolveLocale 语言地区缺省为 zh_cn；当前知识库只有中文，其他值只做留痕。
+func resolveLocale(locale string) string {
+	if strings.TrimSpace(strings.ToLower(locale)) == "" {
+		return "zh_cn"
+	}
+	return strings.ToLower(strings.TrimSpace(locale))
+}
+
 type StreamChunk struct {
 	Type    string `json:"type"`
 	Content string `json:"content,omitempty"`
 	Error   string `json:"error,omitempty"`
 	// Meta 仅 done 事件携带：本次回答关联的阵容 + 追问建议（UI 画布联动）。
 	Meta *contracts.StreamMeta `json:"meta,omitempty"`
+	// Card 仅 comp_card 事件携带：知识检索命中的头号阵容完整画布。
+	// 在 LLM 开始输出之前推送，前端右侧棋盘可以先渲染出来。
+	Card *contracts.CompCanvas `json:"card,omitempty"`
 }
 
 type NluAnalyzeRequest struct {
@@ -110,6 +121,11 @@ type NluAnalyzeRequest struct {
 	// want "you said X last turn" behaviour send a stable ID per conversation;
 	// omitting it makes the request stateless (no cross-conversation memory).
 	SessionID string `json:"session_id"`
+	// Tags 局内快捷标签（win_streak / need_frontline / ad_surplus ...）。
+	// 非空时知识检索按标签权重给候选阵容排序；未知标签忽略。
+	Tags []string `json:"tags"`
+	// Locale 语言地区，默认 zh_cn。
+	Locale string `json:"locale"`
 }
 
 type NluAnalyzeResponse struct {
@@ -294,6 +310,7 @@ func (h *Handler) NluAnalyze(c *gin.Context) {
 	// 2. 注入到context
 	ctx := trace.WithTraceID(context.Background(), traceID)
 	ctx = session.WithID(ctx, resolveSessionID(req.SessionID, c))
+	ctx = agent.WithRequestTags(ctx, req.Tags, resolveLocale(req.Locale))
 
 	log.WithFields(logrus.Fields{
 		"trace_id": traceID,
@@ -354,6 +371,7 @@ func (h *Handler) NluAnalyzeStream(c *gin.Context) {
 	// 2. 注入到context
 	ctx := trace.WithTraceID(c.Request.Context(), traceID)
 	ctx = session.WithID(ctx, resolveSessionID(req.SessionID, c))
+	ctx = agent.WithRequestTags(ctx, req.Tags, resolveLocale(req.Locale))
 
 	log.WithFields(logrus.Fields{
 		"trace_id": traceID,
@@ -413,6 +431,26 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 	// 知识检索结果接收槽：data_lookup 节点写入，流结束时随 done 事件下发
 	sink := agent.NewEnrichedSink()
 	ctx = agent.WithEnrichedSink(ctx, sink)
+	// comp_card 必须排在第一段文本之前：推送由独立 goroutine 完成，这里用一个
+	// 完成信号约束顺序——首次输出文本、以及发出终止事件之前，都先等它给出结论。
+	cardDone := make(chan struct{})
+	go func() {
+		defer close(cardDone)
+		h.publishCompCard(ctx, sink, srv)
+	}()
+	cardReleased := false
+	releaseCard := func() {
+		if cardReleased {
+			return
+		}
+		cardReleased = true
+		sink.Close() // 从未检索到时解除它的等待（幂等）
+		select {
+		case <-cardDone:
+		case <-time.After(time.Second): // 兜底，避免画布数据源异常卡住整条流
+		}
+	}
+	defer releaseCard()
 
 	sr, err := h.ag.NluAnalyzeStream(ctx, input)
 	if err != nil {
@@ -427,6 +465,7 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 
 	// flush 把缓冲区内容推送出去，然后清空
 	flush := func() {
+		releaseCard() // 文本之前先把阵容卡片发出去
 		s := buf.String()
 		if s == "" {
 			return
@@ -449,6 +488,7 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 					"elapsed":     time.Since(start).String(),
 					"success":     true,
 				}).Info("请求结束")
+				releaseCard()
 				terminate(srv, buildEvent("done", StreamChunk{
 					Type: "done",
 					Meta: agent.BuildStreamMeta(sink.Get()),
@@ -483,6 +523,33 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 			flush()
 		}
 	}
+}
+
+// publishCompCard 知识检索一完成就把头号阵容作为 comp_card 事件推出去。
+//
+// 时序：data_lookup 节点先于 llm_refine，所以 comp_card 一定排在第一段
+// 文本（message 事件）之前到达。知识检索没有命中阵容、或画布数据源不可用时
+// 不发该事件，前端保持"等待阵容"的空态。只在请求上下文有效期间等待，
+// 流结束后 sink.Close() 会解除阻塞，不留 goroutine。
+func (h *Handler) publishCompCard(ctx context.Context, sink *agent.EnrichedSink, srv *sse.Server) {
+	select {
+	case <-sink.Ready():
+	case <-ctx.Done():
+		return
+	}
+	enriched := sink.Get()
+	if enriched == nil || len(enriched.MatchedComps) == 0 || h.canvas == nil {
+		return
+	}
+	clusterID := strings.TrimSpace(enriched.MatchedComps[0].ClusterID)
+	if clusterID == "" {
+		return
+	}
+	canvas, ok := h.canvas.CompCanvas(clusterID)
+	if !ok || canvas == nil {
+		return
+	}
+	srv.Publish(buildEvent("comp_card", StreamChunk{Type: "comp_card", Card: canvas}, false))
 }
 
 // ── GET /v1/tft/health ────────────────────────────────────────────────────────

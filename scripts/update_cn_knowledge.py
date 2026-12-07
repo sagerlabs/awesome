@@ -35,6 +35,20 @@ DEFAULT_FETCH_SCRIPT = REPO_ROOT / "metadata" / "tft-meta" / "get_tftmeta_cn.py"
 DEFAULT_METADATA_DIR = REPO_ROOT / "metadata" / "tft-meta" / "data"
 DEFAULT_KNOWLEDGE_DIR = REPO_ROOT / "tft" / "knowledge" / "data"
 DEFAULT_PATCH_NOTE_SOURCE = "Tencent LOL"
+ENRICH_SCRIPT = REPO_ROOT / "scripts" / "enrich_comp_stages.py"
+
+
+def load_sibling_module(name: str, path: Path) -> ModuleType:
+    """按文件路径加载同目录脚本（scripts/ 不是包，不能直接 import）。"""
+    spec = importlib.util.spec_from_file_location(name, path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"无法加载脚本: {path}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+enrich_comp_stages = load_sibling_module("enrich_comp_stages", ENRICH_SCRIPT)
 
 
 def load_json(path: Path) -> Any:
@@ -686,6 +700,8 @@ def main() -> None:
 
     generate_cn_json(metadata_dir)
     split_cn_json(metadata_dir, knowledge_dir, clean=not args.no_clean)
+    # 补全分阶段棋盘 / 站位 / 防刺客 / 标签（纯规则推导，来源标 derived）
+    enrich_comp_stages.enrich_knowledge_dir(knowledge_dir)
     if args.patch_note_url:
         update_patch_notes(args.patch_note_url, knowledge_dir)
 
