@@ -302,6 +302,8 @@ func newDataLookupNode(knowledgeAdapter *KnowledgeAdapter) *compose.Lambda {
 		result.UserInput = input.UserInput
 		result.Feedback = input.Feedback
 		logKnowledgeLookup(traceID, input, result, time.Since(start))
+		// 透出给 handler：流式结束时随 done 事件下发关联阵容 + 追问建议
+		captureEnriched(ctx, result)
 		return result, nil
 	})
 }

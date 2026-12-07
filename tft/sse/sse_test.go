@@ -251,3 +251,41 @@ func TestClient_WithOptions(t *testing.T) {
 		t.Error("Expected Retry to be set")
 	}
 }
+
+// 一次性流收尾：Shutdown 后订阅 channel 被关闭（ServeHTTP 收到 nil 即返回），
+// 之后的 Publish 是空操作，不会向已关闭的 channel 发送。
+func TestServer_ShutdownClosesClientsAndIsIdempotent(t *testing.T) {
+	disconnected := 0
+	server := NewServer(
+		WithOnDisconnect(func(_ chan *Event) { disconnected++ }),
+	)
+	ch1 := server.Subscribe()
+	ch2 := server.Subscribe()
+
+	server.Publish(&Event{Data: "last"})
+	server.Shutdown()
+	server.Shutdown()                     // 重复调用不 panic
+	server.Publish(&Event{Data: "after"}) // 空操作
+
+	// 已缓冲的事件先于关闭产生的 nil 被接收
+	if ev := <-ch1; ev == nil || ev.Data != "last" {
+		t.Errorf("缓冲事件不应丢失，got %+v", ev)
+	}
+	if _, ok := <-ch1; ok {
+		t.Error("Shutdown 后 ch1 应已关闭")
+	}
+	if ev := <-ch2; ev == nil || ev.Data != "last" {
+		t.Errorf("ch2 的缓冲事件不应丢失，got %+v", ev)
+	}
+	if _, ok := <-ch2; ok {
+		t.Error("Shutdown 后 ch2 应已关闭")
+	}
+	if server.ClientCount() != 0 {
+		t.Errorf("Shutdown 后不应残留客户端，got %d", server.ClientCount())
+	}
+	if disconnected != 2 {
+		t.Errorf("每个客户端应触发一次 OnDisconnect，got %d", disconnected)
+	}
+	// 已关闭的订阅再次 Unsubscribe 不应 panic（ServeHTTP 的 defer 路径）
+	server.Unsubscribe(ch1)
+}

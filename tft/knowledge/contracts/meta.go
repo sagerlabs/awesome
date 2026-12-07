@@ -76,6 +76,9 @@ type BoardUnit struct {
 type TraitMarker struct {
 	Name  string `json:"name" yaml:"name"`
 	Count int    `json:"count,omitempty" yaml:"count,omitempty"`
+	// Tier 羁绊档位（bronze / silver / gold / prismatic）。预留：当前 traits 数据源
+	// 无档位信息，恒为空，前端按中性样式渲染。
+	Tier string `json:"tier,omitempty" yaml:"tier,omitempty"`
 }
 
 type DisplayName struct {

@@ -16,6 +16,7 @@ import (
 
 	"github.com/sagerlabs/awesome/tft/agent"
 	"github.com/sagerlabs/awesome/tft/data"
+	"github.com/sagerlabs/awesome/tft/knowledge/contracts"
 	"github.com/sagerlabs/awesome/tft/session"
 	"github.com/sagerlabs/awesome/tft/sse"
 	"github.com/sagerlabs/awesome/tft/trace"
@@ -36,6 +37,8 @@ type Handler struct {
 	ag     agentService
 	store  *data.Store // 保留引用用于健康检查上报数据状态
 	logger *logrus.Logger
+	// canvas 阵容画布 / 版本梯队数据源；knowledge 未加载时为 nil（相关端点降级 503）
+	canvas agent.CanvasProvider
 }
 
 // NewHandler 初始化 Handler，加载数据 + 编译 Graph
@@ -71,7 +74,13 @@ func NewHandler(ctx context.Context, logger *logrus.Logger) (*Handler, error) {
 	}
 	logger.Info("TFT Handler 初始化完成")
 
-	return &Handler{ag: a, store: store, logger: logger}, nil
+	h := &Handler{ag: a, store: store, logger: logger}
+	// 画布数据源来自 agent 持有的 knowledge store（接口断言失败则保持 nil）
+	h.canvas = a.Canvas()
+	if h.canvas == nil {
+		logger.Warn("knowledge 未加载：阵容画布与版本梯队端点将返回 503")
+	}
+	return h, nil
 }
 
 // ── 请求/响应结构体 ────────────────────────────────────────────────────────────
@@ -91,6 +100,8 @@ type StreamChunk struct {
 	Type    string `json:"type"`
 	Content string `json:"content,omitempty"`
 	Error   string `json:"error,omitempty"`
+	// Meta 仅 done 事件携带：本次回答关联的阵容 + 追问建议（UI 画布联动）。
+	Meta *contracts.StreamMeta `json:"meta,omitempty"`
 }
 
 type NluAnalyzeRequest struct {
@@ -120,6 +131,14 @@ func (h *Handler) RegisterRoutes(e *gin.Engine) {
 	group.POST("/tft/analyze", h.deprecationMiddleware(), h.Analyze)
 	group.POST("/tft/analyze/stream", h.deprecationMiddleware(), h.AnalyzeStream)
 	group.GET("/tft/health", h.Health)
+
+	// UI 画布（原型 tft_ai_web_ui.tsx 对应的后端能力）
+	group.GET("/tft/modules", h.Modules)              // 模块注册表（侧栏导航）
+	group.GET("/tft/comps", h.CompBoard)              // 版本梯队
+	group.GET("/tft/comps/:cluster_id", h.CompCanvas) // 单阵容画布
+	// 预留模块：端点先占位，统一返回 501 + 结构化说明
+	group.GET("/tft/history", h.reservedModule("history"))
+	group.GET("/tft/odds", h.reservedModule("odds"))
 }
 
 // ── POST /v1/tft/analyze ──────────────────────────────────────────────────────
@@ -371,6 +390,18 @@ func (h *Handler) NluAnalyzeStream(c *gin.Context) {
 	srv.ServeHTTP(c.Writer, c.Request)
 }
 
+// ── SSE 终止 ─────────────────────────────────────────────────────────────────
+
+// terminate 发布终止事件并主动结束这条流。
+// sse.Server.ServeHTTP 只在客户端断开或收到 nil 时返回：一次性推理流发完
+// done/error 后必须自己收尾，否则连接与 goroutine 会一直挂到客户端超时
+// （浏览器收到 done 会主动断开，curl 等客户端则会挂死）。
+// 先 Publish 再 Shutdown：缓冲中的终止事件会先于关闭产生的 nil 被接收。
+func terminate(srv *sse.Server, event *sse.Event) {
+	srv.Publish(event)
+	srv.Shutdown()
+}
+
 // ── NLU流式推理 goroutine ────────────────────────────────────────────────────────
 
 func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Server, traceID string, reqLog *logrus.Entry) {
@@ -379,10 +410,14 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 	tokenCount := 0
 	totalChars := 0
 
+	// 知识检索结果接收槽：data_lookup 节点写入，流结束时随 done 事件下发
+	sink := agent.NewEnrichedSink()
+	ctx = agent.WithEnrichedSink(ctx, sink)
+
 	sr, err := h.ag.NluAnalyzeStream(ctx, input)
 	if err != nil {
 		log.WithError(err).WithField("trace_id", traceID).Error("NLU流式推理启动失败")
-		srv.Publish(buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, false))
+		terminate(srv, buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, false))
 		return
 	}
 	defer sr.Close()
@@ -414,7 +449,10 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 					"elapsed":     time.Since(start).String(),
 					"success":     true,
 				}).Info("请求结束")
-				srv.Publish(buildEvent("done", StreamChunk{Type: "done"}, false))
+				terminate(srv, buildEvent("done", StreamChunk{
+					Type: "done",
+					Meta: agent.BuildStreamMeta(sink.Get()),
+				}, false))
 			} else {
 				log.WithError(err).WithFields(logrus.Fields{
 					"trace_id":    traceID,
@@ -422,7 +460,7 @@ func (h *Handler) runNluStream(ctx context.Context, input string, srv *sse.Serve
 					"total_chars": totalChars,
 					"elapsed":     time.Since(start).String(),
 				}).Error("NLU流式推理中断")
-				srv.Publish(buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, false))
+				terminate(srv, buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, false))
 			}
 			return
 		}
@@ -507,7 +545,7 @@ func (h *Handler) runStream(ctx context.Context, input string, plain bool, srv *
 	sr, err := h.ag.AnalyzeStream(ctx, input)
 	if err != nil {
 		log.WithError(err).WithField("trace_id", traceID).Error("流式推理启动失败")
-		srv.Publish(buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, plain))
+		terminate(srv, buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, plain))
 		return
 	}
 	defer sr.Close()
@@ -537,7 +575,7 @@ func (h *Handler) runStream(ctx context.Context, input string, plain bool, srv *
 					"elapsed":     time.Since(start).String(),
 					"success":     true,
 				}).Info("请求结束")
-				srv.Publish(buildEvent("done", StreamChunk{Type: "done"}, plain))
+				terminate(srv, buildEvent("done", StreamChunk{Type: "done"}, plain))
 			} else {
 				log.WithError(err).WithFields(logrus.Fields{
 					"trace_id":    traceID,
@@ -545,7 +583,7 @@ func (h *Handler) runStream(ctx context.Context, input string, plain bool, srv *
 					"total_chars": totalChars,
 					"elapsed":     time.Since(start).String(),
 				}).Error("流式推理中断")
-				srv.Publish(buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, plain))
+				terminate(srv, buildEvent("error", StreamChunk{Type: "error", Error: err.Error()}, plain))
 			}
 			return
 		}

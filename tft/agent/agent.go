@@ -12,6 +12,7 @@ import (
 	"github.com/cloudwego/eino/compose"
 	"github.com/cloudwego/eino/schema"
 	"github.com/sagerlabs/awesome/tft/data"
+	"github.com/sagerlabs/awesome/tft/knowledge/contracts"
 	"github.com/sagerlabs/awesome/tft/session"
 	"github.com/sagerlabs/awesome/tft/trace"
 	"github.com/sirupsen/logrus"
@@ -57,7 +58,19 @@ type Agent struct {
 	graphRuntime      *GraphRuntime
 	feedbackMemory    *FeedbackMemory
 	feedbackCasesPath string
+	// canvas 阵容画布数据源（knowledge 未加载时为 nil）
+	canvas CanvasProvider
 }
+
+// CanvasProvider 阵容画布 / 版本梯队的数据源，由 knowledge.UnifiedStore 实现。
+// HTTP 层经 Agent.Canvas() 拿到它，不直接依赖 knowledge 包内部结构。
+type CanvasProvider interface {
+	CompCanvas(clusterID string) (*contracts.CompCanvas, bool)
+	CompBoard() *contracts.CompBoard
+}
+
+// Canvas 返回画布数据源；knowledge 未加载时返回 nil，HTTP 层应降级为 503。
+func (a *Agent) Canvas() CanvasProvider { return a.canvas }
 
 // NewAgent 使用默认配置初始化 Agent
 func NewAgent(ctx context.Context, store *data.Store) (*Agent, error) {
@@ -137,6 +150,12 @@ func NewAgentWithConfig(ctx context.Context, store *data.Store, cfg *AgentConfig
 		return nil, fmt.Errorf("build nlu stream graph: %w", err)
 	}
 
+	// 画布数据源：knowledge adapter 持有的 UnifiedStore 实现了 CanvasProvider
+	var canvas CanvasProvider
+	if provider, ok := knowledgeAdapter.tool.(CanvasProvider); ok {
+		canvas = provider
+	}
+
 	return &Agent{
 		nluRunnable:       nluRunnable,
 		nluStreamRunnable: nluStreamRunnable,
@@ -148,6 +167,7 @@ func NewAgentWithConfig(ctx context.Context, store *data.Store, cfg *AgentConfig
 		graphRuntime:      graphRuntime,
 		feedbackMemory:    NewFeedbackMemory(),
 		feedbackCasesPath: cfg.FeedbackCasesPath,
+		canvas:            canvas,
 	}, nil
 }
 

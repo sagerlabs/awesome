@@ -150,6 +150,26 @@ func (s *Server) Unsubscribe(ch chan *Event) {
 	}
 }
 
+// Shutdown 关闭全部客户端订阅，使对应的 ServeHTTP 循环退出。
+//
+// 一次性流（如 NLU 推理）在发布终止事件后必须自己收尾：ServeHTTP 只在
+// 客户端断开或收到 nil 时返回，否则连接与 goroutine 会一直挂到客户端超时
+// （浏览器收到 done 会主动断开，curl 等客户端则会挂死）。
+// Publish 持读锁发送、Shutdown 持写锁关闭，二者互斥，不会向已关闭的 channel 发送；
+// 已缓冲的事件会先于关闭产生的 nil 被接收，终止事件不会丢。
+func (s *Server) Shutdown() {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+
+	for ch := range s.clients {
+		delete(s.clients, ch)
+		close(ch)
+		if s.onDisconnect != nil {
+			s.onDisconnect(ch)
+		}
+	}
+}
+
 // Publish sends an event to all connected clients
 func (s *Server) Publish(event *Event) {
 	s.mu.RLock()
