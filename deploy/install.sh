@@ -84,9 +84,14 @@ chmod 600 "$INSTALL_DIR/.env"   # 含 API Key，仅属主可读写
 # OPENAI 占位符是无害残留字段，不应触发"首次安装"误判（2026-10-10 线上踩坑）
 ENV_PROVIDER=$(grep -E '^[[:space:]]*LLM_PROVIDER=' "$INSTALL_DIR/.env" | tail -1 | cut -d= -f2- | tr -d '[:space:]' || true)
 ENV_PROVIDER="${ENV_PROVIDER:-openai}"
+# 取"生效值"（最后一条 OPENAI_API_KEY=，与 shell source 的取值一致），而不是文件里
+# 任意一行：.env 里若同时留着模板占位符行和后来追加的真实 key，按"任意一行"判定会把
+# 正常升级误判成首次安装并退出，服务不重启，表现为"部署后没有变化"（2026-12-07 线上踩坑）
+ENV_OPENAI_KEY=$(grep -E '^[[:space:]]*OPENAI_API_KEY=' "$INSTALL_DIR/.env" | tail -1 | cut -d= -f2- | tr -d '[:space:]"'"'" || true)
 if [ "$ENV_PROVIDER" = "openai" ] || [ "$ENV_PROVIDER" = "deepseek" ]; then
-    if grep -q 'OPENAI_API_KEY=sk-在这里填入你的APIKey' "$INSTALL_DIR/.env"; then
-        echo "📌 首次安装：编辑 ${INSTALL_DIR}/.env 填入 LLM API Key 后重跑: sudo ./install.sh"
+    if [ -z "$ENV_OPENAI_KEY" ] || [[ "$ENV_OPENAI_KEY" == *"在这里"* ]]; then
+        echo "📌 .env 里没有生效的 OPENAI_API_KEY（LLM_PROVIDER=${ENV_PROVIDER}），尚未重启服务。"
+        echo "   编辑 ${INSTALL_DIR}/.env 填入 LLM API Key 后重跑: sudo ./install.sh"
         exit 0
     fi
 fi
