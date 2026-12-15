@@ -11,6 +11,7 @@
 
 先读以下文档，再读取任务涉及的实现及项目技能/AGENTS 指令：
 - docs/DELIVERY_PLAN.md
+- docs/EXECUTION_PLAN_TABLE.md（当前波次、状态、预算与执行记录）
 - docs/architecture-decision-013-versioned-data-release.md
 - docs/AGENT_DELIVERY_GUIDE.md 中对应任务卡
 - docs/DEV_REVIEW_LOG.md 的最近已审查基准与未关闭问题

@@ -2,7 +2,7 @@
 
 创建/更新：2026-09-08。计划版本：v1。评估代码基准：`dev d988472`。本轮只制定计划，未再次拉取远端或重新运行代码测试。现状依据为[2026-09-07 修订评估](PRODUCT_ARCHITECTURE_REVIEW_2026-09-07.md)。
 
-这是后续分派、依赖与完成状态的唯一台账。架构约束见 [ADR013](architecture-decision-013-versioned-data-release.md)，逐项任务卡及交付模板见 [Agent 执行指南](AGENT_DELIVERY_GUIDE.md)，dev 验收证据见 [Review 台账](DEV_REVIEW_LOG.md)。本文件接管本轮评估的落地计划，不将历史 PLAN 文档中的旧状态视为当前完成情况。
+这是后续分派、依赖与完成状态的唯一台账；面向执行 agent 的当前可领取队列与账实核对见[执行计划表](EXECUTION_PLAN_TABLE.md)。架构约束见 [ADR013](architecture-decision-013-versioned-data-release.md)，逐项任务卡及交付模板见 [Agent 执行指南](AGENT_DELIVERY_GUIDE.md)，dev 验收证据见 [Review 台账](DEV_REVIEW_LOG.md)。本文件接管本轮评估的落地计划，不将历史 PLAN 文档中的旧状态视为当前完成情况。
 
 **交付目标与边界**
 
